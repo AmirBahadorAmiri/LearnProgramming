@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS | آموزش برنامه‌نویسی</title>
+    <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
+    <script src="../../assets/theme.js"></script>
+</head>
+<body class="course-page">
+
+    <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
+        <div class="tabs-scroll">
+        <a class="lang-tab" href="../bash/index.html">Bash</a>
+        <a class="lang-tab" href="../c/index.html">C</a>
+        <a class="lang-tab" href="../csharp/index.html">C#</a>
+        <a class="lang-tab" href="../cpp/index.html">C++</a>
+        <a class="lang-tab active" href="../css/index.html">CSS</a>
+        <a class="lang-tab" href="../dart/index.html">Dart</a>
+        <a class="lang-tab" href="../go/index.html">Go</a>
+        <a class="lang-tab" href="../html/index.html">HTML</a>
+        <a class="lang-tab" href="../java/index.html">Java</a>
+        <a class="lang-tab" href="../javascript/index.html">JavaScript</a>
+        <a class="lang-tab" href="../kotlin/index.html">Kotlin</a>
+        <a class="lang-tab" href="../php/index.html">PHP</a>
+        <a class="lang-tab" href="../python/index.html">Python</a>
+        <a class="lang-tab" href="../r/index.html">R</a>
+        <a class="lang-tab" href="../rust/index.html">Rust</a>
+        <a class="lang-tab" href="../sass/index.html">Sass</a>
+        <a class="lang-tab" href="../sql/index.html">SQL</a>
+        <a class="lang-tab" href="../swift/index.html">Swift</a>
+        <a class="lang-tab" href="../typescript/index.html">TypeScript</a>
+        <a class="lang-tab" href="../xml/index.html">XML</a>
+        </div>
+        <a class="brand tabs-brand" href="../../index.html" dir="rtl">
+            <span class="brand-logo">&lt;/&gt;</span>
+            <span>آموزش برنامه‌نویسی</span>
+        </a>
+    </nav>
+
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره CSS">
+            <div class="sidebar-head">
+                <span>سرفصل‌های CSS</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="lessonSearch" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'CSS Basics',
+            'CSS Box Model',
+            'CSS Text and Fonts',
+            'CSS Layout',
+            'CSS Components',
+            'CSS Advanced',
+            'CSS Flexbox',
+            'CSS Grid',
+            'CSS Responsive'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/01-basics-1.js"></script>
+    <script src="data/01-basics-2.js"></script>
+    <script src="data/02-box-model-1.js"></script>
+    <script src="data/02-box-model-2.js"></script>
+    <script src="data/03-text-fonts-1.js"></script>
+    <script src="data/03-text-fonts-2.js"></script>
+    <script src="data/04-layout-1.js"></script>
+    <script src="data/04-layout-2.js"></script>
+    <script src="data/04-layout-3.js"></script>
+    <script src="data/05-components-1.js"></script>
+    <script src="data/05-components-2.js"></script>
+    <script src="data/05-components-3.js"></script>
+    <script src="data/06-advanced-1.js"></script>
+    <script src="data/06-advanced-2.js"></script>
+    <script src="data/06-advanced-3.js"></script>
+    <script src="data/06-advanced-4.js"></script>
+    <script src="data/06-advanced-5.js"></script>
+    <script src="data/07-flexbox.js"></script>
+    <script src="data/08-grid.js"></script>
+    <script src="data/09-responsive.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
