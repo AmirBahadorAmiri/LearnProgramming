@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JavaScript | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -38,10 +40,89 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">JavaScript</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره JavaScript">
+            <div class="sidebar-head">
+                <span>سرفصل‌های JavaScript</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'JavaScript Basics',
+            'JavaScript Operators',
+            'JavaScript Conditions',
+            'JavaScript Loops',
+            'JavaScript Strings',
+            'JavaScript Numbers',
+            'JavaScript Functions',
+            'JavaScript Objects',
+            'JavaScript Scope',
+            'JavaScript Dates',
+            'JavaScript Arrays',
+            'JavaScript Sets',
+            'JavaScript Maps',
+            'JavaScript Iterations',
+            'JavaScript Math',
+            'JavaScript Regular Expressions',
+            'JavaScript Data Types',
+            'JavaScript Errors',
+            'JavaScript Debugging',
+            'JavaScript Style Guide',
+            'JavaScript Reference',
+            'JavaScript Projects',
+            'JavaScript Versions',
+            'JavaScript HTML DOM',
+            'JavaScript HTML Events',
+            'JavaScript HTML First',
+            'JavaScript Window API',
+            'JavaScript Fetch API',
+            'JavaScript JSON',
+            'JavaScript Web APIs',
+            'JavaScript Advanced: Temporal',
+            'JavaScript Advanced Functions',
+            'JavaScript Advanced Objects',
+            'JavaScript Classes',
+            'JavaScript Asynchronous',
+            'JavaScript Modules',
+            'JavaScript Meta & Proxy',
+            'JavaScript Typed Arrays',
+            'JavaScript DOM Navigation',
+            'JavaScript Graphics',
+            'Old Technologies'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/01-basics-1.js"></script>
+    <script src="data/01-basics-2.js"></script>
+    <script src="data/02-strings-numbers.js"></script>
+    <script src="data/02b-functions.js"></script>
+    <script src="data/03-objects-scope-dates.js"></script>
+    <script src="data/04-arrays-sets-maps.js"></script>
+    <script src="data/05-regexp-types.js"></script>
+    <script src="data/05b-errors-debug-style-ref.js"></script>
+    <script src="data/06-projects-versions.js"></script>
+    <script src="data/07-dom-events.js"></script>
+    <script src="data/08-window-fetch-json.js"></script>
+    <script src="data/08b-web-apis.js"></script>
+    <script src="data/09-temporal.js"></script>
+    <script src="data/10-advanced-functions-objects-classes.js"></script>
+    <script src="data/11-async-modules.js"></script>
+    <script src="data/11b-meta-typed-dom.js"></script>
+    <script src="data/11c-graphics-old.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
