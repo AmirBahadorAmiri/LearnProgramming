@@ -7,9 +7,9 @@
 </p>
 
 # LearnProgramming (آموزش برنامه‌نویسی)
-### Structured Persian-language tutorials for learning programming.
+### Structured, Persian-language tutorials for learning programming and web development.
 
-**LearnProgramming** is a Persian-language educational website that provides structured and interactive tutorials for web development, currently featuring complete HTML and CSS courses alongside dedicated sections for additional programming languages.
+**LearnProgramming** is a Persian-language educational website that offers structured and interactive tutorials for learning programming and web development. The platform organizes lessons into progressive courses with searchable syllabi, syntax-highlighted code examples, and light and dark display themes.
 
 ---
 
