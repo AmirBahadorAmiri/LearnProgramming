@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>Bash | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -39,10 +41,53 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">Bash</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره Bash">
+            <div class="sidebar-head">
+                <span>سرفصل‌های Bash</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'Bash Get Started',
+            'Bash Basic Commands',
+            'Bash Pipes and Redirection',
+            'Bash Text Processing',
+            'Bash System Monitoring',
+            'Bash Networking',
+            'Bash File Compression',
+            'Bash File Permissions',
+            'Bash Scripting',
+            'Bash Certificate',
+            'Bash Reference',
+            'Bash Exercises and Quiz'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/01-get-started.js"></script>
+    <script src="data/02-basic-commands.js"></script>
+    <script src="data/03-pipes-redirection.js"></script>
+    <script src="data/04-text-processing.js"></script>
+    <script src="data/05-system-monitoring.js"></script>
+    <script src="data/06-networking.js"></script>
+    <script src="data/07-compression-permissions.js"></script>
+    <script src="data/08-scripting.js"></script>
+    <script src="data/09-certificate-reference.js"></script>
+    <script src="data/10-exercises-quiz.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
