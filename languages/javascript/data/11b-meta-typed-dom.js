@@ -1,9 +1,9 @@
 COURSE_LESSONS.push(
     {
-        id: 'js-l254',
-        num: '254',
+        id: 'js-l255',
+        num: '255',
         title: 'Meta Programming',
-        group: 'JavaScript Meta & Proxy',
+        group: 'JavaScript Meta Programming and Proxy',
         summary: 'فرابرنامه‌نویسی (metaprogramming) یعنی کدی که رفتار خود زبان را کنترل یا تغییر می‌دهد: تعریف ویژگی‌ها، تغییر prototype، وابستادن به عملیات شیء (Proxy) و اجرای کد پویا. ابزارهای اصلی Symbol، Reflect، Proxy و eval هستند.',
         points: [
             'Symbol نوعی است برای کلیدهای یکتا و متدهای خاص مثل Symbol.iterator و Symbol.toStringTag.',
@@ -46,17 +46,17 @@ console.log(Object.prototype.toString.call(new Wallet())); // [object Wallet]`
         tip: 'Symbolها با «توضیح» ساخته می‌شوند اما توضیح فقط برای دیباگ است؛ هر Symbol یکتاست حتی با توضیح یکسان.'
     },
     {
-        id: 'js-l255',
-        num: '255',
+        id: 'js-l256',
+        num: '256',
         title: 'Meta Reflect',
-        group: 'JavaScript Meta & Proxy',
+        group: 'JavaScript Meta Programming and Proxy',
         summary: 'Reflect شیئی است که عملیات سطح پایین روی شیء را به‌صورت تابع ارائه می‌دهد: Reflect.get، Reflect.set، Reflect.has، Reflect.deleteProperty، Reflect.apply و Reflect.construct. این متدها همان رفتار پیش‌فرض را پیاده می‌کنند و در Proxyها برای «ارسال به رفتار اصلی» استفاده می‌شوند.',
         points: [
             'Reflect.get(obj, key) معادل obj[key] و Reflect.set معادل انتساب است.',
             'Reflect.has(obj, key) معادل عملگر in و Reflect.deleteProperty معادل delete.',
             'Reflect.ownKeys(obj) همهٔ کلیدها (رشته و Symbol) را می‌دهد.',
             'Reflect.apply(fn, this, args) و Reflect.construct(Fn, args) جای call/apply/new.',
-            'متدهایی از Reflect که در شکل عادی خطا می‌دهند (مثل set، deleteProperty، has و setPrototypeOf) به‌جای پرتاب خطا مقدار boolean (موفق/ناموفق) برمی‌گردانند.',
+            'متدهایی از Reflect که در شکل عادی خطا می‌دهند (مثل set، deleteProperty، has و setPrototypeOf) به‌جای پرتاب خطا مقدار boolean (موفق/ناموفق) برمی‌گردانند.'
         ],
         table: {
             headers: ['عملیات', 'معادل Reflect'],
@@ -90,10 +90,10 @@ console.log(Reflect.set(frozen, 'x', 2));    // false (به‌جای خطا)`
         }
     },
     {
-        id: 'js-l256',
-        num: '256',
+        id: 'js-l257',
+        num: '257',
         title: 'Meta Proxy',
-        group: 'JavaScript Meta & Proxy',
+        group: 'JavaScript Meta Programming and Proxy',
         summary: 'Proxy شیئی است که عملیات روی یک شیء هدف را رهگیری (intercept) می‌کند. با تعریف trapهایی مثل get، set و has می‌توان قبل از هر عملیات کد اجرا کرد: اعتبارسنجی، لاگ، مقدار پیش‌فرض و کارهای پیشرفتهٔ دیگر.',
         points: [
             'new Proxy(target, handler) شیء proxy می‌سازد؛ handler شیئی از trapهاست.',
@@ -139,10 +139,10 @@ console.log(logFn(1, 2));    // 3`
         }
     },
     {
-        id: 'js-l257',
-        num: '257',
+        id: 'js-l258',
+        num: '258',
         title: 'Meta Reference',
-        group: 'JavaScript Meta & Proxy',
+        group: 'JavaScript Meta Programming and Proxy',
         summary: 'این درس مرجع سریع ابزارهای فرابرنامه‌نویسی است: متدهای Reflect و فهرست trapهای Proxy با کاربرد هرکدام.',
         points: [
             'Reflect: get، set، has، deleteProperty، ownKeys، apply، construct، getPrototypeOf و setPrototypeOf.',
@@ -185,8 +185,8 @@ revoke();
         }
     },
     {
-        id: 'js-l258',
-        num: '258',
+        id: 'js-l259',
+        num: '259',
         title: 'Typed Arrays',
         group: 'JavaScript Typed Arrays',
         summary: 'Typed Array آرایه‌ای از اعداد با نوع ثابت (مثل Int8Array یا Float64Array) روی یک حافظهٔ خام (ArrayBuffer) است. Typed Arrayها برای کار با دادهٔ باینری، فایل، شبکه و WebGL استفاده می‌شوند و از آرایهٔ معمولی سریع‌تر و کم‌مصرف‌ترند.',
@@ -229,12 +229,12 @@ const buf = new ArrayBuffer(8);
 const view = new Int16Array(buf);
 console.log(view.length);              // 4`
         },
-        tip: 'برای دادهٔ متنی از Uint8Array با TextEncoder استفاده کنید: new TextEncoder().encode(\'سلام\').'
+        tip: "برای دادهٔ متنی از Uint8Array با TextEncoder استفاده کنید: new TextEncoder().encode('سلام')."
     },
     {
-        id: 'js-l259',
-        num: '259',
-        title: 'Typed Methods',
+        id: 'js-l260',
+        num: '260',
+        title: 'Typed Array Methods',
         group: 'JavaScript Typed Arrays',
         summary: 'Typed Arrayها بیشتر متدهای آرایه را دارند (map، filter، slice، indexOf، set، subarray) اما بدون push/pop و بدون تغییر طول. چند متد مخصوص هم دارند: set برای کپی سریع، subarray برای نمای زیرمجموعه و sort که به‌صورت عددی مرتب می‌کند.',
         points: [
@@ -280,9 +280,9 @@ console.log(a.reduce((s, n) => s + n)); // 6`
         }
     },
     {
-        id: 'js-l260',
-        num: '260',
-        title: 'Typed Reference',
+        id: 'js-l261',
+        num: '261',
+        title: 'Typed Array Reference',
         group: 'JavaScript Typed Arrays',
         summary: 'این درس مرجع سریع Typed Arrayها است: فهرست نوع‌ها، ویژگی‌ها و متدهای پرکاربرد.',
         points: [
@@ -327,8 +327,8 @@ console.log(new TextEncoder().encode('AB'));      // [65, 66]`
         }
     },
     {
-        id: 'js-l261',
-        num: '261',
+        id: 'js-l262',
+        num: '262',
         title: 'Array Buffers',
         group: 'JavaScript Typed Arrays',
         summary: 'ArrayBuffer یک بلوک خام حافظه با طول ثابت است. خودش هیچ متدی برای خواندن و نوشتن ندارد و همیشه از طریق یک نما (Typed Array یا DataView) استفاده می‌شود. برای دادهٔ باینری از fetch، فایل و WebSocket هم ArrayBuffer به دست می‌آید.',
@@ -367,8 +367,8 @@ async function loadImage(url) {
         tip: 'ترتیب بایت‌ها (endianness) در اکثر دستگاه‌ها little-endian است؛ برای قالب‌های باینری مشخص از DataView استفاده کنید.'
     },
     {
-        id: 'js-l262',
-        num: '262',
+        id: 'js-l263',
+        num: '263',
         title: 'DataViews',
         group: 'JavaScript Typed Arrays',
         summary: 'DataView نمای انعطاف‌پذیری روی ArrayBuffer است که می‌تواند در هر offset و با هر نوع عدد بخواند و بنویسد و ترتیب بایت (endianness) را هم مشخص کند. برای خواندن فرمت‌های باینری مثل PNG، MP3 و هدرهای شبکه مناسب است.',
@@ -419,8 +419,8 @@ console.log(new Uint8Array(buf)); // [52, 18, 0, 0] (همان 0x34, 0x12)`
         }
     },
     {
-        id: 'js-l263',
-        num: '263',
+        id: 'js-l264',
+        num: '264',
         title: 'JavaScript Atomics',
         group: 'JavaScript Typed Arrays',
         summary: 'Atomics عملیات اتمی (غیرقابل‌تقسیم) روی SharedArrayBuffer را فراهم می‌کند تا چند Worker بتوانند بدون race condition روی یک حافظه کار کنند. عملیات اتمی یا کامل انجام می‌شود یا نه، و Atomics.wait/notify برای هماهنگی رشته‌هاست.',
@@ -469,8 +469,8 @@ setTimeout(() => {
         tip: 'بدون Atomics، counter[0]++ از سه عملیات خواندن، افزایش و نوشتن تشکیل شده و بین رشته‌ها خراب می‌شود.'
     },
     {
-        id: 'js-l264',
-        num: '264',
+        id: 'js-l265',
+        num: '265',
         title: 'DOM Navigation',
         group: 'JavaScript DOM Navigation',
         summary: 'ناوبری DOM یعنی حرکت بین گره‌ها با ویژگی‌هایی مثل parentNode، children، firstElementChild، nextElementSibling و متد closest. این ویژگی‌ها برای پیمایش درخت بدون انتخابگر کاربرد دارند.',
@@ -518,8 +518,8 @@ setTimeout(() => {
         }
     },
     {
-        id: 'js-l265',
-        num: '265',
+        id: 'js-l266',
+        num: '266',
         title: 'DOM Nodes',
         group: 'JavaScript DOM Navigation',
         summary: 'در DOM همه‌چیز گره (Node) است: عناصر، متن‌ها، صفت‌ها، کامنت‌ها و خود document. هر گره nodeType، nodeName و مقدار دارد و با متدهای append، remove، cloneNode و replaceChild مدیریت می‌شود.',
@@ -572,8 +572,8 @@ setTimeout(() => {
         }
     },
     {
-        id: 'js-l266',
-        num: '266',
+        id: 'js-l267',
+        num: '267',
         title: 'DOM Collections',
         group: 'JavaScript DOM Navigation',
         summary: 'مجموعه‌های DOM مثل HTMLCollection و NodeList فهرست‌های گره‌ها هستند. HTMLCollection زنده (live) است و با تغییر DOM به‌روز می‌شود؛ NodeList از querySelectorAll ثابت (static) است. هر دو ایندکس و length دارند.',
@@ -623,8 +623,8 @@ setTimeout(() => {
         }
     },
     {
-        id: 'js-l267',
-        num: '267',
+        id: 'js-l268',
+        num: '268',
         title: 'DOM Node Lists',
         group: 'JavaScript DOM Navigation',
         summary: 'NodeList فهرستی از گره‌هاست که از querySelectorAll یا childNodes به دست می‌آید. item()، ایندکس و length دارد، forEach دارد ولی متدهای آرایه مثل map را ندارد. با Array.from یا spread می‌توان آن را به آرایه تبدیل کرد.',

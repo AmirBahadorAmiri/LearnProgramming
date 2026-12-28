@@ -456,7 +456,6 @@ ALTER COLUMN priority SET DEFAULT 'medium';
 
 INSERT INTO tickets (id, title) VALUES (3, 'خطای پرداخت');
 -- priority = 'medium'`
-
         },
         tip: 'مقدار DEFAULT را با CHECK هماهنگ کنید؛ مثلاً اگر status فقط pending، paid و cancelled را می‌پذیرد، DEFAULT باید یکی از همین مقادیر باشد تا INSERTهای بدون ستون وضعیت خطا ندهند.'
     }

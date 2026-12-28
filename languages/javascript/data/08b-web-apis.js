@@ -1,60 +1,26 @@
 COURSE_LESSONS.push(
     {
-        id: 'js-l189',
-        num: '189',
-        title: 'Web APIs Introduction',
+        id: 'js-l188',
+        num: '188',
+        title: 'APIs Introduction',
         group: 'JavaScript Web APIs',
-        summary: 'Web APIها رابط‌های آماده‌ای هستند که مرورگر برای تعامل با قابلیت‌های دستگاه و وب در اختیار JavaScript می‌گذارد. این رابط‌ها بخشی از خود زبان نیستند و هر مرورگر آن‌ها را پیاده‌سازی می‌کند. با آن‌ها می‌توان به موقعیت مکانی، حافظه مرورگر، ورودی‌های مختلف، اعتبارسنجی فرم و پردازش‌های پس‌زمینه دسترسی داشت.',
-        points: [
-            'Web API مجموعه‌ای از اشیاء و متدهای از پیش ساخته‌شده است که مرورگر در اختیار JavaScript قرار می‌دهد.',
-            'این APIها بخشی از زبان JavaScript نیستند و پیاده‌سازی آن‌ها به عهده مرورگر است؛ بنابراین پشتیبانی و رفتار آن‌ها بین مرورگرها کمی متفاوت است.',
-            'برخی APIهای رایج عبارت‌اند از DOM، Fetch، Web Storage، Geolocation، Pointer Events و Web Worker.',
-            'برای APIهای حساس مانند Geolocation یا Notification باید از کاربر اجازه بگیرید و صفحه روی HTTPS یا localhost اجرا شود.',
-            'پیش از استفاده از هر API بهتر است پشتیبانی آن را بررسی کنید و برای موارد پشتیبانی‌نشده راه‌حل جایگزین داشته باشید.'
-        ],
-        table: {
-            headers: ['API', 'کاربرد'],
-            rows: [
-                ['DOM', 'تغییر ساختار و محتوای صفحه'],
-                ['Fetch', 'ارسال درخواست HTTP به سرور'],
-                ['Web Storage', 'ذخیره داده در مرورگر'],
-                ['Geolocation', 'دریافت موقعیت مکانی کاربر'],
-                ['Web Worker', 'اجرای کد در رشته پس‌زمینه']
-            ]
-        },
-        code: {
-            caption: 'بررسی پشتیبانی مرورگر از چند Web API',
-            lang: 'javascript',
-            source: `console.log('Geolocation:', 'geolocation' in navigator);
-console.log('LocalStorage:', typeof localStorage !== 'undefined');
-console.log('Fetch:', typeof fetch === 'function');
-console.log('Worker:', typeof Worker === 'function');
-
-// DOM API برای تغییر عنوان صفحه
-document.title = 'نمایش Web APIها';`
-        },
-        tip: 'برای دیدن همه APIهای در دسترس می‌توانید در Console مرورگر عبارت window را تایپ کنید و فهرست ویژگی‌های آن را ببینید.'
-    },
-    {
-        id: 'js-l190',
-        num: '190',
-        title: 'API',
-        group: 'JavaScript Web APIs',
-        summary: 'API یا رابط برنامه‌نویسی، قراردادی است که دو بخش نرم‌افزار از طریق آن با هم ارتباط برقرار می‌کنند. در وب، APIهای مرورگری مانند localStorage مستقیماً در JavaScript در دسترس‌اند و APIهای HTTP مانند REST از طریق fetch با سرور ارتباط می‌گیرند. هر دو نوع به شما اجازه می‌دهند بدون دانستن جزئیات داخلی، از قابلیت آماده استفاده کنید.',
+        summary: 'API یا رابط برنامه‌نویسی قراردادی است که دو بخش نرم‌افزار از طریق آن ارتباط برقرار می‌کنند. در وب، Web APIها رابط‌های آماده‌ای هستند که مرورگر برای تعامل با قابلیت‌های دستگاه و وب در اختیار JavaScript می‌گذارد؛ APIهای HTTP مانند REST هم از طریق fetch با سرور ارتباط می‌گیرند. این رابط‌ها بخشی از خود زبان نیستند و هر مرورگر آن‌ها را پیاده‌سازی می‌کند.',
         points: [
             'API مخفف Application Programming Interface است؛ مجموعه‌ای از قوانین که تعامل بین دو بخش نرم‌افزار را مشخص می‌کند.',
-            'APIهای مرورگری مثل DOM و localStorage مستقیماً روی اشیاء JavaScript در دسترس‌اند.',
-            'APIهای HTTP مثل REST از طریق آدرس، متد (GET، POST و ...) و کد وضعیت با سرور ارتباط برقرار می‌کنند.',
-            'متد fetch یک Promise برمی‌گرداند و پاسخ معمولاً با response.json() به شیء JavaScript تبدیل می‌شود.',
-            'همیشه مقدار response.ok و خطاهای شبکه را بررسی کنید و کد وضعیت‌های 4xx و 5xx را مدیریت کنید.'
+            'Web APIها اشیاء و متدهای از پیش ساخته‌ای هستند که مرورگر در اختیار JavaScript می‌گذارد و بخشی از خود زبان نیستند.',
+            'برخی APIهای مرورگری رایج: DOM، Fetch، Web Storage، Geolocation، Pointer Events و Web Worker.',
+            'APIهای HTTP مانند REST از طریق آدرس (Endpoint)، متد (GET، POST و ...) و کد وضعیت با سرور ارتباط برقرار می‌کنند.',
+            'متد fetch یک Promise برمی‌گرداند و پاسخ معمولاً با response.json() به شیء JavaScript تبدیل می‌شود؛ همیشه response.ok و خطاهای شبکه را بررسی کنید.',
+            'برای APIهای حساس مانند Geolocation یا Notification باید از کاربر اجازه بگیرید و صفحه روی HTTPS یا localhost اجرا شود؛ پیش از استفاده پشتیبانی مرورگر را بررسی کنید.'
         ],
         table: {
-            headers: ['مفهوم', 'توضیح'],
+            headers: ['نوع', 'مثال/مفهوم', 'توضیح'],
             rows: [
-                ['Endpoint', 'آدرس مشخصی که درخواست به آن فرستاده می‌شود'],
-                ['Method', 'نوع عمل مثل GET برای خواندن و POST برای ساخت'],
-                ['Status Code', 'نتیجه درخواست مثل 200 موفق یا 404 پیدا نشد'],
-                ['JSON', 'فرمت رایج تبادل داده که از رشته و شیء پشتیبانی می‌کند']
+                ['Web API', 'DOM', 'تغییر ساختار و محتوای صفحه'],
+                ['Web API', 'Fetch', 'ارسال درخواست HTTP به سرور'],
+                ['Web API', 'Geolocation / Web Worker', 'موقعیت مکانی و پردازش پس‌زمینه'],
+                ['HTTP API', 'Endpoint', 'آدرس مشخصی که درخواست به آن فرستاده می‌شود'],
+                ['HTTP API', 'Method', 'نوع عمل مثل GET برای خواندن و POST برای ساخت']
             ]
         },
         code: {
@@ -75,12 +41,23 @@ document.title = 'نمایش Web APIها';`
 
 getUser();`
         },
-        tip: 'برای تست APIها می‌توانید از ابزارهایی مثل curl، Postman یا تب Network در Developer Tools مرورگر استفاده کنید.'
+        extra: {
+            caption: 'بررسی پشتیبانی مرورگر از چند Web API',
+            lang: 'javascript',
+            source: `console.log('Geolocation:', 'geolocation' in navigator);
+console.log('LocalStorage:', typeof localStorage !== 'undefined');
+console.log('Fetch:', typeof fetch === 'function');
+console.log('Worker:', typeof Worker === 'function');
+
+// DOM API برای تغییر عنوان صفحه
+document.title = 'نمایش Web APIها';`
+        },
+        tip: 'برای دیدن APIهای در دسترس، در Console عبارت window را ببینید؛ برای تست APIهای HTTP از curl، Postman یا تب Network استفاده کنید.'
     },
     {
-        id: 'js-l191',
-        num: '191',
-        title: 'Geolocation API',
+        id: 'js-l189',
+        num: '189',
+        title: 'API Geolocation',
         group: 'JavaScript Web APIs',
         summary: 'Geolocation API به صفحه اجازه می‌دهد موقعیت جغرافیایی دستگاه را با اجازه کاربر دریافت کند. این API از طریق navigator.geolocation در دسترس است و در مرورگرهای دسکتاپ و موبایل کاربرد دارد. دقت موقعیت به منبعی مثل GPS، Wi-Fi یا IP بستگی دارد و ممکن است کمی خطا داشته باشد.',
         points: [
@@ -121,9 +98,9 @@ if ('geolocation' in navigator) {
         tip: 'اگر کاربر اجازه را رد کند، مرورگر آن را برای همان دامنه به خاطر می‌سپارد؛ برای دریافت دوباره باید از تنظیمات سایت اجازه را تغییر دهد.'
     },
     {
-        id: 'js-l192',
-        num: '192',
-        title: 'Web Pointer API',
+        id: 'js-l190',
+        num: '190',
+        title: 'API Web Pointer',
         group: 'JavaScript Web APIs',
         summary: 'Pointer Events همه انواع ورودی اشاره‌گر شامل ماوس، لمس و قلم را در یک مجموعه رویداد یکسان مدیریت می‌کنند. به جای گوش دادن جداگانه به mouse و touch می‌توانید از pointerdown، pointermove، pointerup و pointercancel استفاده کنید. این API برای کشیدن و رها کردن، طراحی با قلم و بازی‌های لمسی مناسب است.',
         points: [
@@ -156,9 +133,9 @@ pad.addEventListener('pointerup', (event) => {
         tip: 'در CSS می‌توانید برای عنصر کشیدنی مقدار touch-action: none قرار دهید تا لمس باعث اسکرول صفحه نشود.'
     },
     {
-        id: 'js-l193',
-        num: '193',
-        title: 'Web Storage API',
+        id: 'js-l191',
+        num: '191',
+        title: 'API Web Storage',
         group: 'JavaScript Web APIs',
         summary: 'Web Storage API دو سازوکار localStorage و sessionStorage برای ذخیره داده‌های متنی در مرورگر فراهم می‌کند. داده‌ها در قالب جفت‌های کلید و مقدار ذخیره می‌شوند و ماندگاری آن‌ها به نوع storage بستگی دارد. این API برای ذخیره تنظیمات کاربر، سبد خرید، پیش‌نویس فرم و حالت رابط کاربری بسیار رایج است.',
         points: [
@@ -189,9 +166,9 @@ localStorage.removeItem('user');`
         tip: 'حجم ذخیره‌سازی معمولاً حدود ۵ مگابایت برای هر دامنه است و ذخیره داده زیاد ممکن است باعث خطای QuotaExceededError شود.'
     },
     {
-        id: 'js-l194',
-        num: '194',
-        title: 'Validation API',
+        id: 'js-l192',
+        num: '192',
+        title: 'API Validation',
         group: 'JavaScript Web APIs',
         summary: 'Constraint Validation API به فرم‌های HTML امکان اعتبارسنجی کامل و بومی می‌دهد. با ویژگی‌هایی مثل required، minlength، pattern و type مرورگر خودش ورودی را بررسی می‌کند و با متدهای checkValidity، reportValidity و setCustomValidity می‌توانید رفتار را سفارشی کنید. این API برای اعتبارسنجی ساده نیازی به کتابخانه اضافه ندارد.',
         points: [
@@ -237,9 +214,9 @@ localStorage.removeItem('user');`
         tip: 'اعتبارسنجی سمت کلاینت تجربه کاربر را بهتر می‌کند اما جای اعتبارسنجی سمت سرور را نمی‌گیرد.'
     },
     {
-        id: 'js-l195',
-        num: '195',
-        title: 'Web Worker API',
+        id: 'js-l193',
+        num: '193',
+        title: 'API Web Worker',
         group: 'JavaScript Web APIs',
         summary: 'Web Worker API به JavaScript اجازه می‌دهد کد را در رشته‌ای جداگانه از رشته اصلی صفحه اجرا کند. این کار برای محاسبات سنگین، پردازش تصویر یا داده‌های حجیم مفید است و از کند شدن رابط کاربری جلوگیری می‌کند. Worker با postMessage و رویداد message با بخش اصلی صفحه ارتباط می‌گیرد و به DOM دسترسی ندارد.',
         points: [

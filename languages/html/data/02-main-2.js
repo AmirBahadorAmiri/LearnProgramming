@@ -1,7 +1,7 @@
 COURSE_LESSONS.push(
     {
         id: 'html-links',
-        num: '16',
+        num: '14',
         title: 'HTML Links',
         group: 'Main HTML',
         summary: 'تگ a برای ایجاد لینک به صفحات دیگر، بخشی از همان صفحه، فایل‌ها یا آدرس‌های خارجی استفاده می‌شود و مهم‌ترین عنصر ناوبری وب است.',
@@ -25,7 +25,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-link-colors',
-        num: '16.1',
+        num: '14.1',
         title: 'Link Colors',
         group: 'Main HTML',
         parent: 'html-links',
@@ -51,7 +51,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-link-bookmarks',
-        num: '16.2',
+        num: '14.2',
         title: 'Link Bookmarks',
         group: 'Main HTML',
         parent: 'html-links',
@@ -78,7 +78,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-images',
-        num: '17',
+        num: '15',
         title: 'HTML Images',
         group: 'Main HTML',
         summary: 'تگ img تصاویر را در صفحه قرار می‌دهد. این عنصر خالی است و src منبع تصویر و alt متن جایگزین را تعیین می‌کند.',
@@ -106,7 +106,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-image-map',
-        num: '17.1',
+        num: '15.1',
         title: 'Image Map',
         group: 'Main HTML',
         parent: 'html-images',
@@ -133,7 +133,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-background-images',
-        num: '17.2',
+        num: '15.2',
         title: 'Background Images',
         group: 'Main HTML',
         parent: 'html-images',
@@ -166,7 +166,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-picture-element',
-        num: '17.3',
+        num: '15.3',
         title: 'The Picture Element',
         group: 'Main HTML',
         parent: 'html-images',
@@ -194,7 +194,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-favicon',
-        num: '18',
+        num: '16',
         title: 'HTML Favicon',
         group: 'Main HTML',
         summary: 'فاوآیکون تصویر کوچک کنار عنوان صفحه در تب مرورگر، بوکمارک‌ها و تب‌های موبایل است و به شناسایی سایت کمک می‌کند.',
@@ -216,7 +216,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-page-title',
-        num: '19',
+        num: '17',
         title: 'HTML Page Title',
         group: 'Main HTML',
         summary: 'عنوان صفحه در تگ title داخل head تعریف می‌شود و در تب مرورگر، نتایج جستجو و بوکمارک‌ها دیده می‌شود.',
@@ -237,7 +237,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-tables',
-        num: '20',
+        num: '18',
         title: 'HTML Tables',
         group: 'Main HTML',
         summary: 'جدول‌ها برای نمایش داده‌های جدولی و ارتباط بین سطرها و ستون‌ها استفاده می‌شوند. از جدول برای چیدمان کل صفحه استفاده نکنید.',
@@ -276,7 +276,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-table-borders',
-        num: '20.1',
+        num: '18.1',
         title: 'Table Borders',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -306,7 +306,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-table-sizes',
-        num: '20.2',
+        num: '18.2',
         title: 'Table Sizes',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -339,7 +339,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-table-headers',
-        num: '20.3',
+        num: '18.3',
         title: 'Table Headers',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -377,7 +377,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-table-padding-spacing',
-        num: '20.4',
+        num: '18.4',
         title: 'Padding & Spacing',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -411,7 +411,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-colspan-rowspan',
-        num: '20.5',
+        num: '18.5',
         title: 'Colspan & Rowspan',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -453,7 +453,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-table-styling',
-        num: '20.6',
+        num: '18.6',
         title: 'Table Styling',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -499,7 +499,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-table-colgroup',
-        num: '20.7',
+        num: '18.7',
         title: 'Table Colgroup',
         group: 'Main HTML',
         parent: 'html-tables',
@@ -507,7 +507,7 @@ COURSE_LESSONS.push(
         points: [
             'colgroup بعد از caption و قبل از thead در جدول قرار می‌گیرد.',
             'هر col می‌تواند span داشته باشد تا چند ستون را با هم پوشش دهد.',
-            'ویژگی‌های محدودی مثل background، width و border روی col اعمال می‌شود؛ برای استایل‌های دیگر ممکن است به سلول‌ها نیاز داشته باشید.'
+            'در CSS، عنصر col فقط چهار ویژگی background، border، visibility و width را به‌طور تضمینی اعمال می‌کند؛ برای رنگ متن، padding یا text-align استایل را روی th/td بگذارید.'
         ],
         code: {
             caption: 'رنگ‌آمیزی ستون‌ها با colgroup',
@@ -526,7 +526,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-lists',
-        num: '21',
+        num: '19',
         title: 'HTML Lists',
         group: 'Main HTML',
         summary: 'لیست‌ها برای نمایش مجموعه‌ای از آیتم‌ها استفاده می‌شوند. HTML سه نوع لیست دارد: نامرتب، مرتب و توصیفی.',
@@ -561,7 +561,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-unordered-lists',
-        num: '21.1',
+        num: '19.1',
         title: 'Unordered Lists',
         group: 'Main HTML',
         parent: 'html-lists',
@@ -588,7 +588,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-ordered-lists',
-        num: '21.2',
+        num: '19.2',
         title: 'Ordered Lists',
         group: 'Main HTML',
         parent: 'html-lists',
@@ -616,7 +616,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-description-lists',
-        num: '21.3',
+        num: '19.3',
         title: 'Description Lists',
         group: 'Main HTML',
         parent: 'html-lists',
@@ -639,59 +639,6 @@ COURSE_LESSONS.push(
     <dt>JavaScript</dt>
     <dd>زبان برنامه‌نویسی سمت مرورگر برای تعامل صفحه</dd>
 </dl>`
-        }
-    },
-    {
-        id: 'html-project-3',
-        num: '22',
-        title: 'HTML Project III',
-        group: 'Main HTML',
-        summary: 'در این پروژه یک صفحه برنامه هفتگی با جدول و فهرست وظایف می‌سازید تا جدول‌ها، ادغام سلول‌ها و لیست‌ها را در عمل تمرین کنید.',
-        steps: [
-            'یک جدول با ستون‌های روز، صبح و عصر بسازید.',
-            'سرستون گروهی با colspan یا rowspan به کار ببرید.',
-            'یک لیست نامرتب برای اولویت‌های هفته و یک لیست مرتب برای مراحل آماده‌سازی قرار دهید.',
-            'جدول را با CSS ساده راه‌راه و خوانا کنید.'
-        ],
-        code: {
-            caption: 'راه‌حل پروژه برنامه هفتگی',
-            lang: 'html',
-            source: `<style>
-    table { border-collapse: collapse; width: 100%; }
-    th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: right; }
-    th { background: #f1f5f9; }
-    tbody tr:nth-child(even) { background: #f8fafc; }
-</style>
-
-<h1>برنامه هفتگی</h1>
-<table>
-    <thead>
-        <tr>
-            <th rowspan="2">روز</th>
-            <th colspan="2">بازه کاری</th>
-        </tr>
-        <tr><th>صبح</th><th>عصر</th></tr>
-    </thead>
-    <tbody>
-        <tr><th scope="row">شنبه</th><td>جلسه تیم</td><td>کدنویسی</td></tr>
-        <tr><th scope="row">یکشنبه</th><td>بازبینی کد</td><td>مطالعه</td></tr>
-        <tr><th scope="row">دوشنبه</th><td>توسعه قابلیت</td><td>رفع باگ</td></tr>
-    </tbody>
-</table>
-
-<h2>اولویت‌های هفته</h2>
-<ul>
-    <li>تکمیل صفحه اصلی</li>
-    <li>بهینه‌سازی تصاویر</li>
-    <li>نوشتن راهنمای کاربر</li>
-</ul>
-
-<h2>مراحل انتشار</h2>
-<ol>
-    <li>آزمایش نهایی</li>
-    <li>بارگذاری روی سرور</li>
-    <li>بررسی لینک‌ها</li>
-</ol>`
         }
     }
 );

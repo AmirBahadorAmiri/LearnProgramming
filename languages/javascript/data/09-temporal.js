@@ -1,9 +1,9 @@
 COURSE_LESSONS.push(
     {
-        id: 'js-l196',
-        num: '196',
+        id: 'js-l194',
+        num: '194',
         title: 'Temporal Introduction',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal یک API جدید و مدرن برای کار با تاریخ و زمان در جاوااسکریپت است که جایگزین شیء قدیمی Date طراحی شده است. Temporal انواع مختلفی برای زمان مطلق، تاریخ محلی، ساعت و بازهٔ زمانی دارد و از تغییرناپذیری (immutable) بودن و دقت نانوثانیه پشتیبانی می‌کند.',
         points: [
             'Temporal یک ویژگی نسبتاً جدید زبان است که توسط TC39 استاندارد شده؛ پشتیبانی بومی در مرورگرهای جدید اضافه شده ولی در برخی مرورگرها و نسخه‌های قدیمی‌تر ممکن است موجود نباشد.',
@@ -39,10 +39,10 @@ console.log(date.toString());     // 2026-12-26 (تغییر نکرد)`
         tip: 'قبل از استفاده در پروژه، پشتیبانی مرورگر را در MDN یا caniuse بررسی کنید و در صورت نیاز polyfill را بارگذاری کنید.'
     },
     {
-        id: 'js-l197',
-        num: '197',
+        id: 'js-l195',
+        num: '195',
         title: 'Temporal Why',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'شیء Date که در سال ۱۹۹۵ طراحی شد، مشکلات فراوانی دارد: تغییرپذیری، ماه‌های صفر-مبنا، نداشتن منطقهٔ زمانی واقعی و API گیج‌کننده. Temporal برای حل همین مشکلات ساخته شده است.',
         points: [
             'در Date، ماه از ۰ شروع می‌شود: new Date(2026, 11, 26) یعنی ۲۶ دسامبر.',
@@ -82,10 +82,10 @@ console.log(t.year, t2.year);  // 2026 2030`
         }
     },
     {
-        id: 'js-l198',
-        num: '198',
+        id: 'js-l196',
+        num: '196',
         title: 'Temporal vs Date',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'در این درس تفاوت‌های عملی Date و Temporal را می‌بینیم: ساخت، خواندن اجزا، محاسبه و مقایسه. Temporal برای هر کار متد روشن‌تر و نتیجهٔ قابل پیش‌بینی‌تری می‌دهد.',
         points: [
             'ساخت تاریخ: new Date(2026, 11, 26) در برابر Temporal.PlainDate.from({ year, month, day }).',
@@ -116,16 +116,16 @@ console.log(a.equals(b));                        // false`
         tip: 'Temporal از تاریخ‌های میلادی (ISO 8601) به‌عنوان پیش‌فرض استفاده می‌کند و تقویم‌های دیگر مثل اسلامی را هم پشتیبانی می‌کند.'
     },
     {
-        id: 'js-l199',
-        num: '199',
+        id: 'js-l197',
+        num: '197',
         title: 'Temporal Duration',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.Duration یک بازهٔ زمانی مثل «۳ روز و ۴ ساعت» را نشان می‌دهد. Duration به تاریخ خاصی وصل نیست و می‌توان آن را به انواع Temporal افزود یا از آن کم کرد. مقدارها می‌توانند منفی باشند.',
         points: [
             'با new Temporal.Duration(years, months, weeks, days, hours, minutes, seconds, ...) ساخته می‌شود.',
             'Temporal.Duration.from({ days: 3, hours: 4 }) روش خواناتر ساخت است.',
             'ویژگی‌ها: years، months، weeks، days، hours، minutes، seconds، milliseconds، microseconds و nanoseconds.',
-            'total(unit) کل مدت را برحسب یک واحد می‌دهد؛ مثلاً total({ unit: \'hours\' }).',
+            "total(unit) کل مدت را برحسب یک واحد می‌دهد؛ مثلاً total({ unit: 'hours' }).",
             'add() و subtract() دو Duration را ترکیب می‌کنند و with() یک جزء را تغییر می‌دهد.'
         ],
         code: {
@@ -150,14 +150,14 @@ console.log(date.subtract({ weeks: 1 }).toString()); // 2026-12-19`
         }
     },
     {
-        id: 'js-l200',
-        num: '200',
+        id: 'js-l198',
+        num: '198',
         title: 'Temporal Instant',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.Instant یک لحظهٔ مطلق و دقیق در زمان است، مستقل از هر منطقهٔ زمانی؛ مثل timestamp ولی با دقت نانوثانیه. Instant برای ثبت رویدادها و ذخیرهٔ زمان در سرور مناسب است.',
         points: [
             'Temporal.Now.instant() لحظهٔ فعلی را می‌دهد.',
-            'Temporal.Instant.from(\'2026-12-26T10:00:00Z\') از رشتهٔ ISO با Z می‌سازد.',
+            "Temporal.Instant.from('2026-12-26T10:00:00Z') از رشتهٔ ISO با Z می‌سازد.",
             'epochMilliseconds و epochNanoseconds فاصله از Epoch (۱۹۷۰) را می‌دهند.',
             'toZonedDateTimeISO(zone) آن را با منطقهٔ زمانی تبدیل می‌کند.',
             'fromEpochMilliseconds(ms) معادل مستقیم new Date(ms) است.'
@@ -182,13 +182,13 @@ console.log(fromMs.toString());       // 1970-01-01T00:00:00Z`
         tip: 'همیشه زمان رویدادها را به‌صورت Instant (UTC) ذخیره کنید و فقط هنگام نمایش به منطقهٔ زمانی کاربر تبدیل کنید.'
     },
     {
-        id: 'js-l201',
-        num: '201',
+        id: 'js-l199',
+        num: '199',
         title: 'Temporal PlainDateTime',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.PlainDateTime تاریخ و ساعت را بدون منطقهٔ زمانی نگه می‌دارد. مناسب زمانی است که ساعت «دیواری» مهم است ولی منطقهٔ زمانی مشخص نیست؛ مثل زمان ثبت‌شده در فرم یا یک قرار ملاقات که بعداً منطقهٔ آن مشخص می‌شود.',
         points: [
-            'با Temporal.PlainDateTime.from(\'2026-12-26T14:30\') یا از اجزا ساخته می‌شود.',
+            "با Temporal.PlainDateTime.from('2026-12-26T14:30') یا از اجزا ساخته می‌شود.",
             'ویژگی‌ها: year، month، day، hour، minute، second و millisecond.',
             'with() یک یا چند جزء را تغییر می‌دهد و شیء جدید می‌دهد.',
             'toZonedDateTime(zone) آن را با یک منطقهٔ زمانی کامل می‌کند.',
@@ -214,13 +214,13 @@ console.log(dt.toPlainTime().toString()); // 14:30:00`
         }
     },
     {
-        id: 'js-l202',
-        num: '202',
+        id: 'js-l200',
+        num: '200',
         title: 'Temporal PlainDate',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.PlainDate فقط تاریخ (سال، ماه، روز) را نگه می‌دارد بدون ساعت و منطقهٔ زمانی. مناسب تاریخ تولد، سررسید و اعتبار قرارداد است. گاهی روز هفته و شمارهٔ هفته را هم می‌دهد.',
         points: [
-            'با Temporal.PlainDate.from(\'2026-12-26\') یا از اجزا ساخته می‌شود.',
+            "با Temporal.PlainDate.from('2026-12-26') یا از اجزا ساخته می‌شود.",
             'dayOfWeek (۱ برای دوشنبه تا ۷ برای یکشنبه) و dayOfYear را می‌دهد.',
             'add() و subtract() برای محاسبهٔ تاریخ‌های دیگر.',
             'until() و since() اختلاف را به‌صورت Duration برمی‌گردانند.',
@@ -248,13 +248,13 @@ console.log(age.years, age.months);`
         }
     },
     {
-        id: 'js-l203',
-        num: '203',
+        id: 'js-l201',
+        num: '201',
         title: 'Temporal PlainYearMonth',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.PlainYearMonth فقط سال و ماه را نگه می‌دارد؛ مثل «دسامبر ۲۰۲۶». برای گزارش ماهانه، فاکتورها و فیلترهای ماه مناسب است و می‌توان از آن یک روز خاص ساخت.',
         points: [
-            'با Temporal.PlainYearMonth.from(\'2026-12\') ساخته می‌شود.',
+            "با Temporal.PlainYearMonth.from('2026-12') ساخته می‌شود.",
             'ویژگی‌ها: year، month و daysInMonth (تعداد روز ماه).',
             'toPlainDate({ day }) یک تاریخ کامل از آن می‌سازد.',
             'add() و subtract() ماه‌ها یا سال‌ها را جابه‌جا می‌کنند.',
@@ -280,13 +280,13 @@ console.log(ym.until(next).months); // 1`
         }
     },
     {
-        id: 'js-l204',
-        num: '204',
+        id: 'js-l202',
+        num: '202',
         title: 'Temporal PlainMonthDay',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.PlainMonthDay فقط ماه و روز را نگه می‌دارد؛ مثل «۲۶ دسامبر». مناسب تاریخ‌های تکرارشوندهٔ سالانه مثل روز تولد و سالگرد است.',
         points: [
-            'با Temporal.PlainMonthDay.from(\'12-26\') ساخته می‌شود.',
+            "با Temporal.PlainMonthDay.from('12-26') ساخته می‌شود.",
             'ویژگی‌ها: monthCode (مثل M12) و day.',
             'toPlainDate({ year }) یک تاریخ کامل با سال دلخواه می‌سازد.',
             'parse رشته‌های --12-26 و 12-26 پشتیبانی می‌شود.',
@@ -308,13 +308,13 @@ console.log(leap.toPlainDate({ year: 2028 }).toString()); // 2028-02-29`
         }
     },
     {
-        id: 'js-l205',
-        num: '205',
+        id: 'js-l203',
+        num: '203',
         title: 'Temporal PlainTime',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.PlainTime فقط ساعت روز را نگه می‌دارد: ساعت، دقیقه، ثانیه و بخش کسری. برای ساعت باز شدن فروشگاه یا زمان شروع برنامهٔ روزانه مناسب است و با PlainDate ترکیب می‌شود تا PlainDateTime ساخته شود.',
         points: [
-            'با Temporal.PlainTime.from(\'14:30:00\') ساخته می‌شود.',
+            "با Temporal.PlainTime.from('14:30:00') ساخته می‌شود.",
             'ویژگی‌ها: hour، minute، second، millisecond و microsecond.',
             'round() ساعت را به واحد دلخواه گرد می‌کند.',
             'plainDate.toPlainDateTime(time) تاریخ و ساعت را ترکیب می‌کند.',
@@ -337,15 +337,15 @@ console.log(t.add({ hours: 10 }).toString());  // 00:30:15 (wrap)`
         }
     },
     {
-        id: 'js-l206',
-        num: '206',
+        id: 'js-l204',
+        num: '204',
         title: 'Temporal ZonedDate',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.ZonedDateTime تاریخ و ساعت را به‌همراه یک منطقهٔ زمانی IANA کامل نگه می‌دارد و به‌درستی با ساعت تابستانی/زمستانی و کبیسه رفتار می‌کند. برای نمایش زمان محلی کاربر بهترین انتخاب است.',
         points: [
             'منطقهٔ زمانی با نام IANA مثل Asia/Tehran یا Europe/Paris مشخص می‌شود.',
             'Temporal.Now.zonedDateTimeISO(zone) زمان فعلی در آن منطقه را می‌دهد.',
-            'Temporal.ZonedDateTime.from(\'2026-06-21T10:00[Asia/Tehran]\') از رشتهٔ کامل می‌سازد.',
+            "Temporal.ZonedDateTime.from('2026-06-21T10:00[Asia/Tehran]') از رشتهٔ کامل می‌سازد.",
             'withTimeZone(zone) همان لحظه را در منطقهٔ دیگری نشان می‌دهد.',
             'hour را به‌صورت محلی می‌دهد و با تغییر DST خودکار تنظیم می‌شود.'
         ],
@@ -369,20 +369,20 @@ const meeting = Temporal.ZonedDateTime.from(
 );
 console.log(meeting.toInstant().epochMilliseconds);`
         },
-        tip: 'نام منطقهٔ زمانی را از کاربر بگیرید (Intl.supportedValuesOf(\'timeZone\')) و هرگز از اختلاف ثابت مثل +03:30 استفاده نکنید.'
+        tip: "نام منطقهٔ زمانی را از کاربر بگیرید (Intl.supportedValuesOf('timeZone')) و هرگز از اختلاف ثابت مثل +03:30 استفاده نکنید."
     },
     {
-        id: 'js-l207',
-        num: '207',
+        id: 'js-l205',
+        num: '205',
         title: 'Temporal Now',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal.Now مجموعهٔ توابعی است که زمان فعلی سیستم را به انواع مختلف Temporal تبدیل می‌کند. بسته به نیاز می‌توان لحظهٔ مطلق، تاریخ محلی یا زمان با منطقهٔ زمانی گرفت.',
         points: [
             'Temporal.Now.instant() لحظهٔ مطلق فعلی (UTC) را می‌دهد.',
             'Temporal.Now.plainDateTimeISO() تاریخ و ساعت محلی سیستم را می‌دهد.',
             'Temporal.Now.plainDateISO() فقط تاریخ محلی امروز را می‌دهد.',
             'Temporal.Now.zonedDateTimeISO() زمان فعلی با منطقهٔ زمانی سیستم را می‌دهد.',
-            'توابع تاریخ و ساعت محلی می‌توانند منطقهٔ زمانی اختیاری بگیرند؛ مثلاً Temporal.Now.zonedDateTimeISO(\'UTC\').'
+            "توابع تاریخ و ساعت محلی می‌توانند منطقهٔ زمانی اختیاری بگیرند؛ مثلاً Temporal.Now.zonedDateTimeISO('UTC')."
         ],
         table: {
             headers: ['تابع', 'خروجی'],
@@ -410,10 +410,10 @@ console.log(inTokyo.hour);`
         }
     },
     {
-        id: 'js-l208',
-        num: '208',
+        id: 'js-l206',
+        num: '206',
         title: 'Temporal Arithmetic',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'محاسبات تاریخ در Temporal با add()، subtract() و with() انجام می‌شود و همیشه نتیجه یک شیء جدید است. رفتار محاسبات با گزینهٔ overflow قابل کنترل است: چه اتفاقی بیفتد اگر نتیجه تاریخ نامعتبر باشد.',
         points: [
             'add({ days: 1 }) و subtract({ weeks: 2 }) یک Duration یا آبجکت مشابه اضافه/کم می‌کنند.',
@@ -446,10 +446,10 @@ console.log(earlier.toString());  // 2025-12-31`
         }
     },
     {
-        id: 'js-l209',
-        num: '209',
+        id: 'js-l207',
+        num: '207',
         title: 'Temporal Since / Until',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'since() و until() اختلاف بین دو زمان را به‌صورت Duration برمی‌گردانند. a.until(b) اختلاف از a تا b را می‌سنجد و a.since(b) اختلاف از b تا a را.',
         points: [
             'a.until(b) اختلاف از a تا b را می‌دهد؛ اگر b بعد از a باشد نتیجه مثبت است.',
@@ -478,10 +478,10 @@ console.log(start.since(end, { largestUnit: 'months' }).months);  // -5`
         }
     },
     {
-        id: 'js-l210',
-        num: '210',
+        id: 'js-l208',
+        num: '208',
         title: 'Temporal Compare',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'برای مقایسهٔ دو زمان Temporal سه راه اصلی وجود دارد: equals() برای برابری، compare() برای ترتیب و عملگرهای < و > روی epochNano برای Instant. compare همیشه 1-، 0 یا 1 برمی‌گرداند.',
         points: [
             'a.equals(b) فقط وقتی true است که هر دو یک مقدار داشته باشند.',
@@ -510,10 +510,10 @@ console.log(i1.epochNanoseconds < i2.epochNanoseconds); // true`
         }
     },
     {
-        id: 'js-l211',
-        num: '211',
+        id: 'js-l209',
+        num: '209',
         title: 'Temporal Conversion',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'تبدیل بین انواع Temporal با متدهای toPlainDate، toPlainTime، toZonedDateTime و toInstant انجام می‌شود. هر تبدیل که اطلاعات از دست بدهد صریح است و به منطقهٔ زمانی نیاز دارد.',
         points: [
             'ZonedDateTime.toInstant() لحظهٔ مطلق را می‌دهد.',
@@ -546,10 +546,10 @@ console.log(fromPdt.equals(zdt));  // true`
         }
     },
     {
-        id: 'js-l212',
-        num: '212',
+        id: 'js-l210',
+        num: '210',
         title: 'Temporal Formats',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal از قالب ISO 8601 برای رشته‌ها استفاده می‌کند: 2026-12-26 برای تاریخ، 14:30 برای ساعت، Z برای UTC و [Asia/Tehran] برای منطقهٔ زمانی. parse سخت‌گیرانه است و برای قالب‌های دیگر باید از Intl.DateTimeFormat استفاده کرد.',
         points: [
             'toString() همیشه قالب ISO 8601 برمی‌گرداند.',
@@ -592,10 +592,10 @@ console.log(fmt.format(zdt.toInstant().epochMilliseconds));`
         }
     },
     {
-        id: 'js-l213',
-        num: '213',
+        id: 'js-l211',
+        num: '211',
         title: 'Temporal Mistakes',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'کار با Temporal ساده‌تر از Date است اما اشتباه‌های رایجی دارد: فراموش کردن منطقهٔ زمانی، مقایسهٔ رشته‌ها، سنجیدن برابری با === و انتظار پشتیبانی بومی در همهٔ مرورگرها.',
         points: [
             'تبدیل Instant به PlainDate بدون منطقهٔ زمانی ممکن نیست؛ حتماً zone بدهید.',
@@ -627,10 +627,10 @@ console.log(tomorrow.toString()); // 2026-01-02`
         }
     },
     {
-        id: 'js-l214',
-        num: '214',
+        id: 'js-l212',
+        num: '212',
         title: 'Temporal Migrate',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'مهاجرت از Date به Temporal مرحله‌ای انجام می‌شود: اول polyfill اضافه شود، بعد هر new Date() با نوع مناسب Temporal جایگزین شود. جدول تناظر متدها این کار را ساده می‌کند.',
         points: [
             'new Date() معادل Temporal.Now.zonedDateTimeISO() یا Temporal.Now.instant() است.',
@@ -674,10 +674,10 @@ console.log(nextWeek()); // مثلاً 2027-01-02`
         }
     },
     {
-        id: 'js-l215',
-        num: '215',
+        id: 'js-l213',
+        num: '213',
         title: 'Temporal Standards',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'Temporal یک پیشنهاد (proposal) در TC39 است و در مسیر استانداردسازی قرار دارد. این درس وضعیت آن، مرحلهٔ فعلی، پشتیبانی مرورگرها و رابطهٔ آن با ISO 8601 و تقویم‌ها را بررسی می‌کند.',
         points: [
             'Temporal پیشنهادی در TC39 است و وضعیت آن را در GitHub tc39/proposal-temporal دنبال کنید.',
@@ -699,10 +699,10 @@ console.log(nextWeek()); // مثلاً 2027-01-02`
         tip: 'قبل از تصمیم برای استفاده در پروژهٔ واقعی، جدول پشتیبانی را در MDN یا caniuse بررسی کنید.'
     },
     {
-        id: 'js-l216',
-        num: '216',
+        id: 'js-l214',
+        num: '214',
         title: 'Temporal Reference',
-        group: 'JavaScript Advanced: Temporal',
+        group: 'JavaScript Temporal',
         summary: 'این درس مرجع سریع Temporal است: انواع، متدهای ساخت، محاسبات، مقایسه و تبدیل. برای کارهای روزمره همین جدول‌ها کافی است.',
         points: [
             'انواع اصلی: Instant، ZonedDateTime، PlainDateTime، PlainDate، PlainTime، PlainYearMonth، PlainMonthDay و Duration.',
@@ -715,7 +715,7 @@ console.log(nextWeek()); // مثلاً 2027-01-02`
             headers: ['کار', 'نمونه'],
             rows: [
                 ['الان', 'Temporal.Now.plainDateISO()'],
-                ['از رشته', 'Temporal.PlainDate.from(\'2026-12-26\')'],
+                ['از رشته', "Temporal.PlainDate.from('2026-12-26')"],
                 ['افزودن روز', 'date.add({ days: 7 })'],
                 ['تغییر جزء', 'date.with({ day: 1 })'],
                 ['اختلاف', 'a.until(b).days'],

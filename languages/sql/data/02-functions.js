@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-aggregate-functions',
         num: '15',
         title: 'SQL Aggregate Functions',
-        group: 'SQL Functions',
+        group: 'SQL Aggregate Functions',
         summary: 'توابع تجمعی چند ردیف را به یک مقدار خلاصه تبدیل می‌کنند. MIN، MAX، COUNT، SUM و AVG پرکاربردترین آن‌ها هستند و معمولاً همراه GROUP BY برای گزارش‌گیری استفاده می‌شوند.',
         points: [
             'توابع تجمعی روی مجموعه‌ای از ردیف‌ها کار می‌کنند و یک مقدار برمی‌گردانند؛ مثلاً COUNT(*) تعداد ردیف‌ها، SUM(amount) جمع مبلغ‌ها و AVG(age) میانگین سن را می‌دهد.',
@@ -57,7 +57,7 @@ ORDER BY customer_count DESC;`
         id: 'sql-min',
         num: '16',
         title: 'SQL MIN()',
-        group: 'SQL Functions',
+        group: 'SQL Aggregate Functions',
         summary: 'تابع MIN کوچک‌ترین مقدار غیرNULL یک ستون را برمی‌گرداند. روی اعداد، تاریخ‌ها و رشته‌ها (بر اساس ترتیب Collation) کار می‌کند.',
         points: [
             'ساختار: SELECT MIN(column) FROM table WHERE condition; شرط WHERE قبل از محاسبه MIN اعمال می‌شود.',
@@ -96,7 +96,7 @@ ORDER BY price ASC;`
         id: 'sql-max',
         num: '17',
         title: 'SQL MAX()',
-        group: 'SQL Functions',
+        group: 'SQL Aggregate Functions',
         summary: 'تابع MAX بزرگ‌ترین مقدار غیرNULL یک ستون را برمی‌گرداند. برای پیدا کردن بیشترین مبلغ، جدیدترین تاریخ یا بزرگ‌ترین مقدار عددی کاربرد دارد.',
         points: [
             'ساختار: SELECT MAX(column) FROM table WHERE condition; مانند MIN، ابتدا ردیف‌ها با WHERE محدود می‌شوند و سپس MAX محاسبه می‌شود.',
@@ -131,7 +131,7 @@ ORDER BY max_salary DESC;`
         id: 'sql-count',
         num: '18',
         title: 'SQL COUNT()',
-        group: 'SQL Functions',
+        group: 'SQL Aggregate Functions',
         summary: 'تابع COUNT تعداد ردیف‌ها یا مقادیر غیرNULL را می‌شمارد. تفاوت COUNT(*) با COUNT(column) و COUNT(DISTINCT column) یکی از پرتکرارترین سوال‌های SQL است.',
         points: [
             'COUNT(*) همه ردیف‌های نتیجه را می‌شمارد، حتی اگر بعضی یا همه ستون‌های آن‌ها NULL باشد.',
@@ -177,7 +177,7 @@ ORDER BY customer_count DESC;`
         id: 'sql-sum',
         num: '19',
         title: 'SQL SUM()',
-        group: 'SQL Functions',
+        group: 'SQL Aggregate Functions',
         summary: 'تابع SUM جمع مقادیر عددی یک ستون را محاسبه می‌کند. این تابع NULLها را نادیده می‌گیرد و برای جمع فروش، بودجه، موجودی و مقادیر مشابه کاربرد دارد.',
         points: [
             'ساختار: SELECT SUM(column) FROM table WHERE condition; فقط ردیف‌هایی که WHERE آن‌ها را تأیید کند در جمع وارد می‌شوند.',
@@ -212,7 +212,7 @@ ORDER BY total_amount DESC;`
         id: 'sql-avg',
         num: '20',
         title: 'SQL AVG()',
-        group: 'SQL Functions',
+        group: 'SQL Aggregate Functions',
         summary: 'تابع AVG میانگین مقادیر عددی غیرNULL یک ستون را برمی‌گرداند. چون NULLها در صورت و مخرج لحاظ نمی‌شوند، درک رفتار آن برای گزارش‌های درست اهمیت زیادی دارد.',
         points: [
             'ساختار: SELECT AVG(column) FROM table WHERE condition; میانگین فقط از ردیف‌هایی محاسبه می‌شود که شرط WHERE را دارند.',

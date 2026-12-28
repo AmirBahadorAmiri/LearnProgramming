@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-like',
         num: '21',
         title: 'SQL LIKE',
-        group: 'SQL Filtering',
+        group: 'SQL Filtering and Aliases',
         summary: 'عملگر LIKE برای تطبیق الگوی متنی در بند WHERE استفاده می‌شود. با ترکیب آن با کاراکترهای عام (Wildcards) می‌توانید نام‌هایی که با عبارت خاصی شروع، تمام یا شامل بخشی هستند را پیدا کنید.',
         points: [
             'ساختار: WHERE column LIKE \'pattern\'; الگو داخل نقل‌قول تک نوشته می‌شود و می‌تواند شامل متن ثابت و کاراکترهای عام باشد.',
@@ -65,7 +65,7 @@ WHERE code LIKE 'A\\_%' ESCAPE '\\';
         id: 'sql-wildcards',
         num: '22',
         title: 'SQL Wildcards',
-        group: 'SQL Filtering',
+        group: 'SQL Filtering and Aliases',
         summary: 'کاراکترهای عام در LIKE جایگزین بخش‌های نامشخص الگو می‌شوند. % و _ استاندارد هستند و برخی پایگاه‌داده‌ها مثل SQL Server کلاس‌های کاراکتری [abc] را هم پشتیبانی می‌کنند.',
         points: [
             '% (Percent) هر تعداد کاراکتر از صفر تا بی‌نهایت را نمایندگی می‌کند؛ \'A%\' یعنی شروع با A و \'%A\' یعنی پایان با A.',
@@ -128,7 +128,7 @@ WHERE name LIKE '50\\%%' ESCAPE '\\';`
         id: 'sql-in',
         num: '23',
         title: 'SQL IN',
-        group: 'SQL Filtering',
+        group: 'SQL Filtering and Aliases',
         summary: 'عملگر IN بررسی می‌کند که آیا مقدار یک ستون با یکی از مقادیر فهرست یا نتیجه یک زیرپرس‌وجو برابر است. IN جایگزین کوتاه‌تری برای زنجیره‌ای از ORهاست.',
         points: [
             'ساختار: WHERE column IN (value1, value2, value3); اگر مقدار ستون با هر یک از مقادیر برابر باشد، شرط true است.',
@@ -193,7 +193,7 @@ WHERE NOT EXISTS (
         id: 'sql-between',
         num: '24',
         title: 'SQL BETWEEN',
-        group: 'SQL Filtering',
+        group: 'SQL Filtering and Aliases',
         summary: 'عملگر BETWEEN بررسی می‌کند که مقدار یک ستون در یک بازه باشد. این بازه در دو سر شامل مقدار شروع و پایان است و برای اعداد و تاریخ‌ها کاربرد زیادی دارد.',
         points: [
             'ساختار: WHERE column BETWEEN value1 AND value2; معادل column >= value1 AND column <= value2 است؛ یعنی هر دو مرز شامل می‌شوند.',
@@ -244,7 +244,7 @@ WHERE order_date >= '2026-01-01'
         id: 'sql-aliases',
         num: '25',
         title: 'SQL Aliases',
-        group: 'SQL Filtering',
+        group: 'SQL Filtering and Aliases',
         summary: 'نام مستعار (Alias) یک نام موقت و خوانا برای ستون یا جدول است. برای ستون‌ها ظاهر خروجی و نام ستون‌های محاسباتی را بهتر می‌کند و برای جدول‌ها نوشتن JOINهای کوتاه و خوانا را ممکن می‌سازد.',
         points: [
             'ساختار نام مستعار ستون: SELECT column_name AS alias_name FROM table; کلمه AS اختیاری است و می‌توان آن را حذف کرد، اما نوشتنش خوانایی را بیشتر می‌کند.',

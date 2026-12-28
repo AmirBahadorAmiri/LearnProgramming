@@ -1,7 +1,7 @@
 COURSE_LESSONS.push(
     {
-        id: 'js-l268',
-        num: '268',
+        id: 'js-l269',
+        num: '269',
         title: 'JavaScript Graphics',
         group: 'JavaScript Graphics',
         summary: 'گرافیک در وب دو راه بومی دارد: SVG (برداری مبتنی بر XML) و Canvas (نقشهٔ بیتی که با JavaScript رسم می‌شود). برای نمودارها کتابخانه‌هایی مثل Chart.js، Plotly، Google Charts و D3.js ساخته شده‌اند که همه روی این دو بنا می‌شوند.',
@@ -43,14 +43,14 @@ COURSE_LESSONS.push(
         }
     },
     {
-        id: 'js-l269',
-        num: '269',
+        id: 'js-l270',
+        num: '270',
         title: 'JavaScript Canvas',
         group: 'JavaScript Graphics',
-        summary: 'Canvas با عنصر <canvas> ساخته و با getContext(\'2d\') زمینهٔ رسم دو‌بعدی گرفته می‌شود. با متدهای fillRect، strokeRect، beginPath، arc، lineTo، fillText و drawImage شکل و متن و تصویر رسم می‌شود.',
+        summary: "Canvas با عنصر <canvas> ساخته و با getContext('2d') زمینهٔ رسم دو‌بعدی گرفته می‌شود. با متدهای fillRect، strokeRect، beginPath، arc، lineTo، fillText و drawImage شکل و متن و تصویر رسم می‌شود.",
         points: [
             'canvas با width و height در HTML اندازه می‌گیرد؛ CSS اندازهٔ نمایش را تعیین می‌کند.',
-            'getContext(\'2d\') شیئی با متدهای رسم می‌دهد؛ فقط یک بار ساخته شود.',
+            "getContext('2d') شیئی با متدهای رسم می‌دهد؛ فقط یک بار ساخته شود.",
             'fillStyle و strokeStyle رنگ و lineWidth پهنای خط را تعیین می‌کنند.',
             'beginPath یک مسیر جدید شروع و fill/stroke آن را پر یا خط می‌کشد.',
             'clearRect ناحیه‌ای را پاک می‌کند؛ برای انیمیشن هر فریم پاک و دوباره رسم کنید.'
@@ -107,8 +107,8 @@ COURSE_LESSONS.push(
         tip: 'برای صفحه‌نمایش‌های با تراکم بالا (Retina) اندازهٔ canvas را دو برابر display و آن را با CSS نصف نمایش دهید.'
     },
     {
-        id: 'js-l270',
-        num: '270',
+        id: 'js-l271',
+        num: '271',
         title: 'JavaScript Plotly',
         group: 'JavaScript Graphics',
         summary: 'Plotly.js کتابخانهٔ نمودارهای تعاملی و علمی است که با یک JSON تنظیمات نمودار می‌سازد. نمودارهای خطی، میله‌ای، پراکندگی، سه‌بعدی و نقشه دارد و به‌صورت پیش‌فرض zoom و tooltip دارد.',
@@ -148,8 +148,8 @@ COURSE_LESSONS.push(
         tip: 'Plotly حجم زیادی دارد؛ اگر فقط نمودار ساده لازم است از Chart.js استفاده کنید.'
     },
     {
-        id: 'js-l271',
-        num: '271',
+        id: 'js-l272',
+        num: '272',
         title: 'JavaScript Chart.js',
         group: 'JavaScript Graphics',
         summary: 'Chart.js کتابخانهٔ سبک و محبوب نمودارهاست که با Canvas کار می‌کند. با یک آبجکت ساده شامل type، data و options نمودارهای خطی، میله‌ای، دایره‌ای، رادار و حبابی می‌سازد و به‌صورت پیش‌فرض responsive و تعاملی است.',
@@ -195,13 +195,13 @@ COURSE_LESSONS.push(
         }
     },
     {
-        id: 'js-l272',
-        num: '272',
-        title: 'JavaScript Google Chart',
+        id: 'js-l273',
+        num: '273',
+        title: 'JavaScript Google Charts',
         group: 'JavaScript Graphics',
         summary: 'Google Charts کتابخانهٔ رایگان گوگل برای رسم نمودارهاست که از Google Charts API بارگذاری می‌شود. با google.charts.load و DataTable داده می‌سازد و با draw رسم می‌کند. انواع نمودار زیادی دارد و مستندات گوگل پشتیبانی می‌شود.',
         points: [
-            'بارگذاری: https://www.gstatic.com/charts/loader.js و سپس google.charts.load(\'current\', { packages: [\'corechart\'] }).',
+            "بارگذاری: https://www.gstatic.com/charts/loader.js و سپس google.charts.load('current', { packages: ['corechart'] }).",
             'داده با DataTable و addRows ساخته می‌شود.',
             'setOnLoadCallback تابع رسم را بعد از آماده‌شدن کتابخانه اجرا می‌کند.',
             'انواع: PieChart، BarChart، LineChart، ColumnChart، AreaChart و...',
@@ -246,8 +246,8 @@ COURSE_LESSONS.push(
         tip: 'Google Charts از سرور گوگل بارگذاری می‌شود؛ برای پروژه‌های داخل شبکهٔ بسته از Chart.js یا Plotly (نسخهٔ local) استفاده کنید.'
     },
     {
-        id: 'js-l273',
-        num: '273',
+        id: 'js-l274',
+        num: '274',
         title: 'JavaScript D3.js',
         group: 'JavaScript Graphics',
         summary: 'D3.js (Data-Driven Documents) کتابخانهٔ قدرتمند Visualization است که SVG را با داده ترکیب می‌کند. D3 با انتخاب عناصر، اتصال داده (data join) و مقیاس‌ها (scales) نمودارهای کاملاً سفارشی می‌سازد. یادگیری آن سخت‌تر اما انعطاف آن بی‌نظیر است.',
@@ -308,8 +308,8 @@ COURSE_LESSONS.push(
         }
     },
     {
-        id: 'js-l274',
-        num: '274',
+        id: 'js-l275',
+        num: '275',
         title: 'AJAX Introduction',
         group: 'Old Technologies',
         summary: 'AJAX (Asynchronous JavaScript and XML) روشی قدیمی برای تبادل داده با سرور بدون بارگذاری مجدد صفحه است. امروزه به‌جای آن از fetch با Promise و async/await استفاده می‌شود، اما هنوز در کد قدیمی و کتابخانه‌های قدیمی دیده می‌شود.',
@@ -348,8 +348,8 @@ fetch('/api/user')
         tip: 'این درس‌ها برای خواندن و نگهداری کد قدیمی است؛ در پروژهٔ جدید از fetch استفاده کنید.'
     },
     {
-        id: 'js-l275',
-        num: '275',
+        id: 'js-l276',
+        num: '276',
         title: 'AJAX XMLHttp',
         group: 'Old Technologies',
         summary: 'XMLHttpRequest شیء اصلی AJAX است. با open متد و آدرس مشخص، با send درخواست فرستاده و با onreadystatechange یا onload نتیجه گرفته می‌شود. readyState و status وضعیت درخواست را نشان می‌دهند.',
@@ -394,15 +394,15 @@ xhr.send();`
         }
     },
     {
-        id: 'js-l276',
-        num: '276',
+        id: 'js-l277',
+        num: '277',
         title: 'AJAX Request',
         group: 'Old Technologies',
         summary: 'درخواست AJAX با open و send ساخته می‌شود؛ می‌توان هدر فرستاد، متد POST با بدنه ارسال کرد و پارامترها را در URL یا بدنه گذاشت. برای دادهٔ JSON باید Content-Type تنظیم و بدنه با JSON.stringify فرستاده شود.',
         points: [
             'GET پارامترها را در URL می‌فرستد: /search?q=js.',
             'POST بدنه را در send() می‌فرستد و Content-Type لازم دارد.',
-            'setRequestHeader(\'Content-Type\', \'application/json\') برای JSON.',
+            "setRequestHeader('Content-Type', 'application/json') برای JSON.",
             'برای فرم: Content-Type application/x-www-form-urlencoded و رشتهٔ a=1&b=2.',
             'با xhr.timeout و xhr.ontimeout می‌توان مهلت زمانی تعیین کرد.'
         ],
@@ -429,15 +429,15 @@ xhr2.ontimeout = () => console.error('پاسخ نداد');`
         }
     },
     {
-        id: 'js-l277',
-        num: '277',
+        id: 'js-l278',
+        num: '278',
         title: 'AJAX Response',
         group: 'Old Technologies',
-        summary: 'پاسخ AJAX در ویژگی‌های responseText، responseXML و response قرار می‌گیرد. status کد HTTP، statusText توضیح آن و getResponseHeader هدرها را می‌دهد. برای JSON از responseText با JSON.parse یا با responseType = \'json\' و خواندن xhr.response استفاده می‌شود.',
+        summary: "پاسخ AJAX در ویژگی‌های responseText، responseXML و response قرار می‌گیرد. status کد HTTP، statusText توضیح آن و getResponseHeader هدرها را می‌دهد. برای JSON از responseText با JSON.parse یا با responseType = 'json' و خواندن xhr.response استفاده می‌شود.",
         points: [
             'responseText پاسخ به‌صورت رشته.',
             'responseXML پاسخ به‌صورت XML (امروزه کمتر).',
-            'response با responseType=\'json\' مستقیم شیء می‌دهد.',
+            "response با responseType='json' مستقیم شیء می‌دهد.",
             'status: 200 موفق، 404 پیدا نشد، 500 خطای سرور.',
             'getAllResponseHeaders() همهٔ هدرها را به‌صورت رشته می‌دهد.'
         ],
@@ -479,8 +479,8 @@ xhr2.send();`
         }
     },
     {
-        id: 'js-l278',
-        num: '278',
+        id: 'js-l279',
+        num: '279',
         title: 'AJAX XML File',
         group: 'Old Technologies',
         summary: 'در گذشته پاسخ سرور به‌صورت XML بود و مرورگر آن را با responseXML به‌صورت DOM در دسترس می‌گذاشت. امروزه JSON جای XML را گرفته اما درسی از XML برای فهم کد قدیمی و سیستم‌های سازمانی هنوز مفید است.',
@@ -489,7 +489,7 @@ xhr2.send();`
             'هر عنصر XML مثل DOM گره است؛ textContent مقدار آن را می‌دهد.',
             'XML نیاز به Content-Type application/xml در پاسخ دارد.',
             'JSON سبک‌تر، سریع‌تر و ساده‌تر است و امروزه استاندارد است.',
-            'برای خواندن یک فایل XML با fetch: DOMParser با type \'text/xml\'.'
+            "برای خواندن یک فایل XML با fetch: DOMParser با type 'text/xml'."
         ],
         code: {
             caption: 'خواندن XML با XHR و DOMParser',
@@ -522,14 +522,14 @@ xhr.send();
         }
     },
     {
-        id: 'js-l279',
-        num: '279',
+        id: 'js-l280',
+        num: '280',
         title: 'AJAX PHP',
         group: 'Old Technologies',
         summary: 'در معماری کلاسیک، JavaScript درخواست را به یک فایل PHP می‌فرستد و PHP با پرس‌وجو از دیتابیس، پاسخ (معمولاً JSON) برمی‌گرداند. امروزه همان کار با fetch انجام می‌شود اما سمت سرور همچنان PHP است.',
         points: [
-            'فایل PHP با header(\'Content-Type: application/json\') و echo json_encode($data) پاسخ می‌دهد.',
-            'در PHP ورودی از $_GET و $_POST و برای JSON از file_get_contents(\'php://input\') خوانده می‌شود.',
+            "فایل PHP با header('Content-Type: application/json') و echo json_encode($data) پاسخ می‌دهد.",
+            "در PHP ورودی از $_GET و $_POST و برای JSON از file_get_contents('php://input') خوانده می‌شود.",
             'در سمت کلاینت، آدرس فایل PHP مثل هر API دیگر استفاده می‌شود.',
             'پارامترها را با prepared statements به دیتابیس بدهید تا SQL Injection رخ ندهد.',
             'CORS اگر کلاینت و سرور روی دامنهٔ مختلف باشند لازم است.'
@@ -564,8 +564,8 @@ echo json_encode($stmt->fetch() ?: new stdClass);
         }
     },
     {
-        id: 'js-l280',
-        num: '280',
+        id: 'js-l281',
+        num: '281',
         title: 'AJAX ASP',
         group: 'Old Technologies',
         summary: 'در محیط ویندوز و ASP.NET کلاسیک، AJAX به فایل‌های .asp یا ASPX درخواست می‌فرستاد و پاسخ را می‌گرفت. اصول همان است: سرور JSON برمی‌گرداند و کلاینت با XHR یا fetch آن را می‌خواند.',
@@ -605,8 +605,8 @@ Response.Write "{""time"":""" & Time() & """}"
         }
     },
     {
-        id: 'js-l281',
-        num: '281',
+        id: 'js-l282',
+        num: '282',
         title: 'AJAX Database',
         group: 'Old Technologies',
         summary: 'JavaScript مستقیم به دیتابیس وصل نمی‌شود؛ همیشه یک زبان سمت سرور (PHP، ASP، Node و...) واسط است. الگو: کلاینت درخواست می‌فرستد، سرور پرس‌وجو می‌زند، نتیجه را JSON می‌کند و کلاینت نمایش می‌دهد.',
@@ -650,8 +650,8 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         tip: 'خروجی textContent/innerHTML را از نظر XSS بررسی کنید؛ برای دادهٔ کاربر از textContent استفاده کنید.'
     },
     {
-        id: 'js-l282',
-        num: '282',
+        id: 'js-l283',
+        num: '283',
         title: 'AJAX Applications',
         group: 'Old Technologies',
         summary: 'الگوهای رایج برنامه‌های مبتنی بر AJAX عبارت‌اند از: بارگذاری محتوای جزئی صفحه، autocomplete (جست‌وجوی زنده)، اعتبارسنجی فرم در لحظه، بی‌نهایت‌کردن اسکرول و ارسال فرم بدون رفرش.',
@@ -702,8 +702,8 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         }
     },
     {
-        id: 'js-l283',
-        num: '283',
+        id: 'js-l284',
+        num: '284',
         title: 'AJAX Examples',
         group: 'Old Technologies',
         summary: 'در این درس چند نمونهٔ کامل و کوچک از کاربرد AJAX می‌بینیم: دریافت یک JSON، ارسال فرم بدون رفرش، بارگذاری HTML در یک div و نظرسنجی ساده. هر نمونه با fetch (مدرن) و یکی با XHR (قدیمی) نوشته شده است.',
@@ -748,14 +748,14 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         }
     },
     {
-        id: 'js-l284',
-        num: '284',
+        id: 'js-l285',
+        num: '285',
         title: 'jQuery Selectors',
-        group: 'Old Technologies',
+        group: 'JavaScript and jQuery',
         summary: 'jQuery کتابخانه‌ای است که در دههٔ ۲۰۰۰ DOM و AJAX را ساده کرد. قلب آن تابع $() است که با انتخابگرهای CSS عناصر را می‌گیرد و متدهای زنجیره‌پذیر روی آن‌ها اجرا می‌کند. امروزه بیشتر کارهای آن با JavaScript خالص ممکن است.',
         points: [
             'بارگذاری از CDN: <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>.',
-            '$(\'selector\') مثل querySelectorAll کار می‌کند ولی یک شیء jQuery برمی‌گرداند.',
+            "$('selector') مثل querySelectorAll کار می‌کند ولی یک شیء jQuery برمی‌گرداند.",
             'انتخابگرهای CSS مثل #id، .class، tag و [attr] پشتیبانی می‌شوند؛ برخی انتخابگرهای اضافهٔ jQuery مثل :visible و :contains هم وجود دارند که CSS نیستند.',
             'متدهای پرکاربرد: text، html، val، attr، css، addClass، on و each.',
             'هر متد روی همهٔ عناصر انتخاب‌شده اثر می‌گذارد و زنجیره‌پذیر است.'
@@ -763,12 +763,12 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         table: {
             headers: ['jQuery', 'JavaScript خالص'],
             rows: [
-                ['$(\'#id\')', 'getElementById'],
-                ['$(\'.cls\')', 'querySelectorAll'],
-                ['$(\'tag\')', 'getElementsByTagName'],
-                ['$(\'[data-x]\')', 'querySelectorAll(\'[data-x]\')'],
+                ["$('#id')", 'getElementById'],
+                ["$('.cls')", 'querySelectorAll'],
+                ["$('tag')", 'getElementsByTagName'],
+                ["$('[data-x]')", "querySelectorAll('[data-x]')"],
                 ['$(\'a:contains("x")\')', 'بدون معادل مستقیم'],
-                ['$(el).find(\'.a\')', 'el.querySelectorAll(\'.a\')']
+                ["$(el).find('.a')", "el.querySelectorAll('.a')"]
             ]
         },
         code: {
@@ -803,10 +803,10 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         }
     },
     {
-        id: 'js-l285',
-        num: '285',
+        id: 'js-l286',
+        num: '286',
         title: 'jQuery HTML',
-        group: 'Old Technologies',
+        group: 'JavaScript and jQuery',
         summary: 'jQuery متدهای ساده‌ای برای خواندن و نوشتن محتوا دارد: text، html، val، append، prepend، before، after، empty و remove. این متدها getter و setter هستند: بدون آرگومان مقدار می‌خوانند و با آرگومان می‌نویسند.',
         points: [
             'text() متن ساده و html() محتوای HTML را می‌خوانند/می‌نویسند.',
@@ -824,7 +824,7 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
                 ['.append(x)', 'append(x)'],
                 ['.prepend(x)', 'prepend(x)'],
                 ['.remove()', 'remove()'],
-                ['.empty()', 'innerHTML = \'\''],
+                ['.empty()', "innerHTML = ''"],
                 ['.attr(k, v)', 'setAttribute']
             ]
         },
@@ -856,14 +856,14 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         }
     },
     {
-        id: 'js-l286',
-        num: '286',
+        id: 'js-l287',
+        num: '287',
         title: 'jQuery CSS',
-        group: 'Old Technologies',
+        group: 'JavaScript and jQuery',
         summary: 'jQuery با متد css یک ویژگی CSS را می‌خواند یا می‌نویسد و با addClass، removeClass، toggleClass و hasClass کلاس‌ها را مدیریت می‌کند. همچنین متدهای show، hide، fade و slide برای تغییر نمایش با انیمیشن دارد.',
         points: [
-            'css(\'color\') می‌خواند و css(\'color\', \'red\') می‌نویسد.',
-            'css({ color: \'red\', fontSize: \'14px\' }) چند ویژگی را با هم می‌نویسد.',
+            "css('color') می‌خواند و css('color', 'red') می‌نویسد.",
+            "css({ color: 'red', fontSize: '14px' }) چند ویژگی را با هم می‌نویسد.",
             'addClass، removeClass، toggleClass و hasClass برای کلاس‌ها.',
             'show، hide و toggle نمایش را با انیمیشن تغییر می‌دهند.',
             'fadeIn، fadeOut، slideUp و slideDown انیمیشن‌های آماده هستند.'
@@ -902,10 +902,10 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         }
     },
     {
-        id: 'js-l287',
-        num: '287',
+        id: 'js-l288',
+        num: '288',
         title: 'jQuery DOM',
-        group: 'Old Technologies',
+        group: 'JavaScript and jQuery',
         summary: 'jQuery پیمایش و تغییر درخت DOM را با متدهایی مثل parent، children، find، siblings، closest و appendTo ساده می‌کند. رویدادها با on و off مدیریت می‌شوند و delegation با on(event, selector, handler) انجام می‌شود.',
         points: [
             'parent، parents و closest برای بالارفتن؛ children و find برای پایین‌رفتن.',
@@ -958,10 +958,10 @@ echo json_encode($rows, JSON_UNESCAPED_UNICODE);
         }
     },
     {
-        id: 'js-l288',
-        num: '288',
-        title: 'JSONP',
-        group: 'Old Technologies',
+        id: 'js-l289',
+        num: '289',
+        title: 'JavaScript JSONP',
+        group: 'JSONP',
         summary: 'JSONP (JSON with Padding) روشی قدیمی برای دورزدن محدودیت same-origin قبل از CORS بود: به‌جای XHR یک تگ <script> ساخته می‌شد که src آن به سرور دیگر اشاره می‌کند و سرور به‌جای JSON خام، نام تابع callback را دور داده صدا می‌زد. امروزه CORS و fetch جای آن را گرفته‌اند.',
         points: [
             'تگ <script> محدودیت same-origin ندارد؛ به همین دلیل JSONP کار می‌کرد.',

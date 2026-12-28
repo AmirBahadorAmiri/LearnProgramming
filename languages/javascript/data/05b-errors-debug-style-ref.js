@@ -31,7 +31,7 @@ console.log('برنامه ادامه پیدا کرد');`
     {
         id: 'js-l112',
         num: '112',
-        title: 'JavaScript Errors Silent',
+        title: 'JavaScript Silent Errors',
         group: 'JavaScript Errors',
         summary: 'برخی خطاها هرگز به صورت Exception ظاهر نمی‌شوند و بی‌صدا (Silent) برنامه را ادامه می‌دهند؛ مثلاً دسترسی به خاصیت ناموجود مقدار undefined برمی‌گرداند، تبدیل نامعتبر عدد NaN می‌دهد و بلوک catch خالی خطا را می‌بلعد. این خطاهای خاموش خطرناک‌اند چون باعث خرابی داده یا خروجی اشتباه می‌شوند بدون اینکه هشداری ببینید.',
         points: [
@@ -576,7 +576,7 @@ console.timeEnd('جست‌وجو');`
     {
         id: 'js-l125',
         num: '125',
-        title: 'JavaScript Alphabetic',
+        title: 'JavaScript Alphabetic Reference',
         group: 'JavaScript Reference',
         summary: 'این درس مرجع الفبایی متدها و توابع پرکاربرد JavaScript است تا هنگام کدنویسی به سرعت کاربرد هر کدام را پیدا کنید. برای مرجع کامل‌تر همیشه به مستندات MDN مراجعه کنید.',
         points: [
@@ -694,7 +694,7 @@ console.log(summarize([20, 'نامعتبر', 40, 50])); // { sum: 110, label: '�
             'کلماتی مثل if، else، for، while و switch کنترل جریان برنامه را انجام می‌دهند.',
             'کلمات function، return و class برای ساخت تابع و کلاس به کار می‌روند.',
             'کلمات import و export برای ماژول‌ها و async/await برای عملیات غیرهمزمان هستند.',
-            'استفاده از کلمات کاملاً رزروشده مثل class یا return به عنوان نام متغیر خطای SyntaxError می‌دهد.',
+            'استفاده از کلمات کاملاً رزروشده مثل class یا return به عنوان نام متغیر خطای SyntaxError می‌دهد.'
         ],
         table: {
             headers: ['کلمه کلیدی', 'نقش', 'دسته'],
@@ -714,7 +714,7 @@ console.log(summarize([20, 'نامعتبر', 40, 50])); // { sum: 110, label: '�
                 ['import / export', 'ماژول', 'ماژول'],
                 ['typeof / instanceof', 'بررسی نوع', 'عملگر'],
                 ['delete / void', 'حذف خاصیت / مقدار تهی', 'عملگر'],
-                ['true / false / null', 'مقادیر خاص (Literal)', 'مقدار'],
+                ['true / false / null', 'مقادیر خاص (Literal)', 'مقدار']
             ]
         },
         code: {

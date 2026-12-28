@@ -2,8 +2,55 @@ COURSE_LESSONS.push(
     {
         id: 'js-l237',
         num: '237',
+        title: 'Async Study Path',
+        group: 'Asynchronous JavaScript',
+        summary: 'در این گروه یاد می‌گیرید JavaScript چگونه کارهای زمان‌بر مثل درخواست شبکه و تایمر را بدون قفل کردن صفحه مدیریت می‌کند. مسیر از callback و Promise شروع می‌شود و به async/await، event loop، fetch، مدیریت خطا و Web Worker می‌رسد.',
+        points: [
+            'پیش‌نیاز این گروه، آشنایی با توابع، callbackها و شیء Promise در سطح مقدماتی است.',
+            'مسیر پیشنهادی: Async Programming ← Async Callbacks ← Async Promises ← Async Await ← Async Parallel ← Async Event Loop ← Async Fetch API ← Async Mistakes ← Async Debugging ← Async AbortControl ← Async Web Workers ← Async Reference.',
+            'سه ابزار اصلی مدیریت غیرهمزمانی callback، Promise و async/await هستند که در نهایت همه بر Promise و event loop بنا شده‌اند.',
+            'برای اجرای موازی کارهای مستقل از Promise.all استفاده کنید؛ Promise.allSettled وقتی شکست یکی نباید کل کار را متوقف کند مفید است.',
+            'همیشه خطاهای شبکه و درخواست‌های لغوشده را مدیریت کنید و برای درخواست‌های قابل لغو از AbortController استفاده کنید.'
+        ],
+        table: {
+            headers: ['درس', 'موضوع', 'خروجی کلیدی'],
+            rows: [
+                ['238', 'Async Programming', 'تفاوت کد همزمان و غیرهمزمان'],
+                ['239', 'Async Callbacks', 'مدیریت کار با callback'],
+                ['240', 'Async Promises', 'ساخت و مصرف Promise'],
+                ['241', 'Async Await', 'نحو خوانا برای کد غیرهمزمان'],
+                ['242', 'Async Parallel', 'اجرای موازی با Promise combinators'],
+                ['243', 'Async Event Loop', 'ترتیب اجرای microtask و macrotask'],
+                ['244', 'Async Fetch API', 'درخواست HTTP و مدیریت پاسخ'],
+                ['245', 'Async Mistakes', 'اشتباه‌های رایج async/await'],
+                ['246', 'Async Debugging', 'اشکال‌زدایی کد غیرهمزمان'],
+                ['247', 'Async AbortControl', 'لغو درخواست با AbortController'],
+                ['248', 'Async Web Workers', 'محاسبات سنگین در رشتهٔ جدا'],
+                ['249', 'Async Reference', 'مرجع سریع APIهای غیرهمزمان']
+            ]
+        },
+        code: {
+            caption: 'ترتیب اجرای کد همزمان، Promise و تایمر',
+            lang: 'javascript',
+            source: `console.log('شروع');
+
+setTimeout(() => {
+    console.log('پس از 100 میلی‌ثانیه');
+}, 100);
+
+Promise.resolve('نتیجهٔ Promise')
+    .then(value => console.log(value));
+
+console.log('پایان کد همزمان');
+// ترتیب: شروع، پایان کد همزمان، نتیجهٔ Promise، پس از 100 میلی‌ثانیه`
+        },
+        tip: 'برای دیدن جزئیات ترتیب اجرا، مثال بالا را در Console اجرا کنید؛ Promiseها در صف microtask و تایمرها در صف macrotask قرار می‌گیرند.'
+    },
+    {
+        id: 'js-l238',
+        num: '238',
         title: 'Async Programming',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'برنامه‌نویسی غیرهمزمان یعنی کدی که نتیجهٔ آن بعداً آماده می‌شود (مثل دریافت داده از سرور) بدون اینکه بقیهٔ برنامه منتظر آن بماند. جاوااسکریپت تک‌رشته‌ای است و برای کارهای زمان‌بر از callback، Promise و async/await استفاده می‌کند.',
         points: [
             'جاوااسکریپت یک رشتهٔ اصلی دارد؛ کارهای سنگین همزمان صفحه را قفل می‌کنند.',
@@ -38,10 +85,10 @@ console.log('۳: پایان');
         tip: 'قاعده: هر عملیاتی که منتظر شبکه، دیسک یا کاربر است، غیرهمزمان است.'
     },
     {
-        id: 'js-l238',
-        num: '238',
+        id: 'js-l239',
+        num: '239',
         title: 'Async Callbacks',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'قدیمی‌ترین روش مدیریت کار غیرهمزمان، پاس‌دادن یک تابع callback است که بعد از پایان کار اجرا می‌شود. مشکل اصلی این روش، تودرتوی شدید (callback hell) و مدیریت سخت خطاست.',
         points: [
             'callback بعد از پایان عملیات غیرهمزمان اجرا می‌شود.',
@@ -76,10 +123,10 @@ document.querySelector('button')
         }
     },
     {
-        id: 'js-l239',
-        num: '239',
+        id: 'js-l240',
+        num: '240',
         title: 'Async Promises',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'Promise شیئی است که نتیجهٔ یک عملیات غیرهمزمان را در آینده نگه می‌دارد. Promise سه وضعیت دارد: pending (در انتظار)، fulfilled (موفق) و rejected (رد شده). با then و catch می‌توان به نتیجه واکنش نشان داد.',
         points: [
             'new Promise((resolve, reject) => { ... }) یک Promise می‌سازد.',
@@ -122,10 +169,10 @@ fetchUser()
         }
     },
     {
-        id: 'js-l240',
-        num: '240',
+        id: 'js-l241',
+        num: '241',
         title: 'Async Await',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'async/await روشی برای نوشتن کد غیرهمزمان است که شبیه کد همزمان خوانده می‌شود. تابع async همیشه یک Promise برمی‌گرداند و await قبل از یک Promise منتظر می‌ماند تا نتیجه آماده شود.',
         points: [
             'async function همیشه Promise برمی‌گرداند، حتی اگر مقدار ساده return شود.',
@@ -161,10 +208,10 @@ console.log(show() instanceof Promise);     // true`
         tip: 'هر جا Promise دارید و می‌خواهید کد خطی و خوانا باشد، async/await را انتخاب کنید.'
     },
     {
-        id: 'js-l241',
-        num: '241',
+        id: 'js-l242',
+        num: '242',
         title: 'Async Parallel',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'وقتی چند عملیات غیرهمزمان به هم وابسته نیستند، بهتر است همزمان شروع شوند. Promise.all، Promise.allSettled، Promise.race و Promise.any روش‌های اجرای موازی و ترکیب نتیجه‌ها هستند.',
         points: [
             'await پشت سر هم عملیات را ترتیبی می‌کند؛ برای موازی بودن اول Promiseها را بسازید.',
@@ -209,10 +256,10 @@ Promise.allSettled([wait(100, 1), Promise.reject('x')])
         }
     },
     {
-        id: 'js-l242',
-        num: '242',
+        id: 'js-l243',
+        num: '243',
         title: 'Async Event Loop',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'Event loop موتوری است که تصمیم می‌گیرد کدام کد و چه زمانی اجرا شود. کارهای همزمان روی call stack اجرا می‌شوند، callbackها در صف‌های macrotask و microtask قرار می‌گیرند و event loop آن‌ها را به ترتیب برمی‌دارد.',
         points: [
             'Call stack: جایی که کد همزمان اجرا می‌شود.',
@@ -239,10 +286,10 @@ console.log('2: همزمان');
         tip: 'یک کار سنگین همزمان، کل صفحه را تا پایان آن قفل می‌کند؛ آن را به تکه‌ها یا Worker بسپارید.'
     },
     {
-        id: 'js-l243',
-        num: '243',
+        id: 'js-l244',
+        num: '244',
         title: 'Async Fetch API',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'fetch() روش مدرن برای درخواست HTTP است و یک Promise برمی‌گرداند. پاسخ باید با json() یا text() خوانده شود و خطای HTTP (مثل 404) به‌صورت reject نیست؛ باید response.ok را بررسی کرد.',
         points: [
             'fetch(url) یک Promise از Response برمی‌گرداند.',
@@ -275,10 +322,10 @@ loadUser()
         }
     },
     {
-        id: 'js-l244',
-        num: '244',
+        id: 'js-l245',
+        num: '245',
         title: 'Async Mistakes',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'کار با کد غیرهمزمان اشتباه‌های رایجی دارد: فراموش‌کردن await، اجرای ترتیبی به‌جای موازی، نبودن catch، استفاده از forEach با async و جاماندن متغیر حلقه در callback.',
         points: [
             'فراموش‌کردن await باعث می‌شود به‌جای مقدار، Promise بگیرید.',
@@ -319,10 +366,10 @@ async function good3() {
         }
     },
     {
-        id: 'js-l245',
-        num: '245',
+        id: 'js-l246',
+        num: '246',
         title: 'Async Debugging',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'اشکال‌زدایی کد غیرهمزمان سخت‌تر است چون stack trace معمولی گم می‌شود. ابزارهای اصلی: breakpoint در Sources، نمایش Promiseها در console، برچسب‌گذاری با نام و لاگ مرحله‌ای.',
         points: [
             'در DevTools روی خطوط await breakpoint بگذارید و Call Stack را ببینید.',
@@ -360,10 +407,10 @@ timed(load);`
         }
     },
     {
-        id: 'js-l246',
-        num: '246',
+        id: 'js-l247',
+        num: '247',
         title: 'Async AbortControl',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'AbortController امکان لغو یک عملیات غیرهمزمان (مثل fetch) را می‌دهد. یک signal ساخته، به fetch داده و با abort() درخواست لغو می‌شود؛ در نتیجه Promise با AbortError رد می‌شود.',
         points: [
             'const ctrl = new AbortController() یک کنترل‌کننده با ctrl.signal می‌سازد.',
@@ -406,13 +453,13 @@ function fetchWithTimeout(url, ms) {
         tip: 'یک signal را می‌توان به چند fetch داد و همه را با یک abort لغو کرد.'
     },
     {
-        id: 'js-l247',
-        num: '247',
+        id: 'js-l248',
+        num: '248',
         title: 'Async Web Workers',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'Web Worker اسکریپتی است که در رشته‌ای جدا از رشتهٔ اصلی اجرا می‌شود و برای کارهای سنگین محاسباتی بدون قفل‌کردن صفحه استفاده می‌شود. ارتباط با postMessage و رویداد message انجام می‌شود.',
         points: [
-            'new Worker(\'worker.js\') یک رشتهٔ جدا می‌سازد.',
+            "new Worker('worker.js') یک رشتهٔ جدا می‌سازد.",
             'worker به DOM دسترسی ندارد؛ فقط محاسبه و شبکه.',
             'ارتباط دوطرفه با postMessage(data) و onmessage.',
             'داده‌ها کپی (structured clone) می‌شوند، نه اشتراک مرجع؛ مگر SharedArrayBuffer.',
@@ -444,10 +491,10 @@ worker.onerror = e => console.error(e.message);
         tip: 'قاعده: اگر کاری بیشتر از حدود ۵۰ میلی‌ثانیه طول می‌کشد، صفحه را قفل می‌کند؛ آن را به Worker بسپارید.'
     },
     {
-        id: 'js-l248',
-        num: '248',
+        id: 'js-l249',
+        num: '249',
         title: 'Async Reference',
-        group: 'JavaScript Asynchronous',
+        group: 'Asynchronous JavaScript',
         summary: 'این درس مرجع سریع کد غیرهمزمان است: Promise و متدهایش، async/await، متدهای ترکیب Promise، fetch، AbortController و Worker.',
         points: [
             'Promise: then، catch، finally و وضعیت‌های pending/fulfilled/rejected.',
@@ -495,8 +542,8 @@ worker.onerror = e => console.error(e.message);
         }
     },
     {
-        id: 'js-l249',
-        num: '249',
+        id: 'js-l250',
+        num: '250',
         title: 'Modules Introduction',
         group: 'JavaScript Modules',
         summary: 'ماژول (ES Modules) روش استاندارد تقسیم کد به فایل‌های جداگانه است. هر فایل ماژول scope خودش را دارد، با import و export ارتباط برقرار می‌کند و به‌صورت پیش‌فرض در strict mode اجرا می‌شود.',
@@ -531,8 +578,8 @@ worker.onerror = e => console.error(e.message);
         tip: 'برای پروژه‌های واقعی از ابزار باندل مثل Vite استفاده کنید تا ماژول‌ها بهینه شوند.'
     },
     {
-        id: 'js-l250',
-        num: '250',
+        id: 'js-l251',
+        num: '251',
         title: 'Modules Export',
         group: 'JavaScript Modules',
         summary: 'export باعث می‌شود متغیر، تابع یا کلاس از یک ماژول بیرون دیده شود. دو نوع export وجود دارد: named (چند مورد با نام) و default (یک مورد اصلی در هر فایل).',
@@ -540,8 +587,8 @@ worker.onerror = e => console.error(e.message);
             'export const x = 1 و export function f() {} export نام‌دار است.',
             'export default مقدار پیش‌فرض ماژول است؛ هر فایل فقط یک default دارد.',
             'می‌توان در انتها فهرست کرد: export { a, b as c }.',
-            're-export با export { x } from \'./other.js\' انجام می‌شود.',
-            'export * from \'./other.js\' همهٔ namedها را منتقل می‌کند (بدون default).'
+            "re-export با export { x } from './other.js' انجام می‌شود.",
+            "export * from './other.js' همهٔ namedها را منتقل می‌کند (بدون default)."
         ],
         code: {
             caption: 'نوع‌های export',
@@ -565,14 +612,14 @@ export { timeout as DEFAULT_TIMEOUT };
         }
     },
     {
-        id: 'js-l251',
-        num: '251',
+        id: 'js-l252',
+        num: '252',
         title: 'Modules Import',
         group: 'JavaScript Modules',
         summary: 'import چیزی را که ماژول دیگری export کرده به ماژول فعلی می‌آورد. import نام‌دار داخل {} و import پیش‌فرض بدون {} نوشته می‌شود و مسیر نسبی فایل با ./ یا ../ شروع می‌شود (نام بدون مسیر مثل lodash فقط با ابزار باندل کار می‌کند).',
         points: [
-            'import { add, PI } from \'./math.js\' نام‌دارها را می‌گیرد.',
-            'import sub from \'./math.js\' export پیش‌فرض را با نام دلخواه می‌گیرد.',
+            "import { add, PI } from './math.js' نام‌دارها را می‌گیرد.",
+            "import sub from './math.js' export پیش‌فرض را با نام دلخواه می‌گیرد.",
             'import { add as sum } نام را در این فایل عوض می‌کند.',
             'import * as math همهٔ namedها را در یک شیء می‌ریزد.',
             'مسیر نسبی با ./ شروع می‌شود و پسوند .js لازم است (در مرورگر).'
@@ -606,16 +653,16 @@ import myDefault, { a, b as renamed } from './mod.js';`
         }
     },
     {
-        id: 'js-l252',
-        num: '252',
+        id: 'js-l253',
+        num: '253',
         title: 'Modules Namespace',
         group: 'JavaScript Modules',
         summary: 'Namespace import یعنی همهٔ exportهای نام‌دار یک ماژول در یک شیء جمع می‌شوند. این روش برای کتابخانه‌های بزرگ و جلوگیری از تداخل نام‌ها مناسب است. namespaceهای import فقط‌خواندنی و در strict mode غیرقابل تغییر هستند.',
         points: [
-            'import * as math from \'./math.js\' یک شیء namespace می‌سازد.',
+            "import * as math from './math.js' یک شیء namespace می‌سازد.",
             'دسترسی با math.add و math.PI؛ default در math.default قرار می‌گیرد.',
             'namespace ثابت است؛ تخصیص به آن در ماژول خطا می‌دهد.',
-            'export * as ns from \'./x.js\' یک namespace از فایل دیگر را export می‌کند.',
+            "export * as ns from './x.js' یک namespace از فایل دیگر را export می‌کند.",
             'namespaceها live binding هستند: تغییر مقدار در ماژول مبدأ دیده می‌شود.'
         ],
         code: {
@@ -644,13 +691,13 @@ console.log(math.default(2, 3)); // 6
         }
     },
     {
-        id: 'js-l253',
-        num: '253',
+        id: 'js-l254',
+        num: '254',
         title: 'Modules Dynamic',
         group: 'JavaScript Modules',
         summary: 'import() پویا مثل تابع عمل می‌کند و یک Promise برمی‌گرداند. با آن می‌توان ماژول را در زمان اجرا و فقط وقتی لازم شد بارگذاری کرد؛ این پایهٔ code splitting و lazy loading است.',
         points: [
-            'import(\'./mod.js\') یک Promise برمی‌گرداند؛ نتیجه در .then یا await گرفته می‌شود.',
+            "import('./mod.js') یک Promise برمی‌گرداند؛ نتیجه در .then یا await گرفته می‌شود.",
             'نتیجه یک شیء ماژول است: default و namedها.',
             'برخلاف import استاتیک، می‌تواند داخل شرط، حلقه و تابع باشد.',
             'مسیر می‌تواند متغیر باشد؛ ولی برای باندلر بهتر است بخشی ثابت باشد.',

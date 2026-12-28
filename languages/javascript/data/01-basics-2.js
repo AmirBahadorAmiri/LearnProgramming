@@ -1,9 +1,9 @@
 COURSE_LESSONS.push(
     {
-        id: 'js-l17',
-        num: '17',
+        id: 'js-l16',
+        num: '16',
         title: 'JavaScript If',
-        group: 'JavaScript Conditions',
+        group: 'JavaScript If Conditions',
         summary: 'دستور if برای اجرای شرطی کد به کار می‌رود؛ شرط داخل پرانتز ارزیابی می‌شود و اگر درست (true) باشد، بدنه داخل آکولادها اجرا می‌شود. این ساده‌ترین راه برای اینکه برنامه بر اساس یک تصمیم مسیر متفاوتی را انتخاب کند.',
         points: [
             'شرط داخل پرانتز ارزیابی می‌شود و اگر true یا truthy باشد، بلوک if اجرا می‌شود.',
@@ -29,15 +29,15 @@ if (score) {
 
 if (age >= 18 && score !== 0) {
     console.log('شرط ترکیبی درست نیست.');
-}`,
+}`
         },
         tip: 'برای مقایسه از === استفاده کنید؛ عملگر == نوع داده‌ها را تبدیل می‌کند و می‌تواند نتیجه غیرمنتظره مثل 0 == "0" بدهد.'
     },
     {
-        id: 'js-l18',
-        num: '18',
+        id: 'js-l17',
+        num: '17',
         title: 'JavaScript If Else',
-        group: 'JavaScript Conditions',
+        group: 'JavaScript If Conditions',
         summary: 'وقتی شرط if نادرست باشد، بلوک else اجرا می‌شود. با else if می‌توان چند شرط را به ترتیب بررسی کرد تا برنامه وقتی شرط اول برقرار نبود، شرط‌های بعدی را امتحان کند.',
         points: [
             'بلوک else فقط زمانی اجرا می‌شود که شرط if نادرست باشد.',
@@ -67,15 +67,15 @@ if (isLoggedIn) {
     console.log('به حساب خود خوش آمدید.');
 } else {
     console.log('لطفاً ابتدا وارد شوید.');
-}`,
+}`
         },
         tip: 'ترتیب شرط‌ها مهم است؛ شرط‌های محدودتر و سخت‌گیرانه‌تر را اول بنویسید تا شرط‌های کلی‌تر آن‌ها را نپوشانند.'
     },
     {
-        id: 'js-l19',
-        num: '19',
+        id: 'js-l18',
+        num: '18',
         title: 'JavaScript Ternary',
-        group: 'JavaScript Conditions',
+        group: 'JavaScript If Conditions',
         summary: 'عملگر سه‌گانه یا Ternary با ساختار condition ? valueIfTrue : valueIfFalse راه کوتاه انتخاب بین دو مقدار است. این عملگر یک عبارت است و مقدار برمی‌گرداند، بنابراین برای انتساب مقدار یا استفاده داخل عبارت‌ها مناسب است.',
         points: [
             'ساختار آن condition ? valueIfTrue : valueIfFalse است؛ اول شرط، بعد مقدار درست و در پایان مقدار نادرست.',
@@ -97,14 +97,15 @@ console.log('تخفیف: ' + discount + ' درصد');
 
 const price = 85000;
 const shipping = price > 100000 ? 0 : 15000;
-console.log('هزینه ارسال: ' + shipping + ' تومان');` },
+console.log('هزینه ارسال: ' + shipping + ' تومان');`
+        },
         tip: 'سه‌تایی را برای انتخاب یک مقدار ساده نگه دارید؛ اگر هر دو شاخه چند دستور دارند از if/else استفاده کنید.'
     },
     {
-        id: 'js-l20',
-        num: '20',
+        id: 'js-l19',
+        num: '19',
         title: 'JavaScript Switch',
-        group: 'JavaScript Conditions',
+        group: 'JavaScript If Conditions',
         summary: 'دستور switch مقدار یک عبارت را با چندین case مقایسه می‌کند و بخش منطبق را اجرا می‌کند. این ساختار جایگزین خوانا برای زنجیره‌های طولانی else if است، به‌خصوص وقتی روی یک مقدار مشخص چند حالت داریم.',
         points: [
             'switch مقدار عبارت را با مقایسه سختگیرانه === با هر case بررسی می‌کند.',
@@ -152,15 +153,15 @@ switch (pixelRatio) {
         break;
     default:
         console.log('نسبت پیکسل ناشناخته: ' + pixelRatio);
-}`,
+}`
         },
         tip: 'فراموش کردن break رایج‌ترین اشتباه در switch است؛ اگر عمداً fall-through می‌خواهید، با یک کامنت دلیلش را بنویسید.'
     },
     {
-        id: 'js-l21',
-        num: '21',
+        id: 'js-l20',
+        num: '20',
         title: 'JavaScript Booleans',
-        group: 'JavaScript Conditions',
+        group: 'JavaScript If Conditions',
         summary: 'Boolean نوع داده‌ای با دو مقدار true و false است که حاصل مقایسه‌ها و انتخاب‌های منطقی برنامه را نگه می‌دارد. چون شرط‌ها بر پایه boolean تصمیم می‌گیرند، شناختن مقدارهای truthy و falsy اهمیت زیادی دارد.',
         points: [
             'true و false با حروف کوچک نوشته می‌شوند و نتیجه عملگرهای مقایسه و منطقی مانند ===، >، && و || هستند.',
@@ -201,9 +202,49 @@ console.log(!!'سلام');         // true
 
 if (isLoggedIn) {
     console.log('خوش آمدید');
-}`,
+}`
         },
         tip: 'اگر وجود یک مقدار را بررسی می‌کنید و 0 یا رشته خالی می‌توانند مقدار معتبر باشند، به‌جای شرط ساده از بررسی صریح مثل value !== undefined استفاده کنید.'
+    },
+    {
+        id: 'js-l21',
+        num: '21',
+        title: 'JavaScript Logical Operators',
+        group: 'JavaScript If Conditions',
+        summary: 'عملگرهای منطقی برای ترکیب شرط‌ها استفاده می‌شوند. && (و) وقتی true است که هر دو طرف true باشند، || (یا) وقتی true است که حداقل یک طرف true باشد و ! (نه) مقدار بولی را برعکس می‌کند.',
+        points: [
+            'عملگر && در صورت true بودن همه عملوندها true برمی‌گرداند.',
+            'عملگر || در صورت true بودن حداقل یک عملوند true برمی‌گرداند.',
+            'عملگر ! مقدار را به بولی تبدیل و برعکس می‌کند.',
+            'عملگرهای && و || مقدار آخرین عملوند ارزیابی‌شده را برمی‌گردانند و ارزیابی کوتاه‌مدت دارند.',
+            'عملگر ?? فقط وقتی مقدار سمت راست را برمی‌گرداند که سمت چپ null یا undefined باشد.'
+        ],
+        table: {
+            headers: ['A', 'B', 'A && B', 'A || B', '!A'],
+            rows: [
+                ['true', 'true', 'true', 'true', 'false'],
+                ['true', 'false', 'false', 'true', 'false'],
+                ['false', 'true', 'false', 'true', 'true'],
+                ['false', 'false', 'false', 'false', 'true']
+            ]
+        },
+        code: {
+            caption: 'کار با عملگرهای منطقی',
+            lang: 'javascript',
+            source: `let age = 20;
+let hasTicket = true;
+
+console.log(age >= 18 && hasTicket); // true
+console.log(age < 18 || hasTicket);  // true
+console.log(!hasTicket);             // false
+
+const input = '';
+const displayName = input || 'کاربر مهمان';
+console.log(displayName); // کاربر مهمان
+
+const value = 0;
+console.log(value ?? 'مقدار پیش‌فرض'); // 0`
+        }
     },
     {
         id: 'js-l22',
@@ -246,14 +287,14 @@ let countdown = 3;
 while (countdown > 0) {
     console.log('شمارش معکوس: ' + countdown);
     countdown--;
-}`,
+}`
         },
         tip: 'قبل از نوشتن حلقه از خودتان بپرسید آیا متد آماده‌ای مثل map یا forEach کار را خواناتر انجام نمی‌دهد؛ برای پیمایش ساده، for...of تقریباً همیشه امن‌ترین انتخاب است.'
     },
     {
         id: 'js-l23',
         num: '23',
-        title: 'JavaScript Loop For',
+        title: 'JavaScript For Loop',
         group: 'JavaScript Loops',
         summary: 'حلقه for رایج‌ترین حلقه برای تکرار با شمارنده است. ساختار آن از سه بخش مقداردهی اولیه، شرط ادامه و به‌روزرسانی تشکیل شده که در یک خط کنار هم نوشته می‌شوند و کنترل کامل تعداد تکرارها را به برنامه‌نویس می‌دهند.',
         points: [
@@ -287,14 +328,14 @@ for (let i = 0; i < names.length; i++) {
 
 for (let i = 10; i > 0; i -= 2) {
     console.log('شمارش معکوس: ' + i);
-}`,
+}`
         },
         tip: 'اگر داخل حلقه تابعی تعریف می‌کنید یا مقدار شمارنده را بعداً لازم دارید، همیشه از let استفاده کنید؛ var باعث اشتراک شمارنده بین تکرارها و باگ‌های عجیب می‌شود.'
     },
     {
         id: 'js-l24',
         num: '24',
-        title: 'JavaScript Loop While',
+        title: 'JavaScript While Loop',
         group: 'JavaScript Loops',
         summary: 'حلقه while تا زمانی که شرطش true باشد کد را تکرار می‌کند. این حلقه وقتی مناسب است که تعداد تکرارها از قبل مشخص نیست و ادامه کار به یک شرط پویا وابسته است.',
         points: [
@@ -328,7 +369,7 @@ do {
     number++;
 } while (number < 1);
 
-console.log('پایان شمارش: ' + number);`,
+console.log('پایان شمارش: ' + number);`
         },
         tip: 'اگر در while از continue استفاده می‌کنید، مطمئن شوید به‌روزرسانی متغیر شرط قبل از continue انجام شده باشد؛ وگرنه حلقه هرگز پایان نمی‌یابد.'
     },
@@ -372,7 +413,7 @@ while (index < 10) {
     if (index === 3) break;
     console.log('index: ' + index);
     index++;
-}`,
+}`
         },
         tip: 'برچسب (label) را فقط در حلقه‌های تودرتو و در صورت نیاز واقعی به کار ببرید؛ اگر حلقه تودرتو را به یک تابع منتقل کنید، return معمولاً جایگزین تمیزتری است.'
     },
@@ -416,7 +457,7 @@ for (const value of values) {
     total += value;
 }
 
-console.log('مجموع مقادیر مثبت: ' + total);`,
+console.log('مجموع مقادیر مثبت: ' + total);`
         },
         tip: 'اگر شرط skip بخش زیادی از بدنه را دربر می‌گیرد، گاهی معکوس کردن شرط با if و حذف continue خواناتر می‌شود.'
     },
@@ -472,7 +513,7 @@ for (const score of scores) {
     if (score >= 50) passCount++;
 }
 
-console.log('تعداد قبولی‌های معتبر: ' + passCount);`,
+console.log('تعداد قبولی‌های معتبر: ' + passCount);`
         },
         tip: 'وقتی برنامه رفتار غیرمنتظره‌ای دارد، مسیر اجرا را با console.log یا DevTools دنبال کنید تا ببینید کدام شرط یا حلقه جریان برنامه را تغییر داده است.'
     }

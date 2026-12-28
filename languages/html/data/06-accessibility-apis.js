@@ -103,12 +103,22 @@ COURSE_LESSONS.push(
         outline: 3px solid #10b981;
         outline-offset: 2px;
     }
+    [role="button"] {
+        display: inline-block;
+        padding: 8px 14px;
+        border: 1px solid #0f172a;
+        border-radius: 8px;
+        cursor: pointer;
+    }
 </style>
 
 <button type="button">دکمه معمولی</button>
 
 <!-- برای اقدام تعاملی از button بومی استفاده کنید؛ Enter و Space خودکار پشتیبانی می‌شوند -->
 <button type="button" id="detailsBtn">نمایش جزئیات</button>
+
+<!-- tabindex="0" عنصر غیربومی را به ترتیب Tab اضافه می‌کند؛ نقش و رفتار کیبورد را خودتان پیاده کنید -->
+<div id="customAction" role="button" tabindex="0">اقدام سفارشی</div>
 
 <!-- قابل فوکوس‌شدن با JS ولی در ترتیب Tab نیست -->
 <div id="dialogBox" tabindex="-1">
@@ -118,8 +128,21 @@ COURSE_LESSONS.push(
 
 <script>
     const dialogBox = document.getElementById('dialogBox');
+    const customAction = document.getElementById('customAction');
+
     document.getElementById('detailsBtn').addEventListener('click', () => {
         dialogBox.focus();
+    });
+
+    customAction.addEventListener('click', () => {
+        dialogBox.focus();
+    });
+
+    customAction.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            dialogBox.focus();
+        }
     });
 </script>`
         }
@@ -541,7 +564,7 @@ COURSE_LESSONS.push(
         summary: 'Server-Sent Events یا SSE یک اتصال یک‌طرفه از سرور به مرورگر است که سرور می‌تواند به‌صورت پیوسته و خودکار داده‌های متنی مثل اعلان، قیمت لحظه‌ای و لاگ را ارسال کند.',
         points: [
             'در مرورگر با new EventSource("/api/events") اتصال باز می‌شود و مرورگر در صورت قطع اتصال به‌طور خودکار دوباره وصل می‌شود.',
-            'سرور باید پاسخ را با Content-Type: text/event-stream برگرداند و هر رویداد با خط data: و یک خط خالی جدا شود.',
+            'سرور باید پاسخ را با Content-Type: text/event-stream برگرداند؛ هر رویداد با خط data: (و در صورت نیاز event:، id: و retry:) ساخته می‌شود و یک خط خالی آن را به مرورگر تحویل می‌دهد. خطی که با : شروع شود کامنت است.',
             'رویدادهای نام‌دار با addEventListener("price", ...) شنیده می‌شوند و رویداد پیش‌فرض onmessage است.',
             'SSE یک‌طرفه و متنی است؛ برای ارتباط دوطرفه و باینری WebSocket مناسب‌تر است.',
             'با eventSource.close() اتصال بسته می‌شود و با onerror می‌توان وضعیت اتصال را مدیریت کرد.'
@@ -549,12 +572,7 @@ COURSE_LESSONS.push(
         code: {
             caption: 'نمونه قالب پیام سرور SSE',
             lang: 'text',
-            source: `// هدرهای پاسخ HTTP از سرور:
-// Content-Type: text/event-stream
-// Cache-Control: no-cache
-
-// پیام‌های داده‌شده از سرور:
-retry: 5000
+            source: `retry: 5000
 
 data: {"message":"سلام از سرور"}
 
@@ -562,7 +580,9 @@ event: price
 data: {"symbol":"USD","value":62000}
 
 data: پیام چندخطی
-data: خط دوم پیام`
+data: خط دوم پیام
+
+: این خط کامنت است و به مرورگر تحویل داده نمی‌شود`
         },
         extra: {
             caption: 'دریافت رویدادها در مرورگر',

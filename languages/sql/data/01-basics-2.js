@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-or',
         num: '8',
         title: 'SQL OR',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'عملگر OR وقتی ردیف را برمی‌گرداند که حداقل یکی از شرط‌ها true باشد. از آن برای انتخاب ردیف‌هایی استفاده می‌کنیم که به هر یک از چند حالت ممکن تعلق دارند.',
         points: [
             'ساختار: WHERE condition1 OR condition2; اگر شرط اول درست باشد، شرط دوم هم بررسی می‌شود ولی نتیجه همچنان true است.',
@@ -51,7 +51,7 @@ WHERE city IN ('Tehran', 'Shiraz')
         id: 'sql-not',
         num: '9',
         title: 'SQL NOT',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'عملگر NOT نتیجه یک شرط منطقی را برعکس می‌کند. از آن برای انتخاب ردیف‌هایی استفاده می‌کنیم که شرط مشخصی برقرار نیست، اما باید مراقب رفتار NULL بود.',
         points: [
             'ساختار: WHERE NOT (condition); پرانتز مشخص می‌کند کدام بخش شرط باید برعکس شود.',
@@ -96,10 +96,61 @@ WHERE city NOT IN ('Tehran', 'Shiraz');`
         tip: 'برای نامساوی ساده، نوشتن city <> \'Tehran\' خواناتر از NOT (city = \'Tehran\') است؛ NOT را برای کل عبارت‌های منطقی یا NOT IN و NOT EXISTS نگه دارید.'
     },
     {
-        id: 'sql-insert-into',
+        id: 'sql-select-top',
         num: '10',
+        title: 'SQL SELECT TOP',
+        group: 'SQL SELECT Statements',
+        summary: 'بند TOP در SQL Server و Microsoft Access تعداد ردیف‌های خروجی را محدود می‌کند. MySQL، PostgreSQL و SQLite از LIMIT استفاده می‌کنند و استاندارد SQL نیز FETCH FIRST را دارد.',
+        points: [
+            'ساختار در SQL Server: SELECT TOP (n) column_list FROM table ORDER BY ...; پرانتز دور تعداد اختیاری است اما در SQL Server مدرن توصیه می‌شود.',
+            'TOP بدون ORDER BY هیچ تضمینی ندارد که کدام ردیف‌ها برگردند؛ برای «گران‌ترین سفارش‌ها» یا «جدیدترین مشتریان» باید ORDER BY مناسب بنویسید.',
+            'TOP n WITH TIES ردیف‌های هم‌رتبه با آخرین ردیف را هم برمی‌گرداند؛ مثلاً اگر دو نفر نفر سوم باشند، هر دو نمایش داده می‌شوند.',
+            'TOP (n) PERCENT درصدی از ردیف‌ها را برمی‌گرداند؛ مثلاً TOP (10) PERCENT حدود ده درصد نتایج را می‌دهد.',
+            'معادل‌ها: MySQL، PostgreSQL و SQLite از LIMIT n (و برای صفحه‌بندی LIMIT n OFFSET m) استفاده می‌کنند؛ Oracle و استاندارد SQL از FETCH FIRST n ROWS ONLY پشتیبانی می‌کنند.',
+            'محدودکننده تعداد ردیف باید بعد از ORDER BY بیاید و در انتهای پرس‌وجو قرار می‌گیرد.'
+        ],
+        table: {
+            headers: ['پایگاه‌داده', 'محدودکردن تعداد', 'صفحه‌بندی'],
+            rows: [
+                ['SQL Server / Access', 'SELECT TOP (3) ...', 'OFFSET 10 ROWS FETCH NEXT 5 ROWS ONLY'],
+                ['MySQL / PostgreSQL / SQLite', 'SELECT ... LIMIT 3', 'LIMIT 5 OFFSET 10'],
+                ['Oracle / استاندارد SQL', 'FETCH FIRST 3 ROWS ONLY', 'OFFSET 10 ROWS FETCH NEXT 5 ROWS ONLY']
+            ]
+        },
+        code: {
+            caption: 'سه سفارش با بیشترین مبلغ در SQL Server',
+            lang: 'sql',
+            source: `SELECT TOP (3) id, customer_id, amount, order_date
+FROM orders
+ORDER BY amount DESC;`
+        },
+        extra: {
+            caption: 'معادل‌های LIMIT و FETCH FIRST',
+            lang: 'sql',
+            source: `-- MySQL / PostgreSQL / SQLite
+SELECT id, customer_id, amount
+FROM orders
+ORDER BY amount DESC
+LIMIT 3;
+
+-- Oracle / PostgreSQL / SQL Server 2012+
+SELECT id, customer_id, amount
+FROM orders
+ORDER BY amount DESC
+FETCH FIRST 3 ROWS ONLY;
+
+-- SQL Server: ردیف‌های هم‌رتبه با نفر سوم
+SELECT TOP (3) WITH TIES id, amount
+FROM orders
+ORDER BY amount DESC;`
+        },
+        tip: 'TOP یا LIMIT بدون ORDER BY معنی قابل اتکایی ندارد؛ همیشه مشخص کنید بر اساس چه ستونی و صعودی یا نزولی مرتب می‌شود.'
+    },
+    {
+        id: 'sql-insert-into',
+        num: '11',
         title: 'SQL INSERT INTO',
-        group: 'SQL Basics',
+        group: 'SQL Data Manipulation',
         summary: 'دستور INSERT INTO ردیف‌های جدید به جدول اضافه می‌کند. می‌توانید ستون‌ها را صریح مشخص کنید یا در صورت وجود مقدار برای همه ستون‌ها، نام ستون‌ها را ننویسید.',
         points: [
             'ساختار کامل: INSERT INTO table_name (column1, column2) VALUES (value1, value2); نام ستون‌ها و مقدارها باید به همان ترتیب باشند.',
@@ -148,9 +199,9 @@ VALUES
     },
     {
         id: 'sql-null-values',
-        num: '11',
+        num: '12',
         title: 'SQL NULL Values',
-        group: 'SQL Basics',
+        group: 'SQL Data Manipulation',
         summary: 'NULL به معنی «مقدار نامعلوم، ناموجود یا نامرتبط» است، نه صفر و نه رشته خالی. مقایسه با NULL با عملگرهای معمول نتیجه UNKNOWN می‌دهد و باید با IS NULL یا IS NOT NULL بررسی شود.',
         points: [
             'هیچ دو NULLی با هم برابر نیستند؛ حتی NULL = NULL هم true نمی‌شود. برای بررسی NULL از IS NULL و IS NOT NULL استفاده کنید.',
@@ -198,9 +249,9 @@ FROM customers;`
     },
     {
         id: 'sql-update',
-        num: '12',
+        num: '13',
         title: 'SQL UPDATE',
-        group: 'SQL Basics',
+        group: 'SQL Data Manipulation',
         summary: 'دستور UPDATE مقدار ستون‌های ردیف‌های موجود را تغییر می‌دهد. مهم‌ترین نکته استفاده از شرط WHERE درست و آزمایش دستور پیش از اجرای واقعی است.',
         points: [
             'ساختار: UPDATE table_name SET column1 = value1, column2 = value2 WHERE condition; چند ستون با کاما از هم جدا می‌شوند.',
@@ -246,9 +297,9 @@ ROLLBACK;`
     },
     {
         id: 'sql-delete',
-        num: '13',
+        num: '14',
         title: 'SQL DELETE',
-        group: 'SQL Basics',
+        group: 'SQL Data Manipulation',
         summary: 'دستور DELETE ردیف‌های جدول را حذف می‌کند. مثل UPDATE، بدون WHERE همه ردیف‌ها حذف می‌شوند؛ بنابراین بررسی شرط و ساختار جدول‌های مرتبط ضروری است.',
         points: [
             'ساختار: DELETE FROM table_name WHERE condition; برای حذف ردیف‌های انتخاب‌شده استفاده کنید.',
@@ -297,56 +348,5 @@ WHERE status = 'cancelled';
 ROLLBACK;`
         },
         tip: 'هرگز DELETE بدون WHERE را روی جدول واقعی اجرا نکنید؛ ابتدا با SELECT همان شرط، تعداد و محتوای ردیف‌ها را ببینید و در صورت نیاز از تراکنش استفاده کنید.'
-    },
-    {
-        id: 'sql-select-top',
-        num: '14',
-        title: 'SQL SELECT TOP',
-        group: 'SQL Basics',
-        summary: 'بند TOP در SQL Server و Microsoft Access تعداد ردیف‌های خروجی را محدود می‌کند. MySQL، PostgreSQL و SQLite از LIMIT استفاده می‌کنند و استاندارد SQL نیز FETCH FIRST را دارد.',
-        points: [
-            'ساختار در SQL Server: SELECT TOP (n) column_list FROM table ORDER BY ...; پرانتز دور تعداد اختیاری است اما در SQL Server مدرن توصیه می‌شود.',
-            'TOP بدون ORDER BY هیچ تضمینی ندارد که کدام ردیف‌ها برگردند؛ برای «گران‌ترین سفارش‌ها» یا «جدیدترین مشتریان» باید ORDER BY مناسب بنویسید.',
-            'TOP n WITH TIES ردیف‌های هم‌رتبه با آخرین ردیف را هم برمی‌گرداند؛ مثلاً اگر دو نفر نفر سوم باشند، هر دو نمایش داده می‌شوند.',
-            'TOP (n) PERCENT درصدی از ردیف‌ها را برمی‌گرداند؛ مثلاً TOP (10) PERCENT حدود ده درصد نتایج را می‌دهد.',
-            'معادل‌ها: MySQL، PostgreSQL و SQLite از LIMIT n (و برای صفحه‌بندی LIMIT n OFFSET m) استفاده می‌کنند؛ Oracle و استاندارد SQL از FETCH FIRST n ROWS ONLY پشتیبانی می‌کنند.',
-            'محدودکننده تعداد ردیف باید بعد از ORDER BY بیاید و در انتهای پرس‌وجو قرار می‌گیرد.'
-        ],
-        table: {
-            headers: ['پایگاه‌داده', 'محدودکردن تعداد', 'صفحه‌بندی'],
-            rows: [
-                ['SQL Server / Access', 'SELECT TOP (3) ...', 'OFFSET 10 ROWS FETCH NEXT 5 ROWS ONLY'],
-                ['MySQL / PostgreSQL / SQLite', 'SELECT ... LIMIT 3', 'LIMIT 5 OFFSET 10'],
-                ['Oracle / استاندارد SQL', 'FETCH FIRST 3 ROWS ONLY', 'OFFSET 10 ROWS FETCH NEXT 5 ROWS ONLY']
-            ]
-        },
-        code: {
-            caption: 'سه سفارش با بیشترین مبلغ در SQL Server',
-            lang: 'sql',
-            source: `SELECT TOP (3) id, customer_id, amount, order_date
-FROM orders
-ORDER BY amount DESC;`
-        },
-        extra: {
-            caption: 'معادل‌های LIMIT و FETCH FIRST',
-            lang: 'sql',
-            source: `-- MySQL / PostgreSQL / SQLite
-SELECT id, customer_id, amount
-FROM orders
-ORDER BY amount DESC
-LIMIT 3;
-
--- Oracle / PostgreSQL / SQL Server 2012+
-SELECT id, customer_id, amount
-FROM orders
-ORDER BY amount DESC
-FETCH FIRST 3 ROWS ONLY;
-
--- SQL Server: ردیف‌های هم‌رتبه با نفر سوم
-SELECT TOP (3) WITH TIES id, amount
-FROM orders
-ORDER BY amount DESC;`
-        },
-        tip: 'TOP یا LIMIT بدون ORDER BY معنی قابل اتکایی ندارد؛ همیشه مشخص کنید بر اساس چه ستونی و صعودی یا نزولی مرتب می‌شود.'
     }
 );

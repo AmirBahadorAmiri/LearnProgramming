@@ -219,7 +219,7 @@ COURSE_LESSONS.push(
             source: `<iframe
     width="560"
     height="315"
-    src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?start=10"
+    src="https://www.youtube-nocookie.com/embed/VIDEO_ID?start=10"
     title="ویدئوی آموزشی معرفی"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
     allowfullscreen
@@ -241,7 +241,7 @@ COURSE_LESSONS.push(
             'یک ویدئوی اصلی با controls، poster و track زیرنویس قرار دهید.',
             'یک پخش‌کننده صوتی و یک گالری تصاویر با figure و figcaption اضافه کنید.',
             'با CSS Grid گالری تصاویر را واکنش‌گرا بچینید.',
-            'همه رسانه‌ها را با loading="lazy" یا preload="metadata" بهینه کنید.'
+            'تصاویر را با loading="lazy" و ویدئو و صدا را با preload="metadata" بهینه کنید.'
         ],
         code: {
             caption: 'راه‌حل پروژه گالری رسانه',

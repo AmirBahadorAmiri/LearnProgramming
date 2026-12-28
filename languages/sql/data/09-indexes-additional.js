@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-create-index',
         num: '59',
         title: 'SQL CREATE INDEX',
-        group: 'SQL Indexes',
+        group: 'SQL Indexes and Auto Increment',
         summary: 'ایندکس ساختاری کمکی روی یک یا چند ستون جدول است که جستجو، اتصال و مرتب‌سازی را سریع‌تر می‌کند. در عوض، فضای ذخیره‌سازی بیشتری می‌گیرد و درج، ویرایش و حذف را کمی کندتر می‌کند.',
         points: [
             'ساختار پایه: CREATE INDEX idx_name ON table_name (column1, column2); نام ایندکس معمولاً با پیشوند idx_ و نام جدول/ستون انتخاب می‌شود تا یکتا و خوانا باشد.',
@@ -69,7 +69,7 @@ DROP INDEX idx_customers_city ON customers;
         id: 'sql-auto-increment',
         num: '60',
         title: 'SQL AUTO INCREMENT',
-        group: 'SQL Additional Topics',
+        group: 'SQL Indexes and Auto Increment',
         summary: 'قابلیت AUTO INCREMENT به پایگاه‌داده اجازه می‌دهد هنگام درج ردیف جدید، مقدار عددی ستون شناسه را خودکار و به‌صورت افزایشی تولید کند. نام و نحو آن در هر پایگاه‌داده متفاوت است.',
         points: [
             'در MySQL: id INT AUTO_INCREMENT PRIMARY KEY; پایگاه‌داده برای هر ردیف جدید مقدار بعدی را تولید می‌کند و با حذف/خطا مقدار قبلی دوباره استفاده نمی‌شود.',
@@ -146,7 +146,7 @@ SELECT last_insert_rowid() AS new_id;`
         id: 'sql-dates',
         num: '61',
         title: 'SQL Dates',
-        group: 'SQL Additional Topics',
+        group: 'SQL Dates and Views',
         summary: 'SQL برای ذخیره و کار با تاریخ و زمان از نوع‌های داده مثل DATE، TIME و TIMESTAMP استفاده می‌کند. توابع تاریخ بین پایگاه‌داده‌ها متفاوت‌اند، اما قواعد ذخیره استاندارد و فیلتر بازه‌ای تقریباً مشترک است.',
         points: [
             'نوع‌های رایج: DATE برای تاریخ (YYYY-MM-DD)، TIME برای ساعت، TIMESTAMP یا DATETIME برای تاریخ و زمان؛ PostgreSQL و MySQL و SQL Server نام‌ها و محدوده‌های کمی متفاوت دارند.',
@@ -214,7 +214,7 @@ SELECT date('now') AS today;`
         id: 'sql-views',
         num: '62',
         title: 'SQL Views',
-        group: 'SQL Additional Topics',
+        group: 'SQL Dates and Views',
         summary: 'نما (View) یک جدول مجازی است که از نتیجه یک پرس‌وجوی SELECT ساخته می‌شود. نما داده جداگانه‌ای ذخیره نمی‌کند (مگر Materialized View) و هر بار که آن را صدا بزنید، پرس‌وجوی زیرین اجرا می‌شود.',
         points: [
             'ساختار: CREATE VIEW view_name AS SELECT ...; بعد از ساخت می‌توانید مثل یک جدول معمولی از آن SELECT بگیرید: SELECT * FROM view_name;',

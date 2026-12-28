@@ -212,7 +212,7 @@ console.log(items.length);`
         points: [
             'form.checkValidity() بدون نمایش پیام، اعتبار کل فرم را برمی‌گرداند.',
             'input.validity.valid اعتبار یک فیلد و validity.valueMissing و rangeUnderflow دلیل خطا را می‌دهند.',
-            'setCustomValidity(msg) پیام خطای سفارشی می‌گذارد؛ برای پاک کردن آن setCustomValidity(\'\') لازم است.',
+            "setCustomValidity(msg) پیام خطای سفارشی می‌گذارد؛ برای پاک کردن آن setCustomValidity('') لازم است.",
             'رویداد submit فرم را با preventDefault می‌توان متوقف کرد.',
             'اعتبارسنجی سمت کاربر برای تجربهٔ بهتر است؛ سرور باید دوباره همه‌چیز را بررسی کند.'
         ],
@@ -393,7 +393,7 @@ console.log(el.children.length);`
     {
         id: 'js-l161',
         num: '161',
-        title: 'JavaScript Events Introduction',
+        title: 'Introduction to Events',
         group: 'JavaScript HTML Events',
         summary: 'رویداد هر اتفاقی است که در صفحه رخ می‌دهد: کلیک، تایپ، اسکرول، بارگذاری و... JavaScript می‌تواند به رویدادها گوش دهد و در پاسخ کد اجرا کند. گوش‌دادن با addEventListener روش استاندارد است.',
         points: [

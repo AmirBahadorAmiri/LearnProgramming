@@ -2,14 +2,14 @@
     {
         id: 'js-l39',
         num: '39',
-        title: 'JavaScript Function Path',
+        title: 'Function Path',
         group: 'JavaScript Functions',
-        summary: 'تابع‌ها بلوک‌های ساختمان اصلی هر برنامهٔ جاوااسکریپت هستند؛ کدی که یک بار نوشته می‌شود و بارها با ورودی‌های مختلف اجرا می‌گردد. در این مسیر از تعریف سادهٔ تابع شروع می‌کنیم و به فراخوانی، پارامترها، مقدار بازگشتی، آرگومان‌ها، توابع پیکانی و تایمرها می‌رسیم.',
+        summary: 'تابع‌ها بلوک‌های ساختمان اصلی هر برنامهٔ جاوااسکریپت هستند؛ کدی که یک بار نوشته می‌شود و بارها با ورودی‌های مختلف اجرا می‌گردد. در این مسیر از تعریف سادهٔ تابع شروع می‌کنیم و به فراخوانی، پارامترها، مقدار بازگشتی، آرگومان‌ها و توابع پیکانی می‌رسیم. تایمرها در گروه جداگانهٔ JavaScript Timers بررسی می‌شوند.',
         points: [
             'تابع قطعه‌کدی با نام است که با فراخوانی آن، بدنه‌اش اجرا می‌شود و می‌تواند ورودی بگیرد و خروجی برگرداند.',
             'کاربرد تابع: حذف تکرار (DRY)، شکستن مسئله به بخش‌های کوچک، خوانایی و تست‌پذیری بهتر کد.',
             'در جاوااسکریپت تابع یک «شیء درجه‌یک» است؛ یعنی می‌توان آن را در متغیر ریخت، به تابع دیگر پاس داد یا از تابع برگرداند.',
-            'مسیر یادگیری این گروه: معرفی ← فراخوانی ← پارامترها ← return ← arguments ← Function Expression ← Arrow Function ← Timers.',
+            'مسیر یادگیری این گروه: معرفی ← فراخوانی ← پارامترها ← return ← arguments ← Function Expression ← Arrow Function.',
             'قاعدهٔ نام‌گذاری: نام تابع معمولاً فعل و با camelCase (حرف اول کوچک، کلمات بعدی بزرگ) انتخاب می‌شود، مثل calculateTotal یا getUserName.'
         ],
         table: {
@@ -21,8 +21,7 @@
                 ['43', 'Function Returns', 'برگرداندن مقدار و توقف اجرا'],
                 ['44', 'Function Arguments', 'شیء arguments و تعداد آرگومان‌ها'],
                 ['45', 'Function Expressions', 'اختصاص تابع به متغیر'],
-                ['46', 'Arrow Functions', 'نحو کوتاه‌تر و تفاوت this'],
-                ['47', 'Timers', 'setTimeout و setInterval']
+                ['46', 'Function Arrow', 'نحو کوتاه‌تر و تفاوت this']
             ]
         },
         code: {
@@ -43,7 +42,7 @@ console.log(greet('علی')); // سلام، علی!`
     {
         id: 'js-l40',
         num: '40',
-        title: 'JavaScript Function Introduction',
+        title: 'Function Introduction',
         group: 'JavaScript Functions',
         summary: 'تابع با کلیدواژهٔ function تعریف می‌شود و از نام، لیست پارامترها و بدنه تشکیل شده است. تابع تا زمانی که فراخوانی نشود اجرا نمی‌شود و درون بدنهٔ آن با return می‌توان مقداری به کد فراخوانی‌کننده برگرداند.',
         points: [
@@ -81,7 +80,7 @@ console.log(logOnly('سلام')); // ابتدا سلام چاپ می‌شود، 
     {
         id: 'js-l41',
         num: '41',
-        title: 'JavaScript Function Invocation',
+        title: 'Function Invocation',
         group: 'JavaScript Functions',
         summary: 'فراخوانی تابع یعنی اجرای بدنهٔ آن. وقتی کدی به نام تابع و پرانتز می‌رسد، جاوااسکریپت کنترل را به بدنهٔ تابع می‌دهد، پارامترها را مقداردهی می‌کند و پس از رسیدن به return یا پایان تابع، به نقطهٔ فراخوانی برمی‌گردد.',
         points: [
@@ -115,7 +114,7 @@ start(); // مربع 10 برابر است با 100`
     {
         id: 'js-l42',
         num: '42',
-        title: 'JavaScript Function Parameters',
+        title: 'Function Parameters',
         group: 'JavaScript Functions',
         summary: 'پارامترها متغیرهای محلی‌اند که در زمان تعریف تابع داخل پرانتز نوشته می‌شوند و مقدارشان هنگام فراخوانی از آرگومان‌ها پر می‌شود. جاوااسکریپت از مقدار پیش‌فرض، پارامتر rest و destructuring هم پشتیبانی می‌کند.',
         points: [
@@ -157,7 +156,7 @@ console.log(describe({ title: 'کتاب', price: 85000 }));`
     {
         id: 'js-l43',
         num: '43',
-        title: 'JavaScript Function Returns',
+        title: 'Function Returns',
         group: 'JavaScript Functions',
         summary: 'دستور return مقدار نهایی تابع را تعیین می‌کند و اجرای تابع را در همان خط متوقف می‌سازد. اگر تابع return نداشته باشد یا return خالی باشد، خروجی undefined است. بازگرداندن چند مقدار با آرایه یا شیء انجام می‌شود.',
         points: [
@@ -203,7 +202,7 @@ console.log(earlyExit(0)); // صفر`
     {
         id: 'js-l44',
         num: '44',
-        title: 'JavaScript Function Arguments',
+        title: 'Function Arguments',
         group: 'JavaScript Functions',
         summary: 'آرگومان‌ها مقادیری هستند که هنگام فراخوانی به تابع پاس داده می‌شوند. جاوااسکریپت شیء شبه‌آرایهٔ arguments را در هر تابع معمولی فراهم می‌کند که همهٔ آرگومان‌های ارسالی را در خود دارد و به شما اجازه می‌دهد تابعی با تعداد متغیر ورودی بنویسید.',
         points: [
@@ -251,7 +250,7 @@ console.log(listItems('x', 'y')); // 2`
     {
         id: 'js-l45',
         num: '45',
-        title: 'JavaScript Function Expressions',
+        title: 'Function Expressions',
         group: 'JavaScript Functions',
         summary: 'Function Expression تابعی است که در قالب یک عبارت نوشته و به متغیر، خاصیت شیء یا آرایه اختصاص داده می‌شود. این نوع تابع نام اختیاری دارد و برخلاف Function Declaration قبل از خط تعریف قابل فراخوانی نیست.',
         points: [
@@ -299,7 +298,7 @@ console.log(calculator.double()); // 20`
     {
         id: 'js-l46',
         num: '46',
-        title: 'JavaScript Arrow Functions',
+        title: 'Function Arrow',
         group: 'JavaScript Functions',
         summary: 'تابع پیکانی (Arrow Function) نحو کوتاه‌تری برای نوشتن تابع است که در ES6 معرفی شد. این تابع this و arguments مخصوص خودش را ندارد و از تابع دربرگیرندهٔ خود به ارث می‌برد، پس برای callbackها بسیار مناسب است.',
         points: [
@@ -343,7 +342,7 @@ console.log(timer.start()); // [5, 10, 15]`
         id: 'js-l47',
         num: '47',
         title: 'JavaScript Timers',
-        group: 'JavaScript Functions',
+        group: 'JavaScript Timers',
         summary: 'تایمرها امکان اجرای کد پس از یک تأخیر یا به‌صورت تکرارشونده در بازه‌های زمانی را می‌دهند. setTimeout یک بار و setInterval با فاصلهٔ ثابت تابع را صدا می‌زند و هر دو شناسه‌ای برمی‌گردانند که با clearTimeout و clearInterval قابل لغو است.',
         points: [
             'setTimeout(callback, delay) تابع را پس از delay میلی‌ثانیه یک بار اجرا می‌کند؛ مقدار پیش‌فرض delay صفر است.',

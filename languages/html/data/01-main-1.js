@@ -18,6 +18,7 @@ COURSE_LESSONS.push(
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>اولین صفحه من</title>
 </head>
 <body>
@@ -224,44 +225,8 @@ COURSE_LESSONS.push(
         }
     },
     {
-        id: 'html-project-1',
-        num: '9',
-        title: 'HTML Project I',
-        group: 'Main HTML',
-        summary: 'پروژه اول یک صفحه معرفی شخصی ساده است تا مفاهیم ساختار سند، تیترها، پاراگراف‌ها، تصویر، لینک و استایل درون‌خطی را تمرین کنید.',
-        steps: [
-            'صفحه را با ساختار پایه HTML5 و زبان فارسی و جهت rtl بسازید.',
-            'یک h1 برای نام و یک تصویر پروفایل با alt مناسب قرار دهید.',
-            'در چند پاراگراف درباره مهارت‌ها و علاقه‌مندی‌ها بنویسید.',
-            'یک لینک به ایمیل یا شبکه اجتماعی اضافه کنید و از style برای زیبایی استفاده کنید.'
-        ],
-        code: {
-            caption: 'راه‌حل پیشنهادی پروژه اول',
-            lang: 'html',
-            source: `<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <title>معرفی شخصی</title>
-</head>
-<body style="font-family: Tahoma, sans-serif; max-width: 600px; margin: 40px auto;">
-    <h1>سلام، من سارا هستم</h1>
-    <img src="avatar.jpg" alt="تصویر پروفایل سارا" width="120"
-         style="border-radius: 50%;">
-    <p>دانشجوی مهندسی کامپیوتر و علاقه‌مند به توسعه وب.</p>
-    <h2>مهارت‌ها</h2>
-    <p>HTML، CSS و JavaScript.</p>
-    <p>
-        <a href="mailto:sara@example.com">ارسال ایمیل</a>
-    </p>
-</body>
-</html>`
-        },
-        tip: 'متن alt تصویر برای صفحه‌خوان‌ها و زمانی که تصویر بارگذاری نمی‌شود ضروری است.'
-    },
-    {
         id: 'html-formatting',
-        num: '10',
+        num: '9',
         title: 'HTML Formatting',
         group: 'Main HTML',
         summary: 'عناصر قالب‌بندی متن به محتوا معنای معنایی یا ظاهری می‌دهند؛ از strong، em، mark، small، del و ins برای انتقال درست مفهوم استفاده کنید.',
@@ -283,7 +248,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-quotations',
-        num: '11',
+        num: '10',
         title: 'HTML Quotations',
         group: 'Main HTML',
         summary: 'برای نمایش نقل‌قول‌ها و ارجاع به منابع از عناصر معنایی blockquote، q، cite، abbr، address و bdo استفاده می‌شود.',
@@ -309,7 +274,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-comments',
-        num: '12',
+        num: '11',
         title: 'HTML Comments',
         group: 'Main HTML',
         summary: 'کامنت‌ها توضیحات غیرقابل‌نمایش در کد هستند که برای مستندسازی و یادداشت‌گذاری برای خود یا هم‌تیمی‌ها استفاده می‌شوند.',
@@ -337,7 +302,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-colors',
-        num: '13',
+        num: '12',
         title: 'HTML Colors',
         group: 'Main HTML',
         summary: 'رنگ در HTML از طریق CSS تعیین می‌شود. رنگ‌ها را می‌توان با نام، مقادیر RGB، HEX یا HSL مشخص کرد و در رنگ متن، پس‌زمینه و کادرها به کار برد.',
@@ -369,7 +334,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-colors-rgb',
-        num: '13.1',
+        num: '12.1',
         title: 'RGB',
         group: 'Main HTML',
         parent: 'html-colors',
@@ -391,11 +356,11 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-colors-hex',
-        num: '13.2',
+        num: '12.2',
         title: 'HEX',
         group: 'Main HTML',
         parent: 'html-colors',
-        summary: 'کد HEX رایج‌ترین روش نمایش رنگ در وب است و از علامت # و سه یا شش رقم هگزادسیمال (0-9 و a-f) تشکیل می‌شود.',
+        summary: 'کد HEX رایج‌ترین روش نمایش رنگ در وب است و از علامت # و سه، چهار، شش یا هشت رقم هگزادسیمال (0-9 و a-f) تشکیل می‌شود.',
         points: [
             'ساختار #RRGGBB است و هر جفت رقم مقدار قرمز، سبز و آبی را از 00 تا FF تعیین می‌کند.',
             'فرم کوتاه #RGB معادل #RRGGBB است؛ مثلاً #0f0 همان #00ff00 است.',
@@ -425,7 +390,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-colors-hsl',
-        num: '13.3',
+        num: '12.3',
         title: 'HSL',
         group: 'Main HTML',
         parent: 'html-colors',
@@ -447,7 +412,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-css',
-        num: '14',
+        num: '13',
         title: 'HTML CSS',
         group: 'Main HTML',
         summary: 'CSS یا Cascading Style Sheets مسئول ظاهر و چیدمان صفحات HTML است. استایل‌ها را می‌توان درون‌خطی، در تگ style یا در فایل جداگانه اعمال کرد.',
@@ -486,75 +451,6 @@ COURSE_LESSONS.push(
         <p>محتوای کارت</p>
     </div>
 </body>`
-        }
-    },
-    {
-        id: 'html-project-2',
-        num: '15',
-        title: 'HTML Project II',
-        group: 'Main HTML',
-        summary: 'در این پروژه یک کارت پروفایل استایل‌دار می‌سازید و مفاهیم رنگ‌ها، CSS داخلی، کلاس‌ها و تصویر را کنار هم تمرین می‌کنید.',
-        steps: [
-            'یک بخش کارت با کلاس card بسازید و تصویر پروفایل گرد با CSS داخل آن قرار دهید.',
-            'نام، عنوان شغلی و توضیح کوتاه را با تیترها و پاراگراف بنویسید.',
-            'با استایل داخلی پس‌زمینه، سایه، گردی گوشه‌ها و رنگ‌ها را تنظیم کنید.',
-            'یک دکمه یا لینک تماس با رنگ هماهنگ اضافه کنید.'
-        ],
-        code: {
-            caption: 'راه‌حل پروژه کارت پروفایل',
-            lang: 'html',
-            source: `<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <title>کارت پروفایل</title>
-    <style>
-        body {
-            font-family: Vazirmatn, Tahoma, sans-serif;
-            background: #f1f5f9;
-            display: flex;
-            justify-content: center;
-            padding: 40px 16px;
-        }
-        .card {
-            width: 320px;
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 18px;
-            padding: 24px;
-            text-align: center;
-            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
-        }
-        .card img {
-            width: 96px;
-            height: 96px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-        .card h1 { margin: 12px 0 4px; color: #0f172a; font-size: 22px; }
-        .card .role { color: #047857; font-size: 13px; margin: 0 0 12px; }
-        .card p { color: #475569; font-size: 13px; line-height: 1.9; }
-        .card a {
-            display: inline-block;
-            margin-top: 12px;
-            padding: 8px 18px;
-            border-radius: 10px;
-            background: #0f172a;
-            color: #ffffff;
-            font-size: 13px;
-        }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <img src="avatar.jpg" alt="تصویر پروفایل">
-        <h1>علی رضایی</h1>
-        <p class="role">توسعه‌دهنده فرانت‌اند</p>
-        <p>علاقه‌مند به ساخت رابط‌های کاربری سریع، ساده و دسترس‌پذیر.</p>
-        <a href="mailto:ali@example.com">تماس با من</a>
-    </div>
-</body>
-</html>`
         }
     }
 );

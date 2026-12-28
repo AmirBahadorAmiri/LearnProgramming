@@ -1,7 +1,7 @@
 COURSE_LESSONS.push(
     {
         id: 'html-dialog',
-        num: '40',
+        num: '34',
         title: 'HTML Dialog',
         group: 'Main HTML',
         summary: 'عنصر dialog یک پنجره بازشو (مودال یا غیرمودال) بومی HTML است که برای نمایش پیام، فرم یا تأییدیه بدون ساختار پیچیده استفاده می‌شود.',
@@ -43,13 +43,14 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-details',
-        num: '41',
+        num: '35',
         title: 'HTML Details',
         group: 'Main HTML',
         summary: 'عنصر details یک بخش بازشو و بسته‌شو بومی می‌سازد که کاربر می‌تواند با کلیک محتوای آن را نمایش دهد یا پنهان کند. این عنصر همراه summary برای بخش‌های پرسش‌های متداول بسیار مناسب است.',
         points: [
             'summary عنوان قابل کلیک است و باید اولین فرزند details باشد.',
             'صفت open باعث می‌شود محتوا به‌صورت پیش‌فرض باز نمایش داده شود.',
+            'در HTML مدرن صفت name روی details چند آکاردئون را هم‌گروه می‌کند؛ با باز شدن یکی، بقیه همان گروه بسته می‌شوند.',
             'مرورگر باز و بسته شدن را بدون JavaScript مدیریت می‌کند.',
             'می‌توان detailsها را تودرتو کرد و با CSS و ::marker ظاهرشان را تغییر داد.'
         ],
@@ -74,7 +75,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-style-guide',
-        num: '42',
+        num: '36',
         title: 'HTML Style Guide',
         group: 'Main HTML',
         summary: 'رعایت یک سبک یکدست در نوشتن HTML خوانایی، نگهداری و همکاری تیمی را بهبود می‌بخشد. این اصول ساده در همه پروژه‌ها قابل استفاده‌اند.',
@@ -92,6 +93,7 @@ COURSE_LESSONS.push(
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>صفحه نمونه</title>
     <link rel="stylesheet" href="styles/main.css">
 </head>
@@ -112,7 +114,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-entities',
-        num: '43',
+        num: '37',
         title: 'HTML Entities',
         group: 'Main HTML',
         summary: 'موجودیت‌ها (Entities) کاراکترهای ویژه‌ای را نمایش می‌دهند که در HTML معنای خاصی دارند یا روی صفحه‌کلید به‌راحتی در دسترس نیستند. هر موجودیت با & شروع و با ; پایان می‌یابد.',
@@ -146,7 +148,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-symbols',
-        num: '44',
+        num: '38',
         title: 'HTML Symbols',
         group: 'Main HTML',
         summary: 'HTML مجموعه بزرگی از موجودیت‌ها برای نمادهای ریاضی، فنی، ارزی و فلش‌ها دارد که با فونت استاندارد UTF-8 در همه مرورگرها نمایش داده می‌شوند.',
@@ -182,7 +184,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-emojis',
-        num: '45',
+        num: '39',
         title: 'HTML Emojis',
         group: 'Main HTML',
         summary: 'ایموجی‌ها کاراکترهای یونیکد هستند و در HTML با انکودینگ UTF-8 مستقیماً در متن یا با کد عددی نمایش داده می‌شوند.',
@@ -209,7 +211,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-character-sets',
-        num: '46',
+        num: '40',
         title: 'HTML Character Sets',
         group: 'Main HTML',
         summary: 'مجموعه کاراکترها (Character Set) تعیین می‌کند مرورگر بایت‌های فایل را چگونه به حروف، اعداد و نمادها تبدیل کند. انکودینگ UTF-8 تقریباً همه زبان‌ها را پشتیبانی می‌کند.',
@@ -242,7 +244,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-languages',
-        num: '47',
+        num: '41',
         title: 'HTML Languages',
         group: 'Main HTML',
         summary: 'صفت lang زبان محتوای عنصر را مشخص می‌کند و صفت dir جهت متن را تعیین می‌کند. این دو برای تلفظ صحیح صفحه‌خوان‌ها، ترجمه و چیدمان صحیح متن حیاتی هستند.',
@@ -257,7 +259,11 @@ COURSE_LESSONS.push(
             lang: 'html',
             source: `<!DOCTYPE html>
 <html lang="fa" dir="rtl">
-<head><meta charset="UTF-8"><title>زبان‌ها</title></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زبان‌ها</title>
+</head>
 <body>
     <p>این یک متن فارسی راست‌به‌چپ است.</p>
     <p lang="en" dir="ltr">This is an English paragraph.</p>
@@ -269,7 +275,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-url-encoding',
-        num: '48',
+        num: '42',
         title: 'HTML URL Encoding',
         group: 'Main HTML',
         summary: 'آدرس‌های URL فقط می‌توانند شامل کاراکترهای مجاز باشند. URL Encoding کاراکترهای خاص، فاصله و حروف غیرانگلیسی را به قالب درصدی (Percent-Encoding) تبدیل می‌کند.',
@@ -306,7 +312,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-performance',
-        num: '49',
+        num: '43',
         title: 'HTML Performance',
         group: 'Main HTML',
         summary: 'سرعت بارگذاری صفحه بر تجربه کاربری، نرخ پرش و رتبه در جستجو تاثیر مستقیم دارد. بخش بزرگی از بهینه‌سازی از خود HTML و ترتیب بارگذاری منابع آغاز می‌شود.',
@@ -334,7 +340,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-seo',
-        num: '50',
+        num: '44',
         title: 'HTML SEO',
         group: 'Main HTML',
         summary: 'سئوی فنی با HTML معنایی، متادیتای درست و ساختار قابل‌فهم برای خزنده‌ها آغاز می‌شود. موتورهای جستجو از HTML برای درک محتوا و ارتباط صفحات استفاده می‌کنند.',

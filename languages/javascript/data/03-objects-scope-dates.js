@@ -2,7 +2,7 @@ COURSE_LESSONS.push(
     {
         id: 'js-l48',
         num: '48',
-        title: 'JavaScript Object Path',
+        title: 'Object Path',
         group: 'JavaScript Objects',
         summary: 'دسترسی به مقادیر داخل اشیاء و اشیاء تو در تو با «مسیر ویژگی» انجام می‌شود. نقطه برای نام‌های ثابت و کروشه برای کلیدهای پویا یا غیرمعمول به کار می‌رود و عملگرهای ?. و ?? مسیرهای ناموجود را امن می‌کنند.',
         points: [
@@ -38,7 +38,7 @@ console.log(course.missing?.name ?? 'بدون نام'); // بدون نام`
     {
         id: 'js-l49',
         num: '49',
-        title: 'JavaScript Object Introduction',
+        title: 'Object Introduction',
         group: 'JavaScript Objects',
         summary: 'شیء در جاوااسکریپت مجموعه‌ای از جفت‌های کلید و مقدار است و برای نگه‌داشتن داده‌های مرتبط و رفتارهای آن‌ها استفاده می‌شود. اشیاء از نوع ارجاعی هستند و با چند روش از جمله شیءنگار تحت‌اللفظی ساخته می‌شوند.',
         points: [
@@ -75,7 +75,7 @@ console.log(student.age); // 22 (همان ارجاع)`
     {
         id: 'js-l50',
         num: '50',
-        title: 'JavaScript Object Properties',
+        title: 'Object Properties',
         group: 'JavaScript Objects',
         summary: 'ویژگی‌های شیء مانند متغیرهای همراه شیء هستند که با کلید شناسایی می‌شوند. خواندن، افزودن، تغییر، حذف و بررسی وجود ویژگی کارهای روزمره با اشیاء هستند.',
         points: [
@@ -119,7 +119,7 @@ console.log(car); // { brand: 'Toyota', model: 'Corolla', year: 2023, color: 'س
     {
         id: 'js-l51',
         num: '51',
-        title: 'JavaScript Object Methods',
+        title: 'Object Methods',
         group: 'JavaScript Objects',
         summary: 'متد تابعی است که به‌عنوان ویژگی شیء ذخیره شده است و می‌تواند با this به داده‌های همان شیء دسترسی بگیرد. متدها عامل رفتار اشیاء هستند و می‌توانند شیء را تغییر دهند یا مقدار برگردانند.',
         points: [
@@ -167,7 +167,7 @@ console.log(calculator.value); // 12`
     {
         id: 'js-l52',
         num: '52',
-        title: 'JavaScript Object this',
+        title: 'Object this',
         group: 'JavaScript Objects',
         summary: 'مقدار this به نحوه فراخوانی تابع بستگی دارد، نه به جایی که تابع نوشته شده است. در متد شیء، this به همان شیء اشاره می‌کند و ابزارهایی مثل bind، call و apply این مقدار را کنترل می‌کنند.',
         points: [
@@ -210,7 +210,7 @@ user.greetLater(); // بعداً: مریم`
     {
         id: 'js-l53',
         num: '53',
-        title: 'JavaScript Object Display',
+        title: 'Object Display',
         group: 'JavaScript Objects',
         summary: 'چاپ مستقیم شیء در کنسول ظاهر شیء را نشان می‌دهد اما تبدیل خودکار آن به رشته معمولاً نتیجه مفیدی نمی‌دهد. برای نمایش خوانا یا انتقال داده از JSON.stringify و متدهای Object استفاده می‌شود.',
         points: [
@@ -247,7 +247,7 @@ for (const key in person) {
     {
         id: 'js-l54',
         num: '54',
-        title: 'JavaScript Object Constructors',
+        title: 'Object Constructors',
         group: 'JavaScript Objects',
         summary: 'تابع سازنده الگویی برای ساخت اشیاء هم‌نوع است؛ با new صدا زده می‌شود، this را به شیء جدید می‌بندد و آن شیء را برمی‌گرداند (مگر تابع سازنده خودش شیء دیگری return کند). متدها معمولاً روی prototype قرار می‌گیرند تا بین همه نمونه‌ها به اشتراک گذاشته شوند.',
         points: [

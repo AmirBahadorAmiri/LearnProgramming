@@ -78,7 +78,7 @@ const [rows] = await connection.execute(sql, [userEmail]);
                 ['PostgreSQL (پروتکل بومی)', '$1, $2, ...', 'پارامترها به ترتیب ارسال می‌شوند'],
                 ['SQL Server / T-SQL', '@name', 'command.Parameters.AddWithValue("@name", value)'],
                 ['کتابخانه‌های نام‌دار', ':name', 'params = { name: value }'],
-                ['Oracle',  ':name یا ?', 'بسته به درایور: bind variable'],
+                ['Oracle', ':name یا ?', 'بسته به درایور: bind variable'],
                 ['Dynamic Identifier', 'قابل پارامتر نیست', 'فهرست مجاز (Allowlist)']
             ]
         },

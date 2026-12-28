@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-exists',
         num: '36',
         title: 'SQL EXISTS',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'عملگر EXISTS بررسی می‌کند که آیا زیرپرس‌وجوی همبسته حداقل یک ردیف برمی‌گرداند یا نه. نتیجه آن فقط true یا false است و برای بررسی وجود رابطه بین جدول‌ها بسیار مناسب است.',
         points: [
             'ساختار: WHERE EXISTS (SELECT 1 FROM related_table WHERE related_table.key = outer_table.key); زیرپرس‌وجو به جدول بیرونی ارجاع می‌دهد و به همین دلیل همبسته (Correlated) نام دارد.',
@@ -63,7 +63,7 @@ WHERE EXISTS (
         id: 'sql-any',
         num: '37',
         title: 'SQL ANY',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'عملگر ANY یک مقدار را با مجموعه‌ای از مقادیر برگشتی از زیرپرس‌وجو مقایسه می‌کند و وقتی true می‌شود که مقایسه با حداقل یکی از آن‌ها برقرار باشد. SOME نام دیگر همان عملگر است.',
         points: [
             'ساختار: WHERE value operator ANY (subquery); عملگر می‌تواند =، <>، >، <، >= یا <= باشد؛ مثلاً salary > ANY (SELECT salary FROM ...).',
@@ -119,7 +119,7 @@ WHERE city = ANY (SELECT city FROM suppliers);`
         id: 'sql-all',
         num: '38',
         title: 'SQL ALL',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'عملگر ALL یک مقدار را با همه مقادیر برگشتی از زیرپرس‌وجو مقایسه می‌کند و فقط وقتی true می‌شود که مقایسه با تک‌تک آن‌ها برقرار باشد. برای «بزرگ‌تر از همه» یا «کوچک‌تر از همه» کاربرد دارد.',
         points: [
             'ساختار: WHERE value operator ALL (subquery); مثلاً salary > ALL (SELECT salary FROM employees WHERE department = \'Sales\') یعنی حقوق از همه کارمندان فروش بیشتر است.',
@@ -176,7 +176,7 @@ WHERE salary > ALL (
         id: 'sql-select-into',
         num: '39',
         title: 'SQL SELECT INTO',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'دستور SELECT INTO نتیجه یک پرس‌وجو را در یک جدول جدید کپی می‌کند. این دستور در SQL Server و PostgreSQL پشتیبانی می‌شود و برای ساخت سریع نسخه پشتیبان یا جدول خلاصه کاربرد دارد.',
         points: [
             'ساختار در SQL Server: SELECT column_list INTO new_table FROM source_table WHERE condition; جدول new_table نباید از قبل وجود داشته باشد.',
@@ -231,7 +231,7 @@ SELECT * FROM #customer_totals ORDER BY total_amount DESC;`
         id: 'sql-insert-into-select',
         num: '40',
         title: 'SQL INSERT INTO SELECT',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'دستور INSERT INTO ... SELECT ردیف‌های حاصل از یک پرس‌وجو را در جدول موجود دیگری وارد می‌کند. برای انتقال داده، ساخت آرشیو، پرکردن جدول خلاصه یا کپی بین جدول‌ها استفاده می‌شود.',
         points: [
             'ساختار: INSERT INTO target_table (column1, column2) SELECT source_column1, source_column2 FROM source_table WHERE condition; تعداد و ترتیب ستون‌ها باید هماهنگ باشد.',

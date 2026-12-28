@@ -109,7 +109,7 @@ ORDER BY order_date DESC, order_id;`
         id: 'sql-group-by',
         num: '34',
         title: 'SQL GROUP BY',
-        group: 'SQL Combining Data',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'بند GROUP BY ردیف‌هایی را که در ستون‌های مشخص مقدار یکسان دارند در یک گروه قرار می‌دهد. سپس می‌توانید برای هر گروه توابع تجمعی مثل COUNT، SUM و AVG را محاسبه کنید.',
         points: [
             'ساختار: SELECT group_column, AGGREGATE(column) FROM table WHERE condition GROUP BY group_column ORDER BY ...; هر ستون غیرتجمعی در SELECT باید در GROUP BY باشد.',
@@ -157,7 +157,7 @@ ORDER BY customer_count DESC, city ASC;
         id: 'sql-having',
         num: '35',
         title: 'SQL HAVING',
-        group: 'SQL Combining Data',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'بند HAVING گروه‌های ساخته‌شده با GROUP BY را فیلتر می‌کند. تفاوت اصلی آن با WHERE این است که WHERE ردیف‌های خام را قبل از گروه‌بندی فیلتر می‌کند، اما HAVING گروه‌ها را بعد از تجمیع.',
         points: [
             'ساختار: SELECT group_column, AGGREGATE(column) FROM table WHERE row_condition GROUP BY group_column HAVING aggregate_condition;',

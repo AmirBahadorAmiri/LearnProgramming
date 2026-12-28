@@ -251,7 +251,7 @@ for (const [i, v] of arr.entries()) {
     {
         id: 'js-l72',
         num: '72',
-        title: 'JavaScript Array Const',
+        title: 'JavaScript Array const',
         group: 'JavaScript Arrays',
         summary: 'کلمهٔ const برای آرایه فقط جلوی انتساب مجدد نام متغیر را می‌گیرد. همچنان می‌توان عناصر آرایه را اضافه، حذف یا تغییر داد؛ چون const به پیوند نام و مقدار قفل است، نه به محتوای آرایه.',
         points: [

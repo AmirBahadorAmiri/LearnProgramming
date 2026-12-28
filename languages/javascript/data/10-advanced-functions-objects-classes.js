@@ -1,9 +1,56 @@
 COURSE_LESSONS.push(
     {
-        id: 'js-l217',
-        num: '217',
+        id: 'js-l215',
+        num: '215',
+        title: 'Advanced Function Definitions',
+        group: 'Advanced JavaScript Functions',
+        summary: 'توابع پیشرفته را می‌توان با امکانات مدرن JavaScript انعطاف‌پذیرتر نوشت: مقدار پیش‌فرض پارامترها، پارامتر rest، تخریب پارامترها، توابع async و generator. این امکانات تعریف توابع را کوتاه‌تر و خواناتر می‌کنند و پایهٔ کدهای غیرهمزمان و تکرارشونده هستند.',
+        points: [
+            'مقدار پیش‌فرض پارامتر با = تعیین می‌شود و فقط زمانی اعمال می‌شود که آرگومان undefined باشد؛ null مقدار پیش‌فرض را فعال نمی‌کند.',
+            'پارامتر rest با ...args باقی آرگومان‌ها را به‌صورت آرایه می‌گیرد و باید آخرین پارامتر باشد.',
+            'تخریب پارامترها اجازه می‌دهد مقادیر شیء یا آرایه را مستقیم در امضای تابع بگیرید: function f({ name, age = 0 }) {}.',
+            'تابع async همیشه Promise برمی‌گرداند و با await می‌توان داخل آن منتظر عملیات غیرهمزمان ماند.',
+            'تابع generator با function* تعریف می‌شود و با yield مقادیر را یکی‌یکی تولید می‌کند و هر بار با next() ادامه می‌دهد.'
+        ],
+        table: {
+            headers: ['امکان', 'نحو', 'کاربرد'],
+            rows: [
+                ['پیش‌فرض', 'function f(x = 1) {}', 'جایگزین مقدار undefined'],
+                ['rest', 'function f(...args) {}', 'گرفتن چند آرگومان'],
+                ['تخریب', 'function f({ a, b }) {}', 'خواندن مستقیم ویژگی‌ها'],
+                ['async', 'async function f() {}', 'کار با await و Promise'],
+                ['generator', 'function* f() { yield 1; }', 'تولید تدریجی مقادیر']
+            ]
+        },
+        code: {
+            caption: 'پیش‌فرض، rest، تخریب پارامتر و generator',
+            lang: 'javascript',
+            source: `// مقدار پیش‌فرض و rest
+function sum(first = 0, ...rest) {
+    return rest.reduce((total, n) => total + n, first);
+}
+console.log(sum(1, 2, 3)); // 6
+
+// تخریب پارامتر
+function greet({ name, role = 'کاربر' }) {
+    return \`سلام \${name} (\${role})\`;
+}
+console.log(greet({ name: 'سارا' })); // سلام سارا (کاربر)
+
+// generator
+function* ids() {
+    yield 1;
+    yield 2;
+}
+console.log([...ids()]); // [1, 2]`
+        },
+        tip: 'مقدار پیش‌فرض را برای پارامترهای اختیاری آخر امضا بگذارید تا فراخوانی تابع خواناتر بماند؛ برای توابع async و generator در گروه‌های غیرهمزمان و تکرارها مثال‌های بیشتری می‌بینید.'
+    },
+    {
+        id: 'js-l216',
+        num: '216',
         title: 'Function Definitions',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'در جاوااسکریپت چند روش برای تعریف تابع وجود دارد: function declaration، function expression، arrow function و روش‌های قدیمی‌تر مثل Function constructor. تفاوت اصلی این روش‌ها در hoisting، نحوهٔ رفتار this و خوانایی است.',
         points: [
             'Function declaration با کلمهٔ function شروع می‌شود و hoist می‌شود؛ یعنی قبل از تعریف هم قابل فراخوانی است.',
@@ -18,7 +65,7 @@ COURSE_LESSONS.push(
                 ['Declaration', 'دارد', 'دارد', 'function f() {}'],
                 ['Expression', 'ندارد', 'دارد', 'const f = function () {};'],
                 ['Arrow', 'ندارد', 'ندارد', 'const f = () => {};'],
-                ['Constructor', 'ندارد', 'دارد', 'new Function(\'return 1\')']
+                ['Constructor', 'ندارد', 'دارد', "new Function('return 1')"]
             ]
         },
         code: {
@@ -43,10 +90,10 @@ console.log(sub(5, 2)); // 3`
         tip: 'قاعدهٔ ساده: تابع معمولی برای متد شیء و سازنده، arrow برای callbackهای کوتاه.'
     },
     {
-        id: 'js-l218',
-        num: '218',
+        id: 'js-l217',
+        num: '217',
         title: 'Function Callbacks',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'callback تابعی است که به تابع دیگری داده می‌شود تا در زمان مناسب (مثلاً بعد از پایان یک کار) اجرا شود. callbackها پایهٔ برنامه‌نویسی غیرهمزمان در جاوااسکریپت هستند و در متدهای آرایه، رویدادها و تایمرها دیده می‌شوند.',
         points: [
             'callbackها می‌توانند همزمان (مثل map) یا غیرهمزمان (مثل setTimeout) اجرا شوند.',
@@ -84,10 +131,10 @@ readFile('', (err, data) => {
         }
     },
     {
-        id: 'js-l219',
-        num: '219',
+        id: 'js-l218',
+        num: '218',
         title: 'Function this',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'this در جاوااسکریپت به نحوهٔ فراخوانی تابع بستگی دارد، نه به محل تعریف آن. در متد شیء this همان شیء است، در تابع ساده (strict mode) undefined، در رویداد DOM عنصر رویداد و در arrow function this از محیط بیرونی گرفته می‌شود.',
         points: [
             'در متد شیء، this همان شیء قبل از نقطه است.',
@@ -131,10 +178,10 @@ console.log(detached());            // TypeError (this undefined)`
         }
     },
     {
-        id: 'js-l220',
-        num: '220',
+        id: 'js-l219',
+        num: '219',
         title: 'Function Call',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'متد call() تابع را با this دلخواه و آرگومان‌های جداگانه فراخوانی می‌کند. بیشترین کاربرد آن قرض‌گرفتن متد یک شیء برای شیء دیگر و فراخوانی توابعی است که به this وابسته‌اند.',
         points: [
             'نحو: fn.call(thisArg, arg1, arg2, ...).',
@@ -167,10 +214,10 @@ console.log(firstTwo('a', 'b', 'c')); // ['a', 'b']`
         }
     },
     {
-        id: 'js-l221',
-        num: '221',
+        id: 'js-l220',
+        num: '220',
         title: 'Function Apply',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'متد apply() مانند call است با این تفاوت که آرگومان‌ها را به‌صورت یک آرایه (یا شبیه‌آرایه) می‌گیرد. کاربرد اصلی آن فراخوانی تابعی با تعداد آرگومان پویا، مثل پیدا کردن بیشینهٔ یک آرایه است.',
         points: [
             'نحو: fn.apply(thisArg, [arg1, arg2, ...]).',
@@ -209,10 +256,10 @@ console.log(greet.apply({ name: 'رضا' }, ['درود', '!'])); // درود ر�
         }
     },
     {
-        id: 'js-l222',
-        num: '222',
+        id: 'js-l221',
+        num: '221',
         title: 'Function Bind',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'bind() یک تابع جدید می‌سازد که this و بخشی از آرگومان‌های آن از قبل تعیین شده است. bind تابع را اجرا نمی‌کند بلکه نسخهٔ آماده‌اش را برمی‌گرداند. کاربرد اصلی: پاس‌دادن متد به‌عنوان callback بدون از دست دادن this.',
         points: [
             'fn.bind(thisArg) تابع جدیدی با this ثابت برمی‌گرداند.',
@@ -255,10 +302,10 @@ class Button {
         }
     },
     {
-        id: 'js-l223',
-        num: '223',
+        id: 'js-l222',
+        num: '222',
         title: 'Function IIFE',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'IIFE (Immediately Invoked Function Expression) تابعی است که بلافاصله بعد از تعریف اجرا می‌شود. هدف اصلی آن ایجاد یک محیط (scope) ایزوله برای جلوگیری از آلوده‌کردن متغیرهای سراسری و اجرای کد اولیه.',
         points: [
             'نحو: (function () { ... })() یا (() => { ... })();',
@@ -302,10 +349,10 @@ console.log(app.get()); // 2`
         }
     },
     {
-        id: 'js-l224',
-        num: '224',
+        id: 'js-l223',
+        num: '223',
         title: 'Function Closures',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'closure وقتی ایجاد می‌شود که یک تابع به متغیرهای محیط تعریفش دسترسی داشته باشد، حتی بعد از پایان اجرای آن تابع بیرونی. closure پایهٔ دادهٔ خصوصی، توابع کارخانه‌ای و callbackهای حالت‌دار است.',
         points: [
             'تابع درونی می‌تواند متغیرهای تابع بیرونی را بخواند و تغییر دهد.',
@@ -353,10 +400,10 @@ console.log(w.balance); // 100`
         }
     },
     {
-        id: 'js-l225',
-        num: '225',
+        id: 'js-l224',
+        num: '224',
         title: 'Function Reference',
-        group: 'JavaScript Advanced Functions',
+        group: 'Advanced JavaScript Functions',
         summary: 'این درس مرجع سریع توابع در جاوااسکریپت است: ویژگی‌ها و متدهای شیء Function شامل name، length، call، apply، bind و toString.',
         points: [
             'fn.name نام تابع و fn.length تعداد آرگومان‌های قبل از اولین مقدار پیش‌فرض/rest را می‌دهد.',
@@ -400,10 +447,57 @@ console.log(apply('mul', 3, 4)); // 12`
         }
     },
     {
+        id: 'js-l225',
+        num: '225',
+        title: 'Object Study Path',
+        group: 'Advanced JavaScript Objects',
+        summary: 'این گروه به سراغ اشیاء پیشرفته می‌رود: از روش‌های تعریف شیء و رفتار this تا پیمایش، getter/setter، مدیریت و محافظت از ویژگی‌ها، prototype و مرجع شیء. هدف این است که بدانید اشیاء در JavaScript چگونه ساخته، کپی، قفل و به ارث برده می‌شوند.',
+        points: [
+            'پیش‌نیاز این گروه، آشنایی با object literal، دسترسی به ویژگی‌ها و تفاوت مقدار و مرجع است که در گروه JavaScript Objects آمده است.',
+            'مسیر پیشنهادی: Object Definitions ← Object this ← Object Iterations ← Object Get / Set ← Object Management ← Object Protection ← Object Prototypes ← Object Reference.',
+            'برای شیء، کلیدها رشته یا Symbol هستند و ویژگی‌های نمادین با Object.getOwnPropertySymbols دیده می‌شوند.',
+            'کپی سطحی با spread و Object.assign انجام می‌شود؛ برای کپی عمیق در مرورگر از structuredClone استفاده کنید.',
+            'prototype زنجیرهٔ ارث‌بری اشیاء را می‌سازد و Object.create و کلاس‌ها هر دو بر آن تکیه دارند.'
+        ],
+        table: {
+            headers: ['درس', 'موضوع', 'نکتهٔ کلیدی'],
+            rows: [
+                ['226', 'Object Definitions', 'روش‌های ساخت شیء'],
+                ['227', 'Object this', 'وابستگی this به نحوهٔ فراخوانی'],
+                ['228', 'Object Iterations', 'پیمایش کلیدها و مقادیر'],
+                ['229', 'Object Get / Set', 'getter و setter'],
+                ['230', 'Object Management', 'کپی، ادغام و گروه‌بندی کلیدها'],
+                ['231', 'Object Protection', 'preventExtensions، seal و freeze'],
+                ['232', 'Object Prototypes', 'زنجیرهٔ prototype و ارث‌بری'],
+                ['233', 'Object Reference', 'مرجع بودن اشیاء و مقایسه']
+            ]
+        },
+        code: {
+            caption: 'کپی، پیمایش و قفل کردن یک شیء',
+            lang: 'javascript',
+            source: `const user = { name: 'علی', role: 'developer' };
+
+// کپی سطحی با spread
+const copy = { ...user, active: true };
+console.log(copy); // { name: 'علی', role: 'developer', active: true }
+
+// پیمایش کلیدها و مقادیر
+for (const [key, value] of Object.entries(user)) {
+    console.log(\`\${key}: \${value}\`);
+}
+
+// قفل کردن شیء
+Object.freeze(copy);
+copy.active = false;
+console.log(copy.active); // true (تغییر اعمال نمی‌شود)`
+        },
+        tip: 'قبل از محافظت از یک شیء با freeze مطمئن شوید که بعداً به تغییر آن نیازی ندارید؛ اگر فقط می‌خواهید از افزودن یا حذف کلید جلوگیری کنید، Object.seal مناسب‌تر است.'
+    },
+    {
         id: 'js-l226',
         num: '226',
         title: 'Object Definitions',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'شیء در جاوااسکریپت مجموعه‌ای از جفت‌های کلید-مقدار است. شیء را می‌توان با object literal، new Object()، تابع سازنده، Object.create() و Object.assign() ساخت. روش literal رایج‌ترین و خواناترین است.',
         points: [
             'Object literal با {} روش پیشنهادی است.',
@@ -453,7 +547,7 @@ console.log(o); // { a: 1 }`
         id: 'js-l227',
         num: '227',
         title: 'Object this',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'در متدهای شیء، this به خود شیء اشاره می‌کند. اما اگر متد را از شیء جدا کنیم و به‌عنوان تابع ساده صدا بزنیم، this گم می‌شود. برای حفظ this از bind، arrow function یا فراخوانی مستقیم استفاده کنید.',
         points: [
             'در متد شیء this همان شیء است (فراخوانی به‌صورت obj.method()).',
@@ -490,7 +584,7 @@ const timer = {
         id: 'js-l228',
         num: '228',
         title: 'Object Iterations',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'برای پیمایش شیء چند روش وجود دارد: for...in روی کلیدهای شمارش‌پذیر (شامل prototype) و Object.keys/values/entries که فقط کلیدهای خود شیء را می‌دهند. ترکیب entries با for...of رایج‌ترین روش مدرن است.',
         points: [
             'for...in کلیدهای شمارش‌پذیر شیء و prototype آن را می‌دهد.',
@@ -529,7 +623,7 @@ console.log(adults); // { c: 20 }`
         id: 'js-l229',
         num: '229',
         title: 'Object Get / Set',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'getter و setter اجازه می‌دهند هنگام خواندن یا نوشتن یک ویژگی کد اجرا شود. این کار با نحو get/set در literal و کلاس یا با Object.defineProperty انجام می‌شود و برای اعتبارسنجی و محاسبهٔ پروژه‌ای مناسب است.',
         points: [
             'نحو: get prop() { ... } و set prop(v) { ... } در literal یا کلاس.',
@@ -577,7 +671,7 @@ console.log(product.price); // 100`
         id: 'js-l230',
         num: '230',
         title: 'Object Management',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'مدیریت شیء یعنی کپی، ادغام، مقایسه و تعریف ویژگی‌ها. ابزارهای اصلی Object.assign، spread، structuredClone و Object.defineProperty هستند.',
         points: [
             'Object.assign(target, ...sources) ویژگی‌های قابل‌شمارش را روی target کپی می‌کند (کپی سطحی).',
@@ -618,7 +712,7 @@ console.log(shallowEqual({ a: 1 }, { a: 1 })); // true`
         id: 'js-l231',
         num: '231',
         title: 'Object Protection',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'برای محافظت از شیء سه سطح وجود دارد: preventExtensions (افزودن ویژگی ممنوع)، seal (افزودن و حذف ممنوع) و freeze (هر تغییری ممنوع). این روش‌ها برای ثبات بیشتر شیء‌های مهم مناسب‌اند.',
         points: [
             'Object.preventExtensions(obj) جلوی افزودن ویژگی را می‌گیرد.',
@@ -661,7 +755,7 @@ console.log(Object.isFrozen(c)); // true`
         id: 'js-l232',
         num: '232',
         title: 'Object Prototypes',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'هر شیء در جاوااسکریپت به یک prototype وصل است. وقتی ویژگی‌ای روی شیء پیدا نشود، جست‌وجو در زنجیرهٔ prototype ادامه می‌یابد. getPrototypeOf و setPrototypeOf روش‌های مدیریت این زنجیره‌اند.',
         points: [
             'Object.getPrototypeOf(obj) prototype شیء را برمی‌گرداند.',
@@ -698,7 +792,7 @@ console.log(Object.getPrototypeOf(car) === Car.prototype); // true`
         id: 'js-l233',
         num: '233',
         title: 'Object Reference',
-        group: 'JavaScript Advanced Objects',
+        group: 'Advanced JavaScript Objects',
         summary: 'این درس مرجع سریع Object است. هر متد در جدول یک ابزار کاربردی برای ساخت، کپی، مقایسه و محافظت از اشیء است.',
         points: [
             'ساخت و کپی: create، assign و fromEntries.',

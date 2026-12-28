@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-case',
         num: '41',
         title: 'SQL CASE',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'عبارت CASE امکان شرط‌گذاری درون پرس‌وجو را فراهم می‌کند؛ مثل if/else در زبان‌های برنامه‌نویسی. می‌توانید بر اساس شرط‌ها مقدار، برچسب یا محاسبه متفاوتی تولید کنید.',
         points: [
             'دو شکل اصلی دارد: CASE جستجوپذیر (Searched) مثل CASE WHEN amount >= 1000000 THEN \'large\' ELSE \'small\' END و CASE ساده مثل CASE status WHEN \'paid\' THEN \'پرداخت‌شده\' ELSE \'سایر\' END.',
@@ -60,7 +60,7 @@ FROM orders;`
         id: 'sql-null-functions',
         num: '42',
         title: 'SQL NULL Functions',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'توابع NULL برای جایگزین‌کردن، تبدیل یا مدیریت مقادیر NULL ساخته شده‌اند. COALESCE و NULLIF استاندارد هستند و هر پایگاه‌داده نیز تابع اختصاصی خود مثل ISNULL، IFNULL یا NVL دارد.',
         points: [
             'COALESCE(value1, value2, ...) اولین مقدار غیرNULL را برمی‌گرداند؛ اگر همه NULL باشند، NULL برمی‌گرداند. این تابع استاندارد SQL است و در MySQL، PostgreSQL، SQL Server، Oracle و SQLite پشتیبانی می‌شود.',
@@ -116,7 +116,7 @@ FROM order_items;
         id: 'sql-stored-procedures',
         num: '43',
         title: 'SQL Stored Procedures',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Grouping and Advanced Queries',
         summary: 'Stored Procedure یک برنامه SQL است که با نام مشخص در پایگاه‌داده ذخیره می‌شود و می‌توان آن را با پارامترهای ورودی/خروجی فراخوانی کرد. برای متمرکزکردن منطق داده و کنترل دسترسی کاربرد دارد.',
         points: [
             'مزایا: یک بار نوشتن و چند بار فراخوانی، کاهش رفت‌وبرگشت شبکه (چند دستور در یک فراخوانی)، کنترل مجوزها بدون دادن دسترسی مستقیم به جدول‌ها و امکان استفاده از تراکنش و منطق شرطی.',
@@ -193,7 +193,7 @@ CALL add_customer(10, 'Nima', 'Isfahan');`
         id: 'sql-comments',
         num: '44',
         title: 'SQL Comments',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Comments and Operators',
         summary: 'کامنت‌ها یادداشت‌هایی هستند که موتور پایگاه‌داده آن‌ها را نادیده می‌گیرد. برای توضیح تصمیم‌ها، مستندسازی موقت و غیرفعال‌کردن بخشی از کد در حین توسعه استفاده می‌شوند.',
         points: [
             'کامنت تک‌خطی با -- شروع می‌شود و تا پایان همان خط ادامه دارد؛ در MySQL پس از -- باید حداقل یک فاصله یا کاراکتر کنترل‌شده بیاید.',
@@ -241,7 +241,7 @@ SELECT * FROM products;
         id: 'sql-operators',
         num: '45',
         title: 'SQL Operators',
-        group: 'SQL Advanced Queries',
+        group: 'SQL Comments and Operators',
         summary: 'عملگرها در SQL برای محاسبه، مقایسه، ترکیب شرط‌ها و کار با مجموعه‌ها استفاده می‌شوند. شناخت دسته‌بندی و اولویت آن‌ها به نوشتن عبارات درست و خوانا کمک می‌کند.',
         points: [
             'عملگرهای محاسباتی: + (جمع)، - (تفریق)، * (ضرب)، / (تقسیم) و % (باقیمانده)؛ تقسیم اعداد صحیح در برخی پایگاه‌داده‌ها نتیجه صحیح می‌دهد، پس برای دقت اعشاری از CAST یا مقدار اعشاری استفاده کنید.',

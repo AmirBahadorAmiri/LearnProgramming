@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>Python | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -39,10 +41,69 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">Python</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره Python">
+            <div class="sidebar-head">
+                <span>سرفصل‌های Python</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'Getting Started',
+            'Variables and Data Types',
+            'Data Structures',
+            'Conditions and Loops',
+            'Functions',
+            'Advanced Python',
+            'Error Handling and Input',
+            'Object-Oriented Programming',
+            'File Handling',
+            'Python Libraries and Frameworks',
+            'Python Turtle',
+            'Python Tkinter',
+            'Python Matplotlib',
+            'Machine Learning',
+            'Python Data Structures and Algorithms (DSA)',
+            'Python SQLite',
+            'Python MySQL',
+            'Python MongoDB',
+            'Python How To'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/01-getting-started.js"></script>
+    <script src="data/02-variables-data-types.js"></script>
+    <script src="data/03-data-structures.js"></script>
+    <script src="data/04-conditions-loops.js"></script>
+    <script src="data/05-functions.js"></script>
+    <script src="data/06-advanced-python.js"></script>
+    <script src="data/07-error-handling-input.js"></script>
+    <script src="data/08-oop.js"></script>
+    <script src="data/09-file-handling.js"></script>
+    <script src="data/10-libraries-frameworks.js"></script>
+    <script src="data/11-turtle.js"></script>
+    <script src="data/12-tkinter.js"></script>
+    <script src="data/13-matplotlib.js"></script>
+    <script src="data/14-machine-learning.js"></script>
+    <script src="data/15-dsa.js"></script>
+    <script src="data/16-sqlite.js"></script>
+    <script src="data/17-mysql.js"></script>
+    <script src="data/18-mongodb.js"></script>
+    <script src="data/19-how-to.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>

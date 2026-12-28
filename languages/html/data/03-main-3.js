@@ -1,7 +1,7 @@
 COURSE_LESSONS.push(
     {
         id: 'html-block-inline',
-        num: '23',
+        num: '20',
         title: 'HTML Block & Inline',
         group: 'Main HTML',
         summary: 'عناصر HTML از نظر رفتار در چیدمان به دو دسته اصلی بلوکی و درون‌خطی تقسیم می‌شوند. این تفاوت پایه درک چیدمان صفحه است.',
@@ -34,7 +34,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-div',
-        num: '24',
+        num: '21',
         title: 'HTML Div',
         group: 'Main HTML',
         summary: 'تگ div یک ظرف بلوکی عمومی برای گروه‌بندی عناصر و ایجاد بخش‌های مختلف صفحه است و با CSS چیدمان و استایل می‌گیرد.',
@@ -68,7 +68,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-classes',
-        num: '25',
+        num: '22',
         title: 'HTML Classes',
         group: 'Main HTML',
         summary: 'صفت class یک یا چند نام برای گروه‌بندی عناصر مشابه تعیین می‌کند تا با CSS یا JavaScript به همه آن‌ها به‌صورت یکسان دسترسی داشته باشید.',
@@ -105,7 +105,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-id',
-        num: '26',
+        num: '23',
         title: 'HTML Id',
         group: 'Main HTML',
         summary: 'صفت id یک شناسه یکتا برای یک عنصر در کل صفحه تعیین می‌کند. این شناسه در CSS، JavaScript و لینک‌های داخلی (#id) استفاده می‌شود.',
@@ -145,65 +145,8 @@ COURSE_LESSONS.push(
         }
     },
     {
-        id: 'html-project-4',
-        num: '27',
-        title: 'HTML Project IV',
-        group: 'Main HTML',
-        summary: 'در این پروژه یک صفحه فرود (Landing) ساده برای معرفی یک محصول می‌سازید و از div، کلاس‌ها، id و ساختاردهی صفحه استفاده می‌کنید.',
-        steps: [
-            'یک بخش hero با id و کلاس بسازید که عنوان محصول، توضیح کوتاه و دکمه اقدام داشته باشد.',
-            'سه کارت ویژگی را با div و کلاس مشترک ایجاد کنید.',
-            'یک نوار پایانی یا بخش تماس اضافه کنید.',
-            'با CSS ساده رنگ، فاصله‌ها و چیدمان فلکس را تنظیم کنید.'
-        ],
-        code: {
-            caption: 'راه‌حل پروژه صفحه فرود',
-            lang: 'html',
-            source: `<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <title>معرفی محصول</title>
-    <style>
-        body { font-family: Tahoma, sans-serif; margin: 0; background: #f8fafc; color: #1e293b; }
-        #hero { background: #0f172a; color: #fff; padding: 56px 24px; text-align: center; }
-        #hero h1 { margin: 0 0 12px; font-size: 28px; }
-        .btn { display: inline-block; margin-top: 16px; padding: 10px 22px; border-radius: 10px; background: #10b981; color: #06281f; }
-        .features { max-width: 900px; margin: 32px auto; padding: 0 16px; display: flex; gap: 16px; flex-wrap: wrap; }
-        .feature-card { flex: 1 1 220px; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; }
-        footer { text-align: center; padding: 24px; font-size: 13px; color: #64748b; }
-    </style>
-</head>
-<body>
-    <section id="hero">
-        <h1>مدیریت پروژه‌ها، ساده‌تر از همیشه</h1>
-        <p>ابزاری سبک برای برنامه‌ریزی کارهای روزانه تیم شما.</p>
-        <a class="btn" href="#features">دیدن ویژگی‌ها</a>
-    </section>
-
-    <section id="features" class="features">
-        <div class="feature-card">
-            <h2>سریع</h2>
-            <p>رابط کاربری سبک و بدون پیچیدگی.</p>
-        </div>
-        <div class="feature-card">
-            <h2>همکاری</h2>
-            <p>کار هم‌زمان اعضای تیم روی پروژه.</p>
-        </div>
-        <div class="feature-card">
-            <h2>گزارش</h2>
-            <p>نمای کلی از پیشرفت کارها.</p>
-        </div>
-    </section>
-
-    <footer>تماس با ما: hello@example.com</footer>
-</body>
-</html>`
-        }
-    },
-    {
         id: 'html-global-attributes',
-        num: '28',
+        num: '24',
         title: 'HTML Global Attributes',
         group: 'Main HTML',
         summary: 'صفت‌های سراسری روی همه عناصر HTML قابل استفاده هستند و اطلاعات عمومی مثل شناسه، زبان، استایل، راهنمای ابزار و دسترس‌پذیری را فراهم می‌کنند.',
@@ -245,7 +188,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-buttons',
-        num: '29',
+        num: '25',
         title: 'HTML Buttons',
         group: 'Main HTML',
         summary: 'عنصر button برای اقدامات تعاملی در صفحه استفاده می‌شود و می‌تواند فرم ارسال کند، محتوا را تغییر دهد یا رویداد JavaScript اجرا کند.',
@@ -284,7 +227,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-iframes',
-        num: '30',
+        num: '26',
         title: 'HTML Iframes',
         group: 'Main HTML',
         summary: 'تگ iframe یک صفحه HTML دیگر را درون قاب مستقل داخل صفحه فعلی نمایش می‌دهد؛ برای جاسازی نقشه، ویدئو یا محتوای سایت دیگر کاربرد دارد.',
@@ -312,7 +255,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-javascript',
-        num: '31',
+        num: '27',
         title: 'HTML JavaScript',
         group: 'Main HTML',
         summary: 'با تگ script می‌توان کد JavaScript را در صفحه HTML اجرا کرد و صفحه را پویا و تعاملی ساخت. JavaScript می‌تواند محتوا، استایل و رفتار عناصر را تغییر دهد.',
@@ -343,7 +286,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-file-paths',
-        num: '32',
+        num: '28',
         title: 'HTML File Paths',
         group: 'Main HTML',
         summary: 'مسیر فایل محل منابعی مثل تصویر، استایل و اسکریپت را مشخص می‌کند. مسیرها می‌توانند نسبی یا مطلق باشند.',
@@ -380,7 +323,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-head',
-        num: '33',
+        num: '29',
         title: 'HTML Head',
         group: 'Main HTML',
         summary: 'بخش head شامل اطلاعات فراداده صفحه است که مستقیماً در بدنه نمایش داده نمی‌شود اما برای مرورگر، موتورهای جستجو و دستگاه‌ها اهمیت دارد.',
@@ -409,7 +352,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-layout',
-        num: '34',
+        num: '30',
         title: 'HTML Layout',
         group: 'Main HTML',
         summary: 'چیدمان صفحه تعیین می‌کند بخش‌های مختلف مثل سربرگ، ناوبری، محتوا و پابرگ کجا قرار بگیرند. روش‌های اصلی چیدمان در وب شامل جریان عادی، float، flexbox و grid هستند.',
@@ -435,7 +378,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-layouts',
-        num: '34.1',
+        num: '30.1',
         title: 'Layouts',
         group: 'Main HTML',
         parent: 'html-layout',
@@ -484,7 +427,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-layout-float',
-        num: '34.2',
+        num: '30.2',
         title: 'Layout - Float',
         group: 'Main HTML',
         parent: 'html-layout',
@@ -519,7 +462,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-layout-flexbox',
-        num: '34.3',
+        num: '30.3',
         title: 'Layout - Flexbox',
         group: 'Main HTML',
         parent: 'html-layout',
@@ -581,7 +524,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-layout-grid',
-        num: '34.4',
+        num: '30.4',
         title: 'Layout - Grid',
         group: 'Main HTML',
         parent: 'html-layout',
@@ -627,7 +570,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-responsive',
-        num: '35',
+        num: '31',
         title: 'HTML Responsive',
         group: 'Main HTML',
         summary: 'طراحی واکنش‌گرا باعث می‌شود صفحه در اندازه‌های مختلف نمایشگر از موبایل تا دسکتاپ به‌درستی نمایش داده شود. این کار با HTML معنایی، CSS واکنش‌گرا و تصاویر مناسب انجام می‌شود.',
@@ -670,76 +613,8 @@ COURSE_LESSONS.push(
         }
     },
     {
-        id: 'html-project-5',
-        num: '36',
-        title: 'HTML Project V',
-        group: 'Main HTML',
-        summary: 'در این پروژه یک صفحه معرفی محصول واکنش‌گرا می‌سازید که در دسکتاپ چندستونه و در موبایل تک‌ستونه است.',
-        steps: [
-            'صفحه را با header، بخش hero، سه کارت ویژگی و footer بسازید.',
-            'کارت‌ها را با Flexbox یا Grid بچینید و در media query به یک ستون تغییر دهید.',
-            'تصاویر و متن‌ها را با max-width و واحدهای نسبی واکنش‌گرا کنید.',
-            'در عرض‌های مختلف با ابزار موبایل مرورگر امتحان کنید.'
-        ],
-        code: {
-            caption: 'راه‌حل پروژه صفحه محصول واکنش‌گرا',
-            lang: 'html',
-            source: `<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محصول واکنش‌گرا</title>
-    <style>
-        * { box-sizing: border-box; }
-        body { margin: 0; font-family: Tahoma, sans-serif; background: #f8fafc; color: #1e293b; }
-        header { background: #0f172a; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; }
-        header a { color: #fff; }
-        .hero { padding: 40px 20px; text-align: center; }
-        .hero img { max-width: 100%; height: auto; border-radius: 16px; }
-        .features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            max-width: 960px;
-            margin: 0 auto 32px;
-            padding: 0 16px;
-        }
-        .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; }
-        footer { text-align: center; padding: 24px; color: #64748b; font-size: 13px; }
-
-        @media (max-width: 600px) {
-            .hero { padding: 24px 14px; }
-            .hero h1 { font-size: 21px; }
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <strong>ابزار من</strong>
-        <a href="#features">ویژگی‌ها</a>
-    </header>
-
-    <section class="hero">
-        <h1>بهره‌وری بیشتر در کار روزانه</h1>
-        <p>یک اپلیکیشن ساده برای مدیریت وظایف شخصی.</p>
-        <img src="app-preview.jpg" alt="نمای برنامه">
-    </section>
-
-    <section id="features" class="features">
-        <div class="card"><h2>سریع</h2><p>راه‌اندازی در چند ثانیه.</p></div>
-        <div class="card"><h2>همگام</h2><p>دسترسی از همه دستگاه‌ها.</p></div>
-        <div class="card"><h2>امن</h2><p>محافظت از داده‌های شخصی.</p></div>
-    </section>
-
-    <footer>ساخته‌شده با HTML و CSS</footer>
-</body>
-</html>`
-        }
-    },
-    {
         id: 'html-computercode',
-        num: '37',
+        num: '32',
         title: 'HTML Computercode',
         group: 'Main HTML',
         summary: 'برای نمایش کد برنامه‌نویسی و خروجی برنامه در صفحه از عناصر معنایی code، kbd، samp، var و pre استفاده می‌شود.',
@@ -768,7 +643,7 @@ COURSE_LESSONS.push(
     },
     {
         id: 'html-semantics',
-        num: '38',
+        num: '33',
         title: 'HTML Semantics',
         group: 'Main HTML',
         summary: 'عناصر معنایی مثل header، nav، main، article، section، aside و footer به محتوای صفحه معنا می‌دهند و به موتورهای جستجو و فناوری‌های کمکی در درک ساختار کمک می‌کنند.',
@@ -825,89 +700,6 @@ COURSE_LESSONS.push(
 <footer>
     <p>© 1404 وبلاگ فنی</p>
 </footer>`
-        }
-    },
-    {
-        id: 'html-project-6',
-        num: '39',
-        title: 'HTML Project VI',
-        group: 'Main HTML',
-        summary: 'در این پروژه یک صفحه مقاله وبلاگ با ساختار سمانتیک کامل می‌سازید و اصول ساختاردهی معنایی، متادیتا و دسترس‌پذیری را تمرین می‌کنید.',
-        steps: [
-            'صفحه را با header، nav، main، article، aside و footer بسازید.',
-            'در article از تیترهای سلسله‌مراتبی، پاراگراف، تصویر با figcaption و نقل‌قول استفاده کنید.',
-            'در head عنوان، متا description و لینک استایل قرار دهید.',
-            'بخش نظرات یا مطالب مرتبط را در aside قرار دهید.'
-        ],
-        code: {
-            caption: 'راه‌حل پروژه مقاله سمانتیک',
-            lang: 'html',
-            source: `<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="مقاله‌ای درباره اهمیت ساختار معنایی در HTML">
-    <title>ساختار معنایی در HTML | وبلاگ فنی</title>
-    <style>
-        body { font-family: Tahoma, sans-serif; max-width: 760px; margin: 0 auto; padding: 20px; line-height: 1.9; }
-        header, footer { border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; }
-        footer { border-top: 1px solid #e2e8f0; border-bottom: 0; margin-top: 24px; }
-        nav a { margin-inline-end: 12px; }
-        figure { margin: 20px 0; }
-        img { max-width: 100%; border-radius: 12px; }
-        figcaption { font-size: 12px; color: #64748b; text-align: center; margin-top: 6px; }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>وبلاگ فنی</h1>
-        <nav aria-label="ناوبری اصلی">
-            <a href="/">خانه</a>
-            <a href="/articles">مقالات</a>
-        </nav>
-    </header>
-
-    <main>
-        <article>
-            <header>
-                <h2>چرا ساختار معنایی HTML مهم است؟</h2>
-                <p><time datetime="2025-12-03">۱۲ آذر ۱۴۰۴</time> — نوشته علی رضایی</p>
-            </header>
-
-            <p>استفاده از عناصر معنایی صفحه را برای موتورهای جستجو، صفحه‌خوان‌ها و توسعه‌دهندگان خوانا‌تر می‌کند.</p>
-
-            <h3>مزایای اصلی</h3>
-            <ul>
-                <li>بهبود دسترس‌پذیری برای کاربران صفحه‌خوان</li>
-                <li>بهبود سئوی محتوا</li>
-                <li>کد تمیزتر و قابل‌نگهداری‌تر</li>
-            </ul>
-
-            <figure>
-                <img src="semantic-layout.png" alt="نمودار بخش‌های معنایی یک صفحه">
-                <figcaption>بخش‌های اصلی یک صفحه سمانتیک</figcaption>
-            </figure>
-
-            <blockquote cite="https://www.w3.org/TR/html52/introduction.html">
-                HTML is the World Wide Web's core markup language.
-            </blockquote>
-        </article>
-    </main>
-
-    <aside>
-        <h3>مطالب مرتبط</h3>
-        <ul>
-            <li><a href="#">آشنایی با دسترس‌پذیری وب</a></li>
-            <li><a href="#">اصول طراحی واکنش‌گرا</a></li>
-        </ul>
-    </aside>
-
-    <footer>
-        <p>© ۱۴۰۴ وبلاگ فنی — تمامی حقوق محفوظ است.</p>
-    </footer>
-</body>
-</html>`
         }
     }
 );

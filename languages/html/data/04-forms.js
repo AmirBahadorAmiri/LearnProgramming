@@ -213,7 +213,7 @@ COURSE_LESSONS.push(
     {
         id: 'html-input-form-attributes',
         num: '56',
-        title: 'Input Form Attributes',
+        title: 'HTML Input Form Attributes',
         group: 'HTML Forms',
         summary: 'صفت‌های form* به کنترل‌های فرم اجازه می‌دهند هنگام ارسال، رفتار فرم را بازنویسی کنند یا حتی خارج از تگ form به یک فرم متصل شوند.',
         points: [

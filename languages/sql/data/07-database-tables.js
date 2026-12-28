@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-create-database',
         num: '46',
         title: 'SQL CREATE DATABASE',
-        group: 'SQL Database',
+        group: 'SQL Database Management',
         summary: 'دستور CREATE DATABASE یک پایگاه‌داده جدید در نمونه (Instance) پایگاه‌داده می‌سازد. پایگاه‌داده ظرف جدول‌ها، نماها، رویه‌ها، کاربران و تنظیمات است.',
         points: [
             'ساختار پایه: CREATE DATABASE database_name; نام پایگاه‌داده باید در آن نمونه یکتا باشد و بهتر است فقط از حروف کوچک انگلیسی، عدد و زیرخط تشکیل شود.',
@@ -60,7 +60,7 @@ USE shop;
         id: 'sql-drop-database',
         num: '47',
         title: 'SQL DROP DATABASE',
-        group: 'SQL Database',
+        group: 'SQL Database Management',
         summary: 'دستور DROP DATABASE کل پایگاه‌داده را همراه همه جدول‌ها، داده‌ها، نماها و اشیای درون آن برای همیشه حذف می‌کند. این عملیات برگشت‌ناپذیر است و باید با احتیاط بسیار انجام شود.',
         points: [
             'ساختار: DROP DATABASE database_name; در MySQL و PostgreSQL می‌توان از IF EXISTS استفاده کرد تا اگر پایگاه‌داده وجود نداشت خطا ندهد.',
@@ -111,7 +111,7 @@ DROP DATABASE shop;
         id: 'sql-backup-database',
         num: '48',
         title: 'SQL BACKUP DATABASE',
-        group: 'SQL Database',
+        group: 'SQL Database Management',
         summary: 'پشتیبان‌گیری (Backup) از پایگاه‌داده نسخه‌ای قابل بازیابی از داده‌ها و ساختار آن می‌سازد تا در برابر حذف اشتباه، خرابی سخت‌افزار، حمله یا خطای برنامه محافظت شود. هر پایگاه‌داده ابزار و دستور مخصوص خود را دارد.',
         points: [
             'در SQL Server دستور BACKUP DATABASE database_name TO DISK = \'path.bak\'; یک نسخه پشتیبان کامل (Full) می‌سازد؛ بازیابی با RESTORE DATABASE انجام می‌شود.',
@@ -169,7 +169,7 @@ sqlite3 shop.db "VACUUM INTO 'shop_backup.db';"`
         id: 'sql-create-table',
         num: '49',
         title: 'SQL CREATE TABLE',
-        group: 'SQL Tables',
+        group: 'SQL Table Management',
         summary: 'دستور CREATE TABLE یک جدول جدید با ستون‌ها، نوع داده‌ها و محدودیت‌ها می‌سازد. طراحی درست جدول از همان ابتدا، کیفیت داده و کارایی پرس‌وجوها را تعیین می‌کند.',
         points: [
             'ساختار پایه: CREATE TABLE table_name (column1 TYPE constraints, column2 TYPE constraints, ...); هر ستون نام، نوع داده و در صورت نیاز محدودیت دارد.',
@@ -230,7 +230,7 @@ sqlite3 shop.db "VACUUM INTO 'shop_backup.db';"`
         id: 'sql-drop-table',
         num: '50',
         title: 'SQL DROP TABLE',
-        group: 'SQL Tables',
+        group: 'SQL Table Management',
         summary: 'دستور DROP TABLE جدول را با تمام داده‌ها، ایندکس‌ها، تریگرها و مجوزهایش برای همیشه حذف می‌کند. این دستور با DELETE و TRUNCATE تفاوت اساسی دارد.',
         points: [
             'ساختار: DROP TABLE table_name; برای جلوگیری از خطا در صورت نبود جدول از DROP TABLE IF EXISTS table_name; استفاده کنید (در MySQL، PostgreSQL و SQLite).',
@@ -283,7 +283,7 @@ END;
         id: 'sql-alter-table',
         num: '51',
         title: 'SQL ALTER TABLE',
-        group: 'SQL Tables',
+        group: 'SQL Table Management',
         summary: 'دستور ALTER TABLE ساختار جدول موجود را تغییر می‌دهد: افزودن یا حذف ستون، تغییر نوع داده، تغییر نام ستون یا جدول و افزودن یا حذف محدودیت‌ها.',
         points: [
             'افزودن ستون: ALTER TABLE customers ADD COLUMN phone VARCHAR(20); در MySQL، PostgreSQL و SQLite؛ در SQL Server کلمه COLUMN را نمی‌نویسند: ALTER TABLE customers ADD phone VARCHAR(20);',

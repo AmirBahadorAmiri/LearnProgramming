@@ -3,7 +3,7 @@ COURSE_LESSONS.push(
         id: 'sql-introduction',
         num: '1',
         title: 'SQL Introduction',
-        group: 'SQL Basics',
+        group: 'Introduction',
         summary: 'SQL یا Structured Query Language زبان استاندارد کار با پایگاه‌های داده رابطه‌ای است. با SQL داده‌ها را تعریف، جستجو، اضافه، ویرایش و حذف می‌کنیم و پایگاه‌داده‌هایی مثل MySQL، PostgreSQL، SQL Server، Oracle و SQLite از آن پشتیبانی می‌کنند.',
         points: [
             'SQL یک زبان اعلامی (Declarative) است: می‌گوییم «چه داده‌ای می‌خواهیم»، نه اینکه دقیقاً با چه الگوریتمی پردازش شود؛ موتور پایگاه‌داده بهترین مسیر اجرا را انتخاب می‌کند.',
@@ -60,7 +60,7 @@ ORDER BY name ASC;
         id: 'sql-syntax',
         num: '2',
         title: 'SQL Syntax',
-        group: 'SQL Basics',
+        group: 'Introduction',
         summary: 'هر دستور SQL از کلمات کلیدی، نام جدول‌ها و ستون‌ها، عملگرها و مقدارها تشکیل می‌شود. رعایت ترتیب بندها، نقل‌قول رشته‌ها و پایان‌دادن دستور با سمی‌کالن، از خطاهای رایج جلوگیری می‌کند.',
         points: [
             'کلمات کلیدی SQL مثل SELECT، FROM و WHERE به بزرگی و کوچکی حروف حساس نیستند؛ select و SELECT یکی هستند، اما نوشتن کلمات کلیدی با حروف بزرگ خوانایی را بیشتر می‌کند.',
@@ -115,7 +115,7 @@ ORDER BY age DESC;`
         id: 'sql-select',
         num: '3',
         title: 'SQL SELECT',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'دستور SELECT داده‌ها را از یک یا چند جدول می‌خواند. می‌توانید فقط ستون‌های لازم را انتخاب کنید، از ستاره برای همه ستون‌ها استفاده کنید یا با عبارات محاسباتی مقدارهای جدید بسازید.',
         points: [
             'ساختار پایه: SELECT column1, column2 FROM table_name; ترتیب ستون‌ها در خروجی همان ترتیبی است که در SELECT می‌نویسید.',
@@ -159,7 +159,7 @@ FROM customers;
         id: 'sql-select-distinct',
         num: '4',
         title: 'SQL SELECT DISTINCT',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'کلمه کلیدی DISTINCT ردیف‌های تکراری خروجی را حذف می‌کند. این حذف روی کل ستون‌های انتخاب‌شده اعمال می‌شود، نه فقط روی یک ستون.',
         points: [
             'DISTINCT بعد از SELECT می‌آید: SELECT DISTINCT city FROM customers; و شهرهای تکراری را فقط یک بار برمی‌گرداند.',
@@ -202,7 +202,7 @@ FROM customers;`
         id: 'sql-where',
         num: '5',
         title: 'SQL WHERE',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'بند WHERE ردیف‌ها را قبل از هرگونه گروه‌بندی یا مرتب‌سازی فیلتر می‌کند. فقط ردیف‌هایی که شرط آن‌ها true باشد به مراحل بعد می‌روند.',
         points: [
             'ساختار: SELECT ... FROM table WHERE condition; شرط می‌تواند مقایسه ساده، ترکیب چند شرط با AND و OR یا بررسی NULL باشد.',
@@ -253,7 +253,7 @@ WHERE phone IS NULL;`
         id: 'sql-order-by',
         num: '6',
         title: 'SQL ORDER BY',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'بند ORDER BY ردیف‌های نتیجه را مرتب می‌کند. می‌توانید صعودی یا نزولی مرتب کنید و ترتیب را بر اساس چند ستون با جهت‌های متفاوت تعیین کنید.',
         points: [
             'ساختار: SELECT ... FROM table ORDER BY column1 ASC, column2 DESC; حالت ASC صعودی است و پیش‌فرض به شمار می‌رود، DESC نزولی است.',
@@ -296,7 +296,7 @@ ORDER BY price_with_tax DESC;`
         id: 'sql-and',
         num: '7',
         title: 'SQL AND',
-        group: 'SQL Basics',
+        group: 'SQL SELECT Statements',
         summary: 'عملگر AND دو یا چند شرط را ترکیب می‌کند و فقط وقتی ردیف را برمی‌گرداند که همه شرط‌ها همزمان true باشند. این عملگر ستون فقرات فیلترهای دقیق در WHERE است.',
         points: [
             'ساختار: WHERE condition1 AND condition2; هر دو شرط باید برقرار باشند تا ردیف انتخاب شود.',
