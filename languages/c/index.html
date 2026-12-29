@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>C | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -39,10 +41,70 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">C</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره C">
+            <div class="sidebar-head">
+                <span>سرفصل‌های C</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'C Getting Started',
+            'C Variables and Data Types',
+            'C Control Flow',
+            'C Arrays, Strings and Input',
+            'C Pointers',
+            'C Functions',
+            'C Files',
+            'C Structures',
+            'C Enums',
+            'C Memory Management',
+            'C Errors and Debugging',
+            'C Problem Solving',
+            'C More Topics',
+            'C Data Structures and Algorithms',
+            'C Projects',
+            'C Certificate',
+            'C How To',
+            'C Reference',
+            'C Examples and Learning Resources'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/01-getting-started.js"></script>
+    <script src="data/02-variables-data-types.js"></script>
+    <script src="data/03-control-flow.js"></script>
+    <script src="data/04-arrays-strings-input.js"></script>
+    <script src="data/05-pointers.js"></script>
+    <script src="data/06-functions.js"></script>
+    <script src="data/07-files.js"></script>
+    <script src="data/08-structures.js"></script>
+    <script src="data/09-enums.js"></script>
+    <script src="data/10-memory-management.js"></script>
+    <script src="data/11-errors-debugging.js"></script>
+    <script src="data/12-problem-solving.js"></script>
+    <script src="data/13-more-topics.js"></script>
+    <script src="data/14-dsa.js"></script>
+    <script src="data/15-projects.js"></script>
+    <script src="data/16-certificate.js"></script>
+    <script src="data/17-how-to-1.js"></script>
+    <script src="data/17-how-to-2.js"></script>
+    <script src="data/18-reference.js"></script>
+    <script src="data/19-examples-resources.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
