@@ -529,6 +529,26 @@ input {
     font-weight: 600;
 }
 
+.home-contribute-note {
+    max-width: 620px;
+    margin: 18px auto 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.home-contribute-note a {
+    display: inline-block;
+    color: var(--oui-primary-text);
+    font-family: 'JetBrains Mono', 'Vazirmatn', monospace;
+    font-size: 12.5px;
+    overflow-wrap: anywhere;
+}
+
+.home-contribute-note a:hover {
+    text-decoration: underline;
+}
+
 .language-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
