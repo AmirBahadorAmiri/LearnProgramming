@@ -372,11 +372,11 @@
         width: 290px;
         transform: translateX(-100%);
         transition: transform 0.2s ease-out;
-        box-shadow: 12px 0 32px rgba(0, 0, 0, 0.3);
     }
 
     .course-sidebar.open {
         transform: translateX(0);
+        box-shadow: 12px 0 32px rgba(0, 0, 0, 0.3);
     }
 
     .sidebar-close {
