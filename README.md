@@ -1,18 +1,46 @@
 <p align="center">
-  English | <a href="README.fa.md"><b>Persian</b></a>
+  <a href="README.en.md"><b>English</b></a> | Persian
 </p>
 
 <p align="center">
-  <img src="assets/logo.svg" width="300" title="LearnProgramming Logo">
+  <img src="assets/logo.svg" width="300" title="لوگوی آموزش برنامه‌نویسی">
 </p>
 
-# LearnProgramming (آموزش برنامه‌نویسی)
-### Structured, Persian-language tutorials for learning programming and web development.
+# آموزش برنامه‌نویسی (LearnProgramming)
+### آموزش ساخت‌یافته و تعاملی برنامه‌نویسی و توسعهٔ وب به زبان فارسی
 
-**LearnProgramming** is a Persian-language educational website that offers structured and interactive tutorials for learning programming and web development. The platform organizes lessons into progressive courses with searchable syllabi, syntax-highlighted code examples, and light and dark display themes.
+**آموزش برنامه‌نویسی** یک وب‌سایت آموزشی فارسی‌زبان است که آموزش‌های ساخت‌یافته و تعاملی را برای یادگیری برنامه‌نویسی و توسعهٔ وب ارائه می‌دهد. این پلتفرم درس‌ها را در قالب دوره‌های مرحله‌به‌مرحله با سرفصل‌های قابل جستجو، نمونه‌کدهای دارای برجسته‌سازی نحو و پوسته‌های روشن و تیره سازمان‌دهی می‌کند.
+
+<br>
 
 ---
 
-## License
+<br>
 
-This project is released under the **GNU General Public License v3.0** license. See the `LICENSE` file for the full terms.
+## اجرای سایت
+
+وب‌سایت به‌صورت محلی با فایل `StartServer.exe` اجرا می‌شود. این فایل را در کنار `index.html` در ریشهٔ پروژه قرار دهید و با دوبار کلیک اجرا کنید. سرور در نشانی `http://localhost:10800/` راه‌اندازی می‌شود و وب‌سایت را در مرورگر پیش‌فرض باز می‌کند. سرور فقط روی `127.0.0.1` گوش می‌دهد و با بستن پنجرهٔ کنسول متوقف می‌شود.
+
+<br>
+
+---
+
+<br>
+
+## Preview
+
+تصویر زیر صفحهٔ اصلی وب‌سایت را همراه با بخش معرفی و فهرست زبان‌های برنامه‌نویسی نشان می‌دهد.
+
+| صفحهٔ اصلی |
+|:---:|
+| <img width="720" alt="صفحهٔ اصلی آموزش برنامه‌نویسی همراه با بخش معرفی و فهرست زبان‌های برنامه‌نویسی" src="assets/screenshot/screenshot.png" /> |
+
+<br>
+
+---
+
+<br>
+
+## لایسنس
+
+این پروژه تحت لایسنس **GNU General Public License v3.0** منتشر شده است. متن کامل شرایط در فایل `LICENSE` موجود است.
