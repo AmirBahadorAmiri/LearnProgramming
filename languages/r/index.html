@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>R | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -39,10 +41,116 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">R</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره R">
+            <div class="sidebar-head">
+                <span>سرفصل‌های R</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            '01. R Introduction',
+            '02. R Installation and Environment',
+            '03. R Basic Syntax',
+            '04. R Variables and Objects',
+            '05. R Data Types',
+            '06. R Numbers and Mathematics',
+            '07. R Type Conversion',
+            '08. R Strings and Characters',
+            '09. R Booleans and Logical Operations',
+            '10. R Operators',
+            '11. R Control Flow and Conditions',
+            '12. R Loops and Iteration',
+            '13. R Functions',
+            '14. R Data Structures',
+            '15. R Vectors',
+            '16. R Lists',
+            '17. R Matrices',
+            '18. R Arrays',
+            '19. R Data Frames and Tibbles',
+            '20. R Factors',
+            '21. R Missing Values and Data Cleaning',
+            '22. R Data Import and Export',
+            '23. R Dates and Times',
+            '24. R Packages and Libraries',
+            '25. R Data Manipulation and Tidyverse',
+            '26. R Apply Functions and Functional Programming',
+            '27. R Graphics and Visualization',
+            '28. R Statistics Fundamentals',
+            '29. Probability Distributions and Statistical Tests',
+            '30. R Statistical Modeling and Regression',
+            '31. R Time Series Analysis',
+            '32. R Object-Oriented Programming',
+            '33. R Environments and Metaprogramming',
+            '34. R Error Handling and Debugging',
+            '35. R Performance and Memory Management',
+            '36. R Database and External Data Connections',
+            '37. R Interoperability and Application Development',
+            '38. R Testing, Package Development and Projects',
+            '39. R Machine Learning and Data Science',
+            '40. R Specialized Statistical Fields',
+            '41. R Practical Projects',
+            '42. R Exercises and Learning Resources'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-introduction.js"></script>
+    <script src="data/02-installation-environment.js"></script>
+    <script src="data/03-basic-syntax.js"></script>
+    <script src="data/04-variables-objects.js"></script>
+    <script src="data/05-data-types.js"></script>
+    <script src="data/06-numbers-mathematics.js"></script>
+    <script src="data/07-type-conversion.js"></script>
+    <script src="data/08-strings-characters.js"></script>
+    <script src="data/09-booleans-logical.js"></script>
+    <script src="data/10-operators.js"></script>
+    <script src="data/11-control-flow.js"></script>
+    <script src="data/12-loops-iteration.js"></script>
+    <script src="data/13-functions.js"></script>
+    <script src="data/14-data-structures.js"></script>
+    <script src="data/15-vectors.js"></script>
+    <script src="data/16-lists.js"></script>
+    <script src="data/17-matrices.js"></script>
+    <script src="data/18-arrays.js"></script>
+    <script src="data/19-data-frames-tibbles.js"></script>
+    <script src="data/20-factors.js"></script>
+    <script src="data/21-missing-values-cleaning.js"></script>
+    <script src="data/22-import-export.js"></script>
+    <script src="data/23-dates-times.js"></script>
+    <script src="data/24-packages-libraries.js"></script>
+    <script src="data/25-tidyverse.js"></script>
+    <script src="data/26-apply-functional.js"></script>
+    <script src="data/27-graphics-visualization.js"></script>
+    <script src="data/28-statistics-fundamentals.js"></script>
+    <script src="data/29-probability-tests.js"></script>
+    <script src="data/30-modeling-regression.js"></script>
+    <script src="data/31-time-series.js"></script>
+    <script src="data/32-oop.js"></script>
+    <script src="data/33-environments-metaprogramming.js"></script>
+    <script src="data/34-error-handling-debugging.js"></script>
+    <script src="data/35-performance-memory.js"></script>
+    <script src="data/36-databases-connections.js"></script>
+    <script src="data/37-interoperability-apps.js"></script>
+    <script src="data/38-testing-packages.js"></script>
+    <script src="data/39-machine-learning.js"></script>
+    <script src="data/40-specialized-fields.js"></script>
+    <script src="data/41-practical-projects.js"></script>
+    <script src="data/42-exercises-resources.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
