@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>Swift | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -38,10 +40,130 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">Swift</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره Swift">
+            <div class="sidebar-head">
+                <span>سرفصل‌های Swift</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            '01. Swift Introduction',
+            '02. Swift Installation and Development Environment',
+            '03. Swift Basic Syntax',
+            '04. Swift Output and Comments',
+            '05. Swift Variables and Constants',
+            '06. Swift Data Types',
+            '07. Swift Numbers and Mathematics',
+            '08. Swift Type Casting and Conversion',
+            '09. Swift Operators',
+            '10. Swift Strings and Characters',
+            '11. Swift Booleans and Characters',
+            '12. Swift Control Flow',
+            '13. Swift Loops',
+            '14. Swift Ranges and Collections',
+            '15. Swift Arrays',
+            '16. Swift Sets',
+            '17. Swift Dictionaries',
+            '18. Swift Tuples and Type Aliases',
+            '19. Swift Functions',
+            '20. Swift Closures',
+            '21. Swift Optionals',
+            '22. Swift Enumerations and Patterns',
+            '23. Swift Object-Oriented Programming',
+            '24. Swift Structures and Value Types',
+            '25. Swift Initializers and Deinitializers',
+            '26. Swift Protocols',
+            '27. Swift Generics',
+            '28. Swift Extensions',
+            '29. Swift Access Control',
+            '30. Swift Memory Management',
+            '31. Swift Error Handling',
+            '32. Swift Concurrency',
+            '33. Swift Advanced Language Features',
+            '34. Swift Macros',
+            '35. Swift Attributes and Compiler Directives',
+            '36. Swift Advanced Operators',
+            '37. Swift Standard Library',
+            '38. Swift Package Manager',
+            '39. Swift Testing and Debugging',
+            '40. Swift Performance and Optimization',
+            '41. Swift Interoperability',
+            '42. Swift Server-Side Development',
+            '43. SwiftUI Development',
+            '44. SwiftUI Navigation, Data Flow and UI Features',
+            '45. SwiftUI Animation, Gestures, Accessibility and Styling',
+            '46. Apple Platform Development and App Distribution',
+            '47. Swift Security and Best Practices',
+            '48. Swift Practical Projects',
+            '49. Swift Exercises and Learning Resources'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-introduction.js"></script>
+    <script src="data/02-installation-environment.js"></script>
+    <script src="data/03-basic-syntax.js"></script>
+    <script src="data/04-output-comments.js"></script>
+    <script src="data/05-variables-constants.js"></script>
+    <script src="data/06-data-types.js"></script>
+    <script src="data/07-numbers-mathematics.js"></script>
+    <script src="data/08-type-casting.js"></script>
+    <script src="data/09-operators.js"></script>
+    <script src="data/10-strings-characters.js"></script>
+    <script src="data/11-booleans-characters.js"></script>
+    <script src="data/12-control-flow.js"></script>
+    <script src="data/13-loops.js"></script>
+    <script src="data/14-ranges-collections.js"></script>
+    <script src="data/15-arrays.js"></script>
+    <script src="data/16-sets.js"></script>
+    <script src="data/17-dictionaries.js"></script>
+    <script src="data/18-tuples-type-aliases.js"></script>
+    <script src="data/19-functions.js"></script>
+    <script src="data/20-closures.js"></script>
+    <script src="data/21-optionals.js"></script>
+    <script src="data/22-enumerations-patterns.js"></script>
+    <script src="data/23-oop.js"></script>
+    <script src="data/24-structures-value-types.js"></script>
+    <script src="data/25-initializers-deinitializers.js"></script>
+    <script src="data/26-protocols.js"></script>
+    <script src="data/27-generics.js"></script>
+    <script src="data/28-extensions.js"></script>
+    <script src="data/29-access-control.js"></script>
+    <script src="data/30-memory-management.js"></script>
+    <script src="data/31-error-handling.js"></script>
+    <script src="data/32-concurrency.js"></script>
+    <script src="data/33-advanced-features.js"></script>
+    <script src="data/34-macros.js"></script>
+    <script src="data/35-attributes-directives.js"></script>
+    <script src="data/36-advanced-operators.js"></script>
+    <script src="data/37-standard-library.js"></script>
+    <script src="data/38-package-manager.js"></script>
+    <script src="data/39-testing-debugging.js"></script>
+    <script src="data/40-performance-optimization.js"></script>
+    <script src="data/41-interoperability.js"></script>
+    <script src="data/42-server-side.js"></script>
+    <script src="data/43-swiftui-development.js"></script>
+    <script src="data/44-swiftui-navigation-data.js"></script>
+    <script src="data/45-swiftui-animation-styling.js"></script>
+    <script src="data/46-apple-platforms-distribution.js"></script>
+    <script src="data/47-security-best-practices.js"></script>
+    <script src="data/48-practical-projects.js"></script>
+    <script src="data/49-exercises-resources.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
