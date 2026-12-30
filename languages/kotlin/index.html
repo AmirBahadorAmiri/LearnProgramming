@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>Kotlin | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -39,10 +41,91 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">Kotlin</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره Kotlin">
+            <div class="sidebar-head">
+                <span>سرفصل‌های Kotlin</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'Kotlin Introduction and Setup',
+            'Kotlin Basic Syntax',
+            'Kotlin Variables and Constants',
+            'Kotlin Data Types',
+            'Kotlin Operators',
+            'Kotlin Strings and Characters',
+            'Kotlin Control Flow',
+            'Kotlin Functions',
+            'Kotlin Null Safety',
+            'Kotlin Arrays and Collections',
+            'Kotlin Object-Oriented Programming',
+            'Kotlin Advanced Language Features',
+            'Kotlin Scope Functions and Standard Library',
+            'Kotlin Exceptions and Error Handling',
+            'Kotlin Coroutines and Asynchronous Programming',
+            'Kotlin Input, Output and File Handling',
+            'Kotlin Packages, Modules and Code Organization',
+            'Kotlin Testing and Debugging',
+            'Kotlin Build Tools and Dependencies',
+            'Kotlin and Java Interoperability',
+            'Kotlin Multiplatform',
+            'Kotlin Platform Development',
+            'Kotlin Hands-on Projects',
+            'Kotlin Exercises and Practice',
+            'Kotlin Reference and Further Learning'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-introduction-setup.js"></script>
+    <script src="data/02-basic-syntax.js"></script>
+    <script src="data/03-variables-constants.js"></script>
+    <script src="data/04-data-types.js"></script>
+    <script src="data/05-operators.js"></script>
+    <script src="data/06-strings-chars.js"></script>
+    <script src="data/07-control-flow-a.js"></script>
+    <script src="data/07-control-flow-b.js"></script>
+    <script src="data/08-functions-a.js"></script>
+    <script src="data/08-functions-b.js"></script>
+    <script src="data/09-null-safety.js"></script>
+    <script src="data/10-collections-a.js"></script>
+    <script src="data/10-collections-b.js"></script>
+    <script src="data/10-collections-c.js"></script>
+    <script src="data/11-oop-a.js"></script>
+    <script src="data/11-oop-b.js"></script>
+    <script src="data/12-advanced-a.js"></script>
+    <script src="data/12-advanced-b.js"></script>
+    <script src="data/13-stdlib-a.js"></script>
+    <script src="data/13-stdlib-b.js"></script>
+    <script src="data/14-exceptions.js"></script>
+    <script src="data/15-coroutines-a.js"></script>
+    <script src="data/15-coroutines-b.js"></script>
+    <script src="data/15-coroutines-c.js"></script>
+    <script src="data/16-io-files.js"></script>
+    <script src="data/17-packages-modules.js"></script>
+    <script src="data/18-testing-debugging.js"></script>
+    <script src="data/19-build-tools.js"></script>
+    <script src="data/20-java-interop.js"></script>
+    <script src="data/21-multiplatform.js"></script>
+    <script src="data/22-platform.js"></script>
+    <script src="data/23-projects.js"></script>
+    <script src="data/24-exercises.js"></script>
+    <script src="data/25-reference.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
