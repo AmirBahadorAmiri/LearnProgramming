@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>Rust | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -39,10 +41,132 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">Rust</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره Rust">
+            <div class="sidebar-head">
+                <span>سرفصل‌های Rust</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            'Rust Introduction',
+            'Rust Installation and Setup',
+            'Rust Syntax',
+            'Rust Output and Input',
+            'Rust Comments and Documentation',
+            'Rust Variables and Constants',
+            'Rust Data Types',
+            'Rust Type Conversion and Casting',
+            'Rust Operators',
+            'Rust Math and Booleans',
+            'Rust Control Flow',
+            'Rust Loops',
+            'Rust Functions',
+            'Rust Scope and Memory Model',
+            'Rust Strings and Characters',
+            'Rust Ownership',
+            'Rust Borrowing and References',
+            'Rust Slices',
+            'Rust Arrays, Tuples and Collections',
+            'Rust Vectors',
+            'Rust HashMap and HashSet',
+            'Rust Structs and Methods',
+            'Rust Enums and Pattern Matching',
+            'Rust Generics',
+            'Rust Traits',
+            'Rust Closures and Iterators',
+            'Rust Error Handling',
+            'Rust Lifetimes',
+            'Rust Modules and Code Organization',
+            'Rust Crates, Packages and Cargo',
+            'Rust Collections and Standard Library',
+            'Rust Input, Output and File Handling',
+            'Rust Testing and Debugging',
+            'Rust Concurrency and Parallelism',
+            'Rust Macros',
+            'Rust Attributes and Conditional Compilation',
+            'Rust Advanced Type System',
+            'Rust Unsafe Programming',
+            'Rust Foreign Function Interface',
+            'Rust Networking and Web Development',
+            'Rust Serialization and Data Formats',
+            'Rust Database Programming',
+            'Rust Security',
+            'Rust Performance and Optimization',
+            'Rust Development Tools',
+            'Rust Cross-Platform Development',
+            'Rust Command-Line Applications',
+            'Rust Advanced Topics',
+            'Rust Practical Projects',
+            'Rust Exercises and Learning Resources'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-introduction.js"></script>
+    <script src="data/02-installation-setup.js"></script>
+    <script src="data/03-syntax.js"></script>
+    <script src="data/04-output-input.js"></script>
+    <script src="data/05-comments-documentation.js"></script>
+    <script src="data/06-variables-constants.js"></script>
+    <script src="data/07-data-types.js"></script>
+    <script src="data/08-type-conversion-casting.js"></script>
+    <script src="data/09-operators.js"></script>
+    <script src="data/10-math-booleans.js"></script>
+    <script src="data/11-control-flow.js"></script>
+    <script src="data/12-loops.js"></script>
+    <script src="data/13-functions.js"></script>
+    <script src="data/14-scope-memory-model.js"></script>
+    <script src="data/15-strings-characters.js"></script>
+    <script src="data/16-ownership.js"></script>
+    <script src="data/17-borrowing-references.js"></script>
+    <script src="data/18-slices.js"></script>
+    <script src="data/19-arrays-tuples-collections.js"></script>
+    <script src="data/20-vectors.js"></script>
+    <script src="data/21-hashmap-hashset.js"></script>
+    <script src="data/22-structs-methods.js"></script>
+    <script src="data/23-enums-pattern-matching.js"></script>
+    <script src="data/24-generics.js"></script>
+    <script src="data/25-traits.js"></script>
+    <script src="data/26-closures-iterators.js"></script>
+    <script src="data/27-error-handling.js"></script>
+    <script src="data/28-lifetimes.js"></script>
+    <script src="data/29-modules-code-organization.js"></script>
+    <script src="data/30-crates-packages-cargo.js"></script>
+    <script src="data/31-collections-stdlib.js"></script>
+    <script src="data/32-input-output-file-handling.js"></script>
+    <script src="data/33-testing-debugging.js"></script>
+    <script src="data/34-concurrency-parallelism.js"></script>
+    <script src="data/35-macros.js"></script>
+    <script src="data/36-attributes-conditional-compilation.js"></script>
+    <script src="data/37-advanced-type-system.js"></script>
+    <script src="data/38-unsafe-rust.js"></script>
+    <script src="data/39-ffi.js"></script>
+    <script src="data/40-networking-web.js"></script>
+    <script src="data/41-serialization-formats.js"></script>
+    <script src="data/42-database-programming.js"></script>
+    <script src="data/43-security.js"></script>
+    <script src="data/44-performance-optimization.js"></script>
+    <script src="data/45-development-tools.js"></script>
+    <script src="data/46-cross-platform.js"></script>
+    <script src="data/47-cli-applications.js"></script>
+    <script src="data/48-advanced-topics.js"></script>
+    <script src="data/49-practical-projects.js"></script>
+    <script src="data/50-exercises-resources.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
