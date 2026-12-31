@@ -84,7 +84,12 @@
     }
 
     function currentLesson() {
-        const id = decodeURIComponent(location.hash.slice(1));
+        let id;
+        try {
+            id = decodeURIComponent(location.hash.slice(1));
+        } catch (error) {
+            return lessons[0];
+        }
         return lessons.find(l => l.id === id) || lessons[0];
     }
 
