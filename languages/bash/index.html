@@ -42,7 +42,7 @@
 
     <div class="course-layout">
         <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
-        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره Bash">
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره XML">
             <div class="sidebar-head">
                 <span>سرفصل‌های Bash</span>
                 <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
@@ -61,31 +61,106 @@
 
     <script>
         window.COURSE_GROUPS = [
-            'Bash Get Started',
-            'Bash Basic Commands',
-            'Bash Pipes and Redirection',
-            'Bash Text Processing',
-            'Bash System Monitoring',
-            'Bash Networking',
-            'Bash File Compression',
-            'Bash File Permissions',
-            'Bash Scripting',
-            'Bash Certificate',
-            'Bash Reference',
-            'Bash Exercises and Quiz'
+            '01. Bash Introduction',
+            '02. Getting Started and Installation',
+            '03. Terminal and Command-Line Fundamentals',
+            '04. Basic Navigation Commands',
+            '05. File and Directory Management',
+            '06. Viewing and Inspecting Files',
+            '07. Bash Syntax and Script Structure',
+            '08. Quoting and Escaping',
+            '09. Commands, Builtins and Execution',
+            '10. Variables and Environment',
+            '11. Parameters and Special Variables',
+            '12. Shell Expansions',
+            '13. Strings and Text Values',
+            '14. Arithmetic and Operators',
+            '15. Arrays',
+            '16. Input and Output',
+            '17. Redirection and File Descriptors',
+            '18. Pipelines and Command Composition',
+            '19. Conditional Tests and Expressions',
+            '20. Loops and Iteration',
+            '21. Functions',
+            '22. Script Arguments and CLI Design',
+            '23. Exit Status and Error Handling',
+            '24. Here Documents and Embedded Input',
+            '25. Patterns, Globbing and Regular Expressions',
+            '26. File Search and Text Processing Utilities',
+            '27. Permissions, Ownership and Access Control',
+            '28. Processes and System Administration',
+            '29. Signals and Trap Handling',
+            '30. Job Control and Asynchronous Execution',
+            '31. Scheduling and Automation',
+            '32. Archives, Compression and Backup',
+            '33. Networking and Remote Operations',
+            '34. System Monitoring and Diagnostics',
+            '35. Interactive Bash and Shell Configuration',
+            '36. History, Readline and Command-Line Editing',
+            '37. Programmable Completion and Prompt Customization',
+            '38. Bash Builtins and Shell Options Reference',
+            '39. Advanced Bash Features',
+            '40. Debugging and Profiling',
+            '41. Security and Robust Scripting',
+            '42. Portability and POSIX Shell Compatibility',
+            '43. Testing and Quality Assurance',
+            '44. Build, Package and DevOps Automation',
+            '45. Working with Structured Data and External Tools',
+            '46. Script Architecture and Design Patterns',
+            '47. Practical Bash Projects',
+            '48. Exercises, Challenges and Learning Resources'
         ];
         window.COURSE_LESSONS = [];
     </script>
-    <script src="data/01-get-started.js"></script>
-    <script src="data/02-basic-commands.js"></script>
-    <script src="data/03-pipes-redirection.js"></script>
-    <script src="data/04-text-processing.js"></script>
-    <script src="data/05-system-monitoring.js"></script>
-    <script src="data/06-networking.js"></script>
-    <script src="data/07-compression-permissions.js"></script>
-    <script src="data/08-scripting.js"></script>
-    <script src="data/09-certificate-reference.js"></script>
-    <script src="data/10-exercises-quiz.js"></script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-bash-introduction.js"></script>
+    <script src="data/02-getting-started-and-installation.js"></script>
+    <script src="data/03-terminal-and-command-line-fundamentals.js"></script>
+    <script src="data/04-basic-navigation-commands.js"></script>
+    <script src="data/05-file-and-directory-management.js"></script>
+    <script src="data/06-viewing-and-inspecting-files.js"></script>
+    <script src="data/07-bash-syntax-and-script-structure.js"></script>
+    <script src="data/08-quoting-and-escaping.js"></script>
+    <script src="data/09-commands-builtins-and-execution.js"></script>
+    <script src="data/10-variables-and-environment.js"></script>
+    <script src="data/11-parameters-and-special-variables.js"></script>
+    <script src="data/12-shell-expansions.js"></script>
+    <script src="data/13-strings-and-text-values.js"></script>
+    <script src="data/14-arithmetic-and-operators.js"></script>
+    <script src="data/15-arrays.js"></script>
+    <script src="data/16-input-and-output.js"></script>
+    <script src="data/17-redirection-and-file-descriptors.js"></script>
+    <script src="data/18-pipelines-and-command-composition.js"></script>
+    <script src="data/19-conditional-tests-and-expressions.js"></script>
+    <script src="data/20-loops-and-iteration.js"></script>
+    <script src="data/21-functions.js"></script>
+    <script src="data/22-script-arguments-and-cli-design.js"></script>
+    <script src="data/23-exit-status-and-error-handling.js"></script>
+    <script src="data/24-here-documents-and-embedded-input.js"></script>
+    <script src="data/25-patterns-globbing-and-regular-expressions.js"></script>
+    <script src="data/26-file-search-and-text-processing-utilities.js"></script>
+    <script src="data/27-permissions-ownership-and-access-control.js"></script>
+    <script src="data/28-processes-and-system-administration.js"></script>
+    <script src="data/29-signals-and-trap-handling.js"></script>
+    <script src="data/30-job-control-and-asynchronous-execution.js"></script>
+    <script src="data/31-scheduling-and-automation.js"></script>
+    <script src="data/32-archives-compression-and-backup.js"></script>
+    <script src="data/33-networking-and-remote-operations.js"></script>
+    <script src="data/34-system-monitoring-and-diagnostics.js"></script>
+    <script src="data/35-interactive-bash-and-shell-configuration.js"></script>
+    <script src="data/36-history-readline-and-command-line-editing.js"></script>
+    <script src="data/37-programmable-completion-and-prompt-customization.js"></script>
+    <script src="data/38-bash-builtins-and-shell-options-reference.js"></script>
+    <script src="data/39-advanced-bash-features.js"></script>
+    <script src="data/40-debugging-and-profiling.js"></script>
+    <script src="data/41-security-and-robust-scripting.js"></script>
+    <script src="data/42-portability-and-posix-shell-compatibility.js"></script>
+    <script src="data/43-testing-and-quality-assurance.js"></script>
+    <script src="data/44-build-package-and-devops-automation.js"></script>
+    <script src="data/45-working-with-structured-data-and-external-tools.js"></script>
+    <script src="data/46-script-architecture-and-design-patterns.js"></script>
+    <script src="data/47-practical-bash-projects.js"></script>
+    <script src="data/48-exercises-challenges-and-learning-resources.js"></script>
     <script src="../../vendor/hljs/highlight.min.js"></script>
     <script src="app.js"></script>
 </body>

@@ -49,7 +49,9 @@
     function codeBlock(block) {
         if (!block) return '';
         const lang = (block.lang || 'bash').toLowerCase();
-        const hljsLang = (lang === 'vtt' || lang === 'text') ? 'plaintext' : lang;
+        const hasBash = !!(window.hljs && window.hljs.getLanguage && window.hljs.getLanguage('bash'));
+        const known = !!(window.hljs && window.hljs.getLanguage && window.hljs.getLanguage(lang));
+        const hljsLang = lang === 'bash' ? (hasBash ? 'bash' : 'plaintext') : (known ? lang : 'plaintext');
         return `
             <div class="code-card">
                 <div class="code-head">
