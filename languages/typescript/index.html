@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>TypeScript | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -38,10 +40,128 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">TypeScript</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره TypeScript">
+            <div class="sidebar-head">
+                <span>سرفصل‌های TypeScript</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            '01. TypeScript Introduction',
+            '02. Getting Started',
+            '03. TypeScript Basic Syntax',
+            '04. Variables and Constants',
+            '05. Data Types',
+            '06. Special Types',
+            '07. Type Assertions and Casting',
+            '08. Operators',
+            '09. Strings and Template Literals',
+            '10. Numbers, Math and Booleans',
+            '11. Control Flow',
+            '12. Loops and Iteration',
+            '13. Arrays',
+            '14. Tuples',
+            '15. Objects and Object Types',
+            '16. Enums',
+            '17. Type Aliases and Interfaces',
+            '18. Union and Intersection Types',
+            '19. Functions',
+            '20. Type Narrowing and Type Guards',
+            '21. Nullability and Optional Values',
+            '22. Type Manipulation',
+            '23. Generics',
+            '24. Utility Types',
+            '25. Classes and Object-Oriented Programming',
+            '26. Advanced Class Features',
+            '27. Modules and Namespaces',
+            '28. Asynchronous Programming',
+            '29. Iterators and Generators',
+            '30. Advanced Types',
+            '31. Decorators',
+            '32. Declaration Files and Type Definitions',
+            '33. JavaScript Interoperability',
+            '34. DOM and Browser APIs',
+            '35. TypeScript Configuration',
+            '36. TypeScript Compiler and Tooling',
+            '37. Node.js Development',
+            '38. TypeScript with React and JSX',
+            '39. TypeScript with Other Frameworks',
+            '40. Error Handling and Debugging',
+            '41. Testing and Quality Assurance',
+            '42. Package Management and Publishing',
+            '43. Advanced TypeScript Features',
+            '44. TypeScript Versions and Language Evolution',
+            '45. Security and Best Practices',
+            '46. TypeScript Design Patterns',
+            '47. Practical TypeScript Projects',
+            '48. Exercises and Learning Resources'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-introduction.js"></script>
+    <script src="data/02-getting-started.js"></script>
+    <script src="data/03-basic-syntax.js"></script>
+    <script src="data/04-variables-constants.js"></script>
+    <script src="data/05-data-types.js"></script>
+    <script src="data/06-special-types.js"></script>
+    <script src="data/07-type-assertions-casting.js"></script>
+    <script src="data/08-operators.js"></script>
+    <script src="data/09-strings-template-literals.js"></script>
+    <script src="data/10-numbers-math-booleans.js"></script>
+    <script src="data/11-control-flow.js"></script>
+    <script src="data/12-loops-iteration.js"></script>
+    <script src="data/13-arrays.js"></script>
+    <script src="data/14-tuples.js"></script>
+    <script src="data/15-objects-object-types.js"></script>
+    <script src="data/16-enums.js"></script>
+    <script src="data/17-type-aliases-interfaces.js"></script>
+    <script src="data/18-union-intersection-types.js"></script>
+    <script src="data/19-functions.js"></script>
+    <script src="data/20-type-narrowing-guards.js"></script>
+    <script src="data/21-nullability-optional-values.js"></script>
+    <script src="data/22-type-manipulation.js"></script>
+    <script src="data/23-generics.js"></script>
+    <script src="data/24-utility-types.js"></script>
+    <script src="data/25-classes-oop.js"></script>
+    <script src="data/26-advanced-class-features.js"></script>
+    <script src="data/27-modules-namespaces.js"></script>
+    <script src="data/28-asynchronous-programming.js"></script>
+    <script src="data/29-iterators-generators.js"></script>
+    <script src="data/30-advanced-types.js"></script>
+    <script src="data/31-decorators.js"></script>
+    <script src="data/32-declaration-files.js"></script>
+    <script src="data/33-javascript-interoperability.js"></script>
+    <script src="data/34-dom-browser-apis.js"></script>
+    <script src="data/35-typescript-configuration.js"></script>
+    <script src="data/36-compiler-tooling.js"></script>
+    <script src="data/37-nodejs-development.js"></script>
+    <script src="data/38-react-jsx.js"></script>
+    <script src="data/39-other-frameworks.js"></script>
+    <script src="data/40-error-handling-debugging.js"></script>
+    <script src="data/41-testing-qa.js"></script>
+    <script src="data/42-package-management.js"></script>
+    <script src="data/43-advanced-features.js"></script>
+    <script src="data/44-versions-evolution.js"></script>
+    <script src="data/45-security-best-practices.js"></script>
+    <script src="data/46-design-patterns.js"></script>
+    <script src="data/47-practical-projects.js"></script>
+    <script src="data/48-exercises-resources.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
