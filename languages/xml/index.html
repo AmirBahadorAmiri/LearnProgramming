@@ -6,9 +6,11 @@
     <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
     <title>XML | آموزش برنامه‌نویسی</title>
     <link rel="stylesheet" href="../../assets/style.css">
+    <link rel="stylesheet" href="../../assets/course.css">
+    <link rel="stylesheet" href="../../vendor/hljs/styles/github-dark.min.css">
     <script src="../../assets/theme.js"></script>
 </head>
-<body>
+<body class="course-page">
 
     <nav class="tabs-bar" dir="ltr" aria-label="زبان‌های برنامه‌نویسی">
         <div class="tabs-scroll">
@@ -38,10 +40,148 @@
         </a>
     </nav>
 
-    <main class="container">
-        <h1 class="page-title">XML</h1>
-        <p class="empty-state">هنوز درسنامه‌ای برای این زبان اضافه نشده است.</p>
-        <a class="back-link" href="../../index.html">بازگشت به فهرست زبان‌ها</a>
-    </main>
+    <div class="course-layout">
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره XML">
+            <div class="sidebar-head">
+                <span>سرفصل‌های XML</span>
+                <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
+            </div>
+            <div class="sidebar-search">
+                <input type="search" id="lessonSearch" aria-label="جستجو در درس‌ها" placeholder="جستجو در درس‌ها...">
+            </div>
+            <nav class="lesson-nav" id="lessonNav"></nav>
+        </aside>
+
+        <main class="course-main" id="mainContent">
+            <button type="button" class="mobile-menu-btn" id="openSidebar" aria-controls="courseSidebar" aria-expanded="false">☰ سرفصل‌ها</button>
+            <article id="lessonView" class="lesson-view"></article>
+        </main>
+    </div>
+
+    <script>
+        window.COURSE_GROUPS = [
+            '01. XML Introduction',
+            '02. Getting Started and Development Environment',
+            '03. XML Document Syntax',
+            '04. XML Document Structure',
+            '05. XML Elements',
+            '06. XML Attributes',
+            '07. XML Text, Comments and Content',
+            '08. XML Entities and Character References',
+            '09. XML Namespaces',
+            '10. XML Encoding and Unicode',
+            '11. XML Tree and Data Model',
+            '12. Well-Formedness and Validation',
+            '13. DTD Introduction',
+            '14. DTD Elements and Content Models',
+            '15. DTD Attributes, Entities and Notations',
+            '16. XML Schema (XSD) Introduction',
+            '17. XSD Simple Types and Built-in Datatypes',
+            '18. XSD Facets and Type Restrictions',
+            '19. XSD Complex Types',
+            '20. XSD Occurrence, Constraints and Reuse',
+            '21. XSD Identity Constraints and Advanced Validation',
+            '22. Alternative XML Validation Languages',
+            '23. XML Parsing Fundamentals',
+            '24. DOM Parsing and DOM Concepts',
+            '25. DOM Navigation and Accessing XML',
+            '26. DOM Manipulation and Serialization',
+            '27. SAX, StAX and Streaming XML APIs',
+            '28. XPath Introduction and Basic Syntax',
+            '29. XPath Axes and Predicates',
+            '30. XPath Operators, Functions and Advanced Expressions',
+            '31. XPath Namespaces and Practical Queries',
+            '32. XSLT Introduction and Stylesheets',
+            '33. XSLT Templates and Data Selection',
+            '34. XSLT Variables, Parameters and Control Flow',
+            '35. Advanced XSLT and XSLT 3.0',
+            '36. XQuery Introduction and Basic Syntax',
+            '37. XQuery Data Construction and Functions',
+            '38. Advanced XQuery, Modules and Serialization',
+            '39. XML Linking Technologies: XLink and XPointer',
+            '40. XInclude, XML Base and xml:id',
+            '41. XML in Web Browsers and JavaScript',
+            '42. AJAX and XML Data Exchange',
+            '43. XML Web Services and SOAP',
+            '44. WSDL and Web Service Description',
+            '45. RDF, RSS and Atom',
+            '46. XML Serialization and Data Interchange',
+            '47. XML Databases and Storage',
+            '48. Using XML in Programming Languages',
+            '49. XML Command-Line Tools and Processors',
+            '50. XML Catalogs, Resolvers and External Resources',
+            '51. XML Security and Safe Processing',
+            '52. XML Digital Signatures and Encryption',
+            '53. XML Performance and Large Document Processing',
+            '54. XML Standards, Versions and Interoperability',
+            '55. XML Architecture and Document Design',
+            '56. Debugging, Testing and Quality Assurance',
+            '57. Practical XML Projects',
+            '58. Exercises, Challenges and Learning Resources'
+        ];
+        window.COURSE_LESSONS = [];
+    </script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-xml-introduction.js"></script>
+    <script src="data/02-getting-started-and-development-environment.js"></script>
+    <script src="data/03-xml-document-syntax.js"></script>
+    <script src="data/04-xml-document-structure.js"></script>
+    <script src="data/05-xml-elements.js"></script>
+    <script src="data/06-xml-attributes.js"></script>
+    <script src="data/07-xml-text-comments-and-content.js"></script>
+    <script src="data/08-xml-entities-and-character-references.js"></script>
+    <script src="data/09-xml-namespaces.js"></script>
+    <script src="data/10-xml-encoding-and-unicode.js"></script>
+    <script src="data/11-xml-tree-and-data-model.js"></script>
+    <script src="data/12-well-formedness-and-validation.js"></script>
+    <script src="data/13-dtd-introduction.js"></script>
+    <script src="data/14-dtd-elements-and-content-models.js"></script>
+    <script src="data/15-dtd-attributes-entities-and-notations.js"></script>
+    <script src="data/16-xml-schema-xsd-introduction.js"></script>
+    <script src="data/17-xsd-simple-types-and-built-in-datatypes.js"></script>
+    <script src="data/18-xsd-facets-and-type-restrictions.js"></script>
+    <script src="data/19-xsd-complex-types.js"></script>
+    <script src="data/20-xsd-occurrence-constraints-and-reuse.js"></script>
+    <script src="data/21-xsd-identity-constraints-and-advanced-validation.js"></script>
+    <script src="data/22-alternative-xml-validation-languages.js"></script>
+    <script src="data/23-xml-parsing-fundamentals.js"></script>
+    <script src="data/24-dom-parsing-and-dom-concepts.js"></script>
+    <script src="data/25-dom-navigation-and-accessing-xml.js"></script>
+    <script src="data/26-dom-manipulation-and-serialization.js"></script>
+    <script src="data/27-sax-stax-and-streaming-xml-apis.js"></script>
+    <script src="data/28-xpath-introduction-and-basic-syntax.js"></script>
+    <script src="data/29-xpath-axes-and-predicates.js"></script>
+    <script src="data/30-xpath-operators-functions-and-advanced-expressions.js"></script>
+    <script src="data/31-xpath-namespaces-and-practical-queries.js"></script>
+    <script src="data/32-xslt-introduction-and-stylesheets.js"></script>
+    <script src="data/33-xslt-templates-and-data-selection.js"></script>
+    <script src="data/34-xslt-variables-parameters-and-control-flow.js"></script>
+    <script src="data/35-advanced-xslt-and-xslt-3-0.js"></script>
+    <script src="data/36-xquery-introduction-and-basic-syntax.js"></script>
+    <script src="data/37-xquery-data-construction-and-functions.js"></script>
+    <script src="data/38-advanced-xquery-modules-and-serialization.js"></script>
+    <script src="data/39-xml-linking-technologies-xlink-and-xpointer.js"></script>
+    <script src="data/40-xinclude-xml-base-and-xml-id.js"></script>
+    <script src="data/41-xml-in-web-browsers-and-javascript.js"></script>
+    <script src="data/42-ajax-and-xml-data-exchange.js"></script>
+    <script src="data/43-xml-web-services-and-soap.js"></script>
+    <script src="data/44-wsdl-and-web-service-description.js"></script>
+    <script src="data/45-rdf-rss-and-atom.js"></script>
+    <script src="data/46-xml-serialization-and-data-interchange.js"></script>
+    <script src="data/47-xml-databases-and-storage.js"></script>
+    <script src="data/48-using-xml-in-programming-languages.js"></script>
+    <script src="data/49-xml-command-line-tools-and-processors.js"></script>
+    <script src="data/50-xml-catalogs-resolvers-and-external-resources.js"></script>
+    <script src="data/51-xml-security-and-safe-processing.js"></script>
+    <script src="data/52-xml-digital-signatures-and-encryption.js"></script>
+    <script src="data/53-xml-performance-and-large-document-processing.js"></script>
+    <script src="data/54-xml-standards-versions-and-interoperability.js"></script>
+    <script src="data/55-xml-architecture-and-document-design.js"></script>
+    <script src="data/56-debugging-testing-and-quality-assurance.js"></script>
+    <script src="data/57-practical-xml-projects.js"></script>
+    <script src="data/58-exercises-challenges-and-learning-resources.js"></script>
+    <script src="../../vendor/hljs/highlight.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
