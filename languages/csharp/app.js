@@ -49,7 +49,8 @@
     function codeBlock(block) {
         if (!block) return '';
         const lang = (block.lang || 'csharp').toLowerCase();
-        const hljsLang = (lang === 'vtt' || lang === 'text') ? 'plaintext' : lang;
+        const known = !!(window.hljs && window.hljs.getLanguage && window.hljs.getLanguage(lang));
+        const hljsLang = (lang === 'vtt' || lang === 'text' || !known) ? 'plaintext' : lang;
         return `
             <div class="code-card">
                 <div class="code-head">
