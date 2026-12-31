@@ -42,9 +42,9 @@
 
     <div class="course-layout">
         <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
-        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل‌های دوره C">
+        <aside class="course-sidebar" id="courseSidebar" aria-label="سرفصل دوره C">
             <div class="sidebar-head">
-                <span>سرفصل‌های C</span>
+                <span>سرفصل C</span>
                 <button type="button" id="closeSidebar" class="sidebar-close" aria-label="بستن فهرست">×</button>
             </div>
             <div class="sidebar-search">
@@ -61,48 +61,104 @@
 
     <script>
         window.COURSE_GROUPS = [
-            'C Getting Started',
-            'C Variables and Data Types',
-            'C Control Flow',
-            'C Arrays, Strings and Input',
-            'C Pointers',
-            'C Functions',
-            'C Files',
-            'C Structures',
-            'C Enums',
-            'C Memory Management',
-            'C Errors and Debugging',
-            'C Problem Solving',
-            'C More Topics',
-            'C Data Structures and Algorithms',
-            'C Projects',
-            'C Certificate',
-            'C How To',
-            'C Reference',
-            'C Examples and Learning Resources'
+            '01. C Introduction',
+            '02. Getting Started and Development Environment',
+            '03. Program Structure and Compilation Process',
+            '04. C Basic Syntax and Lexical Elements',
+            '05. Variables and Initialization',
+            '06. C Data Types',
+            '07. Constants and Literals',
+            '08. Operators',
+            '09. Expressions, Conversions and Evaluation',
+            '10. Input and Output Basics',
+            '11. Conditional Statements',
+            '12. Loops and Jump Statements',
+            '13. Arrays',
+            '14. Strings and Character Arrays',
+            '15. Pointers',
+            '16. Functions',
+            '17. Scope, Storage Duration and Linkage',
+            '18. Structures',
+            '19. Unions, Enumerations and Type Definitions',
+            '20. Memory Layout and Object Representation',
+            '21. Dynamic Memory Management',
+            '22. Preprocessor and Macros',
+            '23. Header Files and Modular Programming',
+            '24. Standard Input/Output Library: stdio.h',
+            '25. File Handling',
+            '26. General Utilities: stdlib.h',
+            '27. String Library: string.h',
+            '28. Character Handling: ctype.h and Locale',
+            '29. Mathematics, Floating Point and Complex Numbers',
+            '30. Date and Time: time.h',
+            '31. Type Support and Numeric Limits',
+            '32. Variadic Functions and Arguments',
+            '33. Wide Characters, Multibyte and Unicode',
+            '34. Advanced Language Features',
+            '35. Concurrency and Atomics: C11 and Later',
+            '36. Signals, Assertions and Error Handling',
+            '37. Algorithms and Problem Solving',
+            '38. Data Structures in C',
+            '39. Algorithm Analysis and Complexity',
+            '40. Undefined Behavior, Portability and C Standards',
+            '41. Debugging and Diagnostics',
+            '42. Testing and Code Quality',
+            '43. Build Systems, Libraries and Toolchain',
+            '44. Systems Programming and Platform APIs',
+            '45. Security and Robust C Programming',
+            '46. Practical C Projects',
+            '47. Exercises, Challenges and Learning Resources'
         ];
         window.COURSE_LESSONS = [];
     </script>
-    <script src="data/01-getting-started.js"></script>
-    <script src="data/02-variables-data-types.js"></script>
-    <script src="data/03-control-flow.js"></script>
-    <script src="data/04-arrays-strings-input.js"></script>
-    <script src="data/05-pointers.js"></script>
-    <script src="data/06-functions.js"></script>
-    <script src="data/07-files.js"></script>
-    <script src="data/08-structures.js"></script>
-    <script src="data/09-enums.js"></script>
-    <script src="data/10-memory-management.js"></script>
-    <script src="data/11-errors-debugging.js"></script>
-    <script src="data/12-problem-solving.js"></script>
-    <script src="data/13-more-topics.js"></script>
-    <script src="data/14-dsa.js"></script>
-    <script src="data/15-projects.js"></script>
-    <script src="data/16-certificate.js"></script>
-    <script src="data/17-how-to-1.js"></script>
-    <script src="data/17-how-to-2.js"></script>
-    <script src="data/18-reference.js"></script>
-    <script src="data/19-examples-resources.js"></script>
+    <script src="data/helpers.js"></script>
+    <script src="data/01-c-introduction.js"></script>
+    <script src="data/02-getting-started-and-development-environment.js"></script>
+    <script src="data/03-program-structure-and-compilation-process.js"></script>
+    <script src="data/04-c-basic-syntax-and-lexical-elements.js"></script>
+    <script src="data/05-variables-and-initialization.js"></script>
+    <script src="data/06-c-data-types.js"></script>
+    <script src="data/07-constants-and-literals.js"></script>
+    <script src="data/08-operators.js"></script>
+    <script src="data/09-expressions-conversions-and-evaluation.js"></script>
+    <script src="data/10-input-and-output-basics.js"></script>
+    <script src="data/11-conditional-statements.js"></script>
+    <script src="data/12-loops-and-jump-statements.js"></script>
+    <script src="data/13-arrays.js"></script>
+    <script src="data/14-strings-and-character-arrays.js"></script>
+    <script src="data/15-pointers.js"></script>
+    <script src="data/16-functions.js"></script>
+    <script src="data/17-scope-storage-duration-and-linkage.js"></script>
+    <script src="data/18-structures.js"></script>
+    <script src="data/19-unions-enumerations-and-type-definitions.js"></script>
+    <script src="data/20-memory-layout-and-object-representation.js"></script>
+    <script src="data/21-dynamic-memory-management.js"></script>
+    <script src="data/22-preprocessor-and-macros.js"></script>
+    <script src="data/23-header-files-and-modular-programming.js"></script>
+    <script src="data/24-standard-input-output-library-stdio-h.js"></script>
+    <script src="data/25-file-handling.js"></script>
+    <script src="data/26-general-utilities-stdlib-h.js"></script>
+    <script src="data/27-string-library-string-h.js"></script>
+    <script src="data/28-character-handling-ctype-h-and-locale.js"></script>
+    <script src="data/29-mathematics-floating-point-and-complex-numbers.js"></script>
+    <script src="data/30-date-and-time-time-h.js"></script>
+    <script src="data/31-type-support-and-numeric-limits.js"></script>
+    <script src="data/32-variadic-functions-and-arguments.js"></script>
+    <script src="data/33-wide-characters-multibyte-and-unicode.js"></script>
+    <script src="data/34-advanced-language-features.js"></script>
+    <script src="data/35-concurrency-and-atomics-c11-and-later.js"></script>
+    <script src="data/36-signals-assertions-and-error-handling.js"></script>
+    <script src="data/37-algorithms-and-problem-solving.js"></script>
+    <script src="data/38-data-structures-in-c.js"></script>
+    <script src="data/39-algorithm-analysis-and-complexity.js"></script>
+    <script src="data/40-undefined-behavior-portability-and-c-standards.js"></script>
+    <script src="data/41-debugging-and-diagnostics.js"></script>
+    <script src="data/42-testing-and-code-quality.js"></script>
+    <script src="data/43-build-systems-libraries-and-toolchain.js"></script>
+    <script src="data/44-systems-programming-and-platform-apis.js"></script>
+    <script src="data/45-security-and-robust-c-programming.js"></script>
+    <script src="data/46-practical-c-projects.js"></script>
+    <script src="data/47-exercises-challenges-and-learning-resources.js"></script>
     <script src="../../vendor/hljs/highlight.min.js"></script>
     <script src="app.js"></script>
 </body>
