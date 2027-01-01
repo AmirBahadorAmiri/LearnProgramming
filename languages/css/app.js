@@ -3,6 +3,8 @@
 
     const lessons = window.COURSE_LESSONS;
     const groups = window.COURSE_GROUPS;
+    const progress = window.CourseProgress;
+    const courseId = progress.languageFromPath();
     const navEl = document.getElementById('lessonNav');
     const viewEl = document.getElementById('lessonView');
     const searchInput = document.getElementById('lessonSearch');
@@ -70,8 +72,9 @@
             html += `<div class="nav-group-title">${escapeHtml(group)}</div>`;
             items.forEach(lesson => {
                 const indent = lesson.parent ? ' nav-sub' : '';
+                const readClass = progress.isRead(courseId, lesson.id) ? ' is-read' : '';
                 html += `
-                    <a href="#${escapeHtml(lesson.id)}" class="nav-item${indent}" data-lesson-id="${escapeHtml(lesson.id)}">
+                    <a href="#${escapeHtml(lesson.id)}" class="nav-item${indent}${readClass}" data-lesson-id="${escapeHtml(lesson.id)}">
                         <span class="nav-num">${escapeHtml(lesson.num)}</span>
                         <span>${escapeHtml(lesson.title)}</span>
                     </a>`;
@@ -115,7 +118,10 @@
 
         viewEl.innerHTML = `
             <div class="lesson-breadcrumb">${escapeHtml(lesson.group)} / درس ${escapeHtml(lesson.num)}</div>
-            <h1 class="lesson-title">${escapeHtml(lesson.num)}. ${escapeHtml(lesson.title)}</h1>
+            <div class="lesson-head">
+                <h1 class="lesson-title">${escapeHtml(lesson.num)}. ${escapeHtml(lesson.title)}</h1>
+                <button type="button" class="read-toggle${progress.isRead(courseId, lesson.id) ? ' is-read' : ''}" data-read-toggle aria-pressed="${progress.isRead(courseId, lesson.id)}">${progress.buttonLabel(progress.isRead(courseId, lesson.id))}</button>
+            </div>
             <p class="lesson-summary">${escapeHtml(lesson.summary || '')}</p>
             ${steps}
             ${points}
@@ -161,6 +167,18 @@
     });
 
     viewEl.addEventListener('click', event => {
+        const toggleBtn = event.target.closest('[data-read-toggle]');
+        if (toggleBtn) {
+            const lesson = currentLesson();
+            const isRead = progress.toggle(courseId, lesson.id);
+            toggleBtn.classList.toggle('is-read', isRead);
+            toggleBtn.setAttribute('aria-pressed', String(isRead));
+            toggleBtn.textContent = progress.buttonLabel(isRead);
+            const navItem = navEl.querySelector(`.nav-item[data-lesson-id="${lesson.id}"]`);
+            if (navItem) navItem.classList.toggle('is-read', isRead);
+            progress.updateSidebar(courseId, lessons);
+            return;
+        }
         const btn = event.target.closest('.copy-btn');
         if (!btn) return;
         const code = btn.closest('.code-card').querySelector('code');
@@ -179,6 +197,7 @@
 
     window.addEventListener('hashchange', renderLesson);
 
+    progress.updateSidebar(courseId, lessons);
     renderNav('');
     renderLesson();
 })();
