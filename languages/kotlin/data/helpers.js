@@ -1,7 +1,7 @@
 (function () {
     const root = typeof window !== 'undefined' ? window : globalThis;
     root.kotlinGroup = function (group) {
-        return function add(n, title, summary, points, code, output, tip) {
+        return function add(n, title, summary, points, code, output, tip, lang) {
             const lesson = {
                 id: 'kotlin-' + String(n).padStart(3, '0'),
                 num: String(n),
@@ -9,7 +9,7 @@
                 group: group,
                 summary: summary,
                 points: points,
-                code: { caption: 'مثال', lang: 'kotlin', source: code }
+                code: { caption: 'مثال', lang: lang || 'kotlin', source: code }
             };
             if (output) {
                 lesson.extra = { caption: 'خروجی', lang: 'text', source: output };
