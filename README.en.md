@@ -7,9 +7,15 @@
 </p>
 
 # LearnProgramming (آموزش برنامه‌نویسی)
-### Structured, Persian-language tutorials for learning programming and web development.
+### Learn programming and web development in Persian
 
-**LearnProgramming** is a Persian-language educational website that offers structured and interactive tutorials for learning programming and web development. The platform organizes lessons into progressive courses with searchable syllabi, syntax-highlighted code examples, and light and dark display themes.
+**LearnProgramming** is a Persian-language website for learning programming and web development. Lessons are grouped into step-by-step courses, with searchable lesson lists, syntax-highlighted code samples, and light and dark themes. Your reading progress for each language is saved in your browser.
+
+<br>
+
+<p align="center">
+  <img width="720" alt="LearnProgramming home page with the language list and course progress bars" src="assets/screenshot/screenshot.png" />
+</p>
 
 <br>
 
@@ -19,21 +25,37 @@
 
 ## Running the Website
 
-The website can be run locally with the included `StartServer.exe`. Place `StartServer.exe` next to `index.html` in the project root and run it by double-clicking. The server starts at `http://localhost:10800/` and opens the website in the default browser. The server listens only on `127.0.0.1`, and closing the console window stops it.
+<p align="center"><strong>Live version:</strong></p>
+
+<p align="center">
+  <a href="https://amirbahadoramiri.github.io/LearnProgramming/">
+    <img width="260" alt="Open Live Website" src="assets/live-demo-en.svg">
+  </a>
+</p>
 
 <br>
-
----
-
 <br>
 
-## Preview
+**Running Locally:**
 
-The following image shows the home page of the website, including the introduction section and the programming language catalog.
+You can open `index.html` directly in your browser. To run the site through a local server instead, start the server file from the project root (the folder that contains `index.html`). The site is served at `http://localhost:10800/`, opens in your default browser, and you can stop it with `Ctrl+C` or by closing the terminal window.
 
-| Home Page |
-|:---:|
-| <img width="720" alt="LearnProgramming home page with the introduction section and the list of programming languages" src="assets/screenshot/screenshot.png" /> |
+**Windows:** Double-click `StartServer.exe`.
+
+**Linux and macOS:** Open a terminal in the project folder and run:
+
+```bash
+chmod +x StartServer.sh
+./StartServer.sh
+```
+
+If you'd rather not change the file permissions, `bash StartServer.sh` works as well. The script automatically uses whichever of these is available: Python 3, PHP, Ruby, Node.js, or BusyBox.
+
+To use another port when 10800 is taken:
+
+```bash
+./StartServer.sh 10801
+```
 
 <br>
 
@@ -43,4 +65,4 @@ The following image shows the home page of the website, including the introducti
 
 ## License
 
-This project is released under the **GNU General Public License v3.0** license. See the `LICENSE` file for the full terms.
+This project is released under the **GNU General Public License v3.0**. See the `LICENSE` file for the full text.

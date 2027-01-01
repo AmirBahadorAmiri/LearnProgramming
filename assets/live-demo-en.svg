@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-label="Open Live Website">
+  <defs>
+    <linearGradient id="btn-en" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a8cff"/>
+      <stop offset="1" stop-color="#0069e0"/>
+    </linearGradient>
+    <filter id="shadow-en" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0069e0" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="256" height="52" rx="26" fill="url(#btn-en)" filter="url(#shadow-en)"/>
+  <rect x="2.75" y="2.75" width="254.5" height="50.5" rx="25.25" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" transform="translate(34 19)">
+    <circle cx="9" cy="9" r="8"/>
+    <ellipse cx="9" cy="9" rx="3.6" ry="8"/>
+    <path d="M1 9h16M2.5 5h13M2.5 13h13"/>
+  </g>
+  <text x="146" y="34" text-anchor="middle" font-family="'Segoe UI', Tahoma, sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Open Live Website</text>
+</svg>
